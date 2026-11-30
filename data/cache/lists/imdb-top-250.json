@@ -319,10 +319,6 @@
       "name": "Your Name. (2016)"
     },
     {
-      "slug": "the-odyssey-2026",
-      "name": "The Odyssey (2026)"
-    },
-    {
       "slug": "3-idiots",
       "name": "3 Idiots (2009)"
     },
@@ -343,6 +339,10 @@
       "name": "Wildwood (2026)"
     },
     {
+      "slug": "attack-on-titan-the-last-attack",
+      "name": "Attack on Titan: THE LAST ATTACK (2024)"
+    },
+    {
       "slug": "oldboy",
       "name": "Oldboy (2003)"
     },
@@ -351,8 +351,8 @@
       "name": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)"
     },
     {
-      "slug": "attack-on-titan-the-last-attack",
-      "name": "Attack on Titan: THE LAST ATTACK (2024)"
+      "slug": "the-odyssey-2026",
+      "name": "The Odyssey (2026)"
     },
     {
       "slug": "american-beauty",
@@ -479,12 +479,12 @@
       "name": "Amélie (2001)"
     },
     {
-      "slug": "vertigo",
-      "name": "Vertigo (1958)"
-    },
-    {
       "slug": "citizen-kane",
       "name": "Citizen Kane (1941)"
+    },
+    {
+      "slug": "vertigo",
+      "name": "Vertigo (1958)"
     },
     {
       "slug": "the-sting",
@@ -511,12 +511,12 @@
       "name": "Metropolis (1927)"
     },
     {
-      "slug": "snatch",
-      "name": "Snatch (2000)"
-    },
-    {
       "slug": "shutter-island",
       "name": "Shutter Island (2010)"
+    },
+    {
+      "slug": "snatch",
+      "name": "Snatch (2000)"
     },
     {
       "slug": "downfall",
@@ -603,12 +603,12 @@
       "name": "The Thing (1982)"
     },
     {
-      "slug": "casino",
-      "name": "Casino (1995)"
-    },
-    {
       "slug": "prisoners",
       "name": "Prisoners (2013)"
+    },
+    {
+      "slug": "casino",
+      "name": "Casino (1995)"
     },
     {
       "slug": "no-country-for-old-men",
@@ -655,12 +655,12 @@
       "name": "Project Hail Mary (2026)"
     },
     {
-      "slug": "yojimbo",
-      "name": "Yojimbo (1961)"
-    },
-    {
       "slug": "the-elephant-man",
       "name": "The Elephant Man (1980)"
+    },
+    {
+      "slug": "yojimbo",
+      "name": "Yojimbo (1961)"
     },
     {
       "slug": "the-great-escape",
@@ -719,24 +719,24 @@
       "name": "Trainspotting (1996)"
     },
     {
-      "slug": "the-best-of-youth",
-      "name": "The Best of Youth (2003)"
-    },
-    {
       "slug": "three-billboards-outside-ebbing-missouri",
       "name": "Three Billboards Outside Ebbing, Missouri (2017)"
     },
     {
-      "slug": "the-bridge-on-the-river-kwai",
-      "name": "The Bridge on the River Kwai (1957)"
+      "slug": "the-best-of-youth",
+      "name": "The Best of Youth (2003)"
+    },
+    {
+      "slug": "barry-lyndon",
+      "name": "Barry Lyndon (1975)"
     },
     {
       "slug": "rashomon",
       "name": "Rashomon (1950)"
     },
     {
-      "slug": "barry-lyndon",
-      "name": "Barry Lyndon (1975)"
+      "slug": "the-bridge-on-the-river-kwai",
+      "name": "The Bridge on the River Kwai (1957)"
     },
     {
       "slug": "ben-hur-1959",
@@ -767,12 +767,12 @@
       "name": "Million Dollar Baby (2004)"
     },
     {
-      "slug": "fargo",
-      "name": "Fargo (1996)"
-    },
-    {
       "slug": "children-of-heaven",
       "name": "Children of Heaven (1997)"
+    },
+    {
+      "slug": "fargo",
+      "name": "Fargo (1996)"
     },
     {
       "slug": "my-neighbor-totoro",
@@ -923,12 +923,12 @@
       "name": "Wild Strawberries (1957)"
     },
     {
-      "slug": "on-the-waterfront",
-      "name": "On the Waterfront (1954)"
-    },
-    {
       "slug": "the-third-man",
       "name": "The Third Man (1949)"
+    },
+    {
+      "slug": "on-the-waterfront",
+      "name": "On the Waterfront (1954)"
     },
     {
       "slug": "the-incredibles",
@@ -959,24 +959,24 @@
       "name": "Room (2015)"
     },
     {
-      "slug": "hotel-rwanda",
-      "name": "Hotel Rwanda (2004)"
-    },
-    {
       "slug": "platoon",
       "name": "Platoon (1986)"
+    },
+    {
+      "slug": "hotel-rwanda",
+      "name": "Hotel Rwanda (2004)"
     },
     {
       "slug": "rush-2013",
       "name": "Rush (2013)"
     },
     {
-      "slug": "the-seventh-seal",
-      "name": "The Seventh Seal (1957)"
-    },
-    {
       "slug": "the-battle-of-algiers",
       "name": "The Battle of Algiers (1966)"
+    },
+    {
+      "slug": "the-seventh-seal",
+      "name": "The Seventh Seal (1957)"
     },
     {
       "slug": "stand-by-me",
@@ -995,12 +995,12 @@
       "name": "Drishyam (2015)"
     },
     {
-      "slug": "the-passion-of-joan-of-arc",
-      "name": "The Passion of Joan of Arc (1928)"
+      "slug": "sita-ramam",
+      "name": "Sita Ramam (2022)"
     },
     {
-      "slug": "gangs-of-wasseypur-part-1",
-      "name": "Gangs of Wasseypur – Part 1 (2012)"
+      "slug": "the-passion-of-joan-of-arc",
+      "name": "The Passion of Joan of Arc (1928)"
     }
   ]
 }

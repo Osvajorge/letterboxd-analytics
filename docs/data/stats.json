@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-11-30",
   "username": "osvajorge",
   "totals": {
     "films": 856,
@@ -2973,7 +2973,7 @@
     "rewatch_rate": 0.015,
     "watchlist": {
       "size": 1034,
-      "median_age_days": 1217,
+      "median_age_days": 1224,
       "conversion_rate": 0.018,
       "estimated_date_share": 0.014
     },
@@ -6593,7 +6593,7 @@
     },
     "life_in_days": {
       "days": 65.2,
-      "would_end_on": "2027-01-27"
+      "would_end_on": "2027-02-03"
     },
     "extremes": {
       "shortest": {
