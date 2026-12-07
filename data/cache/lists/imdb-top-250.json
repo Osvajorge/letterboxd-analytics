@@ -223,12 +223,12 @@
       "name": "WALL·E (2008)"
     },
     {
-      "slug": "city-lights",
-      "name": "City Lights (1931)"
-    },
-    {
       "slug": "apocalypse-now",
       "name": "Apocalypse Now (1979)"
+    },
+    {
+      "slug": "city-lights",
+      "name": "City Lights (1931)"
     },
     {
       "slug": "avengers-infinity-war",
@@ -279,12 +279,12 @@
       "name": "The Great Dictator (1940)"
     },
     {
-      "slug": "aliens",
-      "name": "Aliens (1986)"
-    },
-    {
       "slug": "high-and-low",
       "name": "High and Low (1963)"
+    },
+    {
+      "slug": "aliens",
+      "name": "Aliens (1986)"
     },
     {
       "slug": "avengers-endgame",
@@ -323,6 +323,10 @@
       "name": "3 Idiots (2009)"
     },
     {
+      "slug": "wildwood-2026",
+      "name": "Wildwood (2026)"
+    },
+    {
       "slug": "braveheart",
       "name": "Braveheart (1995)"
     },
@@ -333,10 +337,6 @@
     {
       "slug": "princess-mononoke",
       "name": "Princess Mononoke (1997)"
-    },
-    {
-      "slug": "wildwood-2026",
-      "name": "Wildwood (2026)"
     },
     {
       "slug": "attack-on-titan-the-last-attack",
@@ -351,12 +351,12 @@
       "name": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)"
     },
     {
-      "slug": "the-odyssey-2026",
-      "name": "The Odyssey (2026)"
-    },
-    {
       "slug": "american-beauty",
       "name": "American Beauty (1999)"
+    },
+    {
+      "slug": "the-odyssey-2026",
+      "name": "The Odyssey (2026)"
     },
     {
       "slug": "capernaum",
@@ -555,12 +555,12 @@
       "name": "Oppenheimer (2023)"
     },
     {
-      "slug": "woman-in-the-dunes",
-      "name": "Woman in the Dunes (1964)"
-    },
-    {
       "slug": "for-a-few-dollars-more",
       "name": "For a Few Dollars More (1965)"
+    },
+    {
+      "slug": "woman-in-the-dunes",
+      "name": "Woman in the Dunes (1964)"
     },
     {
       "slug": "there-will-be-blood",
@@ -607,12 +607,12 @@
       "name": "Prisoners (2013)"
     },
     {
-      "slug": "casino",
-      "name": "Casino (1995)"
-    },
-    {
       "slug": "no-country-for-old-men",
       "name": "No Country for Old Men (2007)"
+    },
+    {
+      "slug": "casino",
+      "name": "Casino (1995)"
     },
     {
       "slug": "top-gun-maverick",
@@ -639,12 +639,12 @@
       "name": "Howl&#039;s Moving Castle (2004)"
     },
     {
-      "slug": "the-treasure-of-the-sierra-madre",
-      "name": "The Treasure of the Sierra Madre (1948)"
-    },
-    {
       "slug": "klaus",
       "name": "Klaus (2019)"
+    },
+    {
+      "slug": "the-treasure-of-the-sierra-madre",
+      "name": "The Treasure of the Sierra Madre (1948)"
     },
     {
       "slug": "finding-nemo",
@@ -731,12 +731,12 @@
       "name": "Barry Lyndon (1975)"
     },
     {
-      "slug": "rashomon",
-      "name": "Rashomon (1950)"
-    },
-    {
       "slug": "the-bridge-on-the-river-kwai",
       "name": "The Bridge on the River Kwai (1957)"
+    },
+    {
+      "slug": "rashomon",
+      "name": "Rashomon (1950)"
     },
     {
       "slug": "ben-hur-1959",
@@ -891,16 +891,16 @@
       "name": "Maharaja (2024)"
     },
     {
-      "slug": "tokyo-story",
-      "name": "Tokyo Story (1953)"
-    },
-    {
       "slug": "the-sound-of-music",
       "name": "The Sound of Music (1965)"
     },
     {
       "slug": "jai-bhim",
       "name": "Jai Bhim (2021)"
+    },
+    {
+      "slug": "tokyo-story",
+      "name": "Tokyo Story (1953)"
     },
     {
       "slug": "la-haine",
@@ -959,12 +959,12 @@
       "name": "Room (2015)"
     },
     {
-      "slug": "platoon",
-      "name": "Platoon (1986)"
-    },
-    {
       "slug": "hotel-rwanda",
       "name": "Hotel Rwanda (2004)"
+    },
+    {
+      "slug": "platoon",
+      "name": "Platoon (1986)"
     },
     {
       "slug": "rush-2013",
@@ -995,12 +995,12 @@
       "name": "Drishyam (2015)"
     },
     {
-      "slug": "sita-ramam",
-      "name": "Sita Ramam (2022)"
+      "slug": "96-2018",
+      "name": "96 (2018)"
     },
     {
-      "slug": "the-passion-of-joan-of-arc",
-      "name": "The Passion of Joan of Arc (1928)"
+      "slug": "gangs-of-wasseypur-part-1",
+      "name": "Gangs of Wasseypur – Part 1 (2012)"
     }
   ]
 }

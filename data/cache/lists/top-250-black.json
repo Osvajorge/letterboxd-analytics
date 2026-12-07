@@ -35,12 +35,12 @@
       "name": "My Father&#039;s Shadow (2025)"
     },
     {
-      "slug": "get-out-2017",
-      "name": "Get Out (2017)"
-    },
-    {
       "slug": "camp-de-thiaroye",
       "name": "Camp de Thiaroye (1988)"
+    },
+    {
+      "slug": "get-out-2017",
+      "name": "Get Out (2017)"
     },
     {
       "slug": "mangrove-2020",
@@ -91,12 +91,12 @@
       "name": "Judas and the Black Messiah (2021)"
     },
     {
-      "slug": "looking-for-langston",
-      "name": "Looking for Langston (1989)"
-    },
-    {
       "slug": "personal-problems",
       "name": "Personal Problems (1980)"
+    },
+    {
+      "slug": "looking-for-langston",
+      "name": "Looking for Langston (1989)"
     },
     {
       "slug": "lovers-rock-2020",
@@ -131,28 +131,28 @@
       "name": "Nickel Boys (2024)"
     },
     {
-      "slug": "killer-of-sheep",
-      "name": "Killer of Sheep (1978)"
-    },
-    {
       "slug": "moolaade",
       "name": "Moolaadé (2004)"
     },
     {
-      "slug": "if-i-go-will-they-miss-me-2026",
-      "name": "If I Go Will They Miss Me (2026)"
+      "slug": "killer-of-sheep",
+      "name": "Killer of Sheep (1978)"
     },
     {
       "slug": "the-little-girl-who-sold-the-sun",
       "name": "The Little Girl Who Sold the Sun (1999)"
     },
     {
+      "slug": "soul-2020",
+      "name": "Soul (2020)"
+    },
+    {
       "slug": "blackkklansman",
       "name": "BlacKkKlansman (2018)"
     },
     {
-      "slug": "soul-2020",
-      "name": "Soul (2020)"
+      "slug": "if-i-go-will-they-miss-me-2026",
+      "name": "If I Go Will They Miss Me (2026)"
     },
     {
       "slug": "goodbye-julia",
@@ -171,20 +171,20 @@
       "name": "Menace II Society (1993)"
     },
     {
-      "slug": "if-beale-street-could-talk",
-      "name": "If Beale Street Could Talk (2018)"
+      "slug": "paid-in-full-2002",
+      "name": "Paid in Full (2002)"
     },
     {
-      "slug": "deep-cover",
-      "name": "Deep Cover (1992)"
+      "slug": "if-beale-street-could-talk",
+      "name": "If Beale Street Could Talk (2018)"
     },
     {
       "slug": "rye-lane",
       "name": "Rye Lane (2023)"
     },
     {
-      "slug": "paid-in-full-2002",
-      "name": "Paid in Full (2002)"
+      "slug": "deep-cover",
+      "name": "Deep Cover (1992)"
     },
     {
       "slug": "bless-their-little-hearts",
@@ -219,12 +219,12 @@
       "name": "Sometimes in April (2005)"
     },
     {
-      "slug": "crazy-world-2014",
-      "name": "Crazy World (2014)"
-    },
-    {
       "slug": "sugar-cane-alley",
       "name": "Sugar Cane Alley (1983)"
+    },
+    {
+      "slug": "crazy-world-2014",
+      "name": "Crazy World (2014)"
     },
     {
       "slug": "color-book",
@@ -267,24 +267,28 @@
       "name": "Eve&#039;s Bayou (1997)"
     },
     {
-      "slug": "the-story-of-a-three-day-pass",
-      "name": "The Story of a Three-Day Pass (1967)"
-    },
-    {
       "slug": "love-jones",
       "name": "Love Jones (1997)"
+    },
+    {
+      "slug": "the-story-of-a-three-day-pass",
+      "name": "The Story of a Three-Day Pass (1967)"
     },
     {
       "slug": "on-the-count-of-three",
       "name": "On the Count of Three (2021)"
     },
     {
-      "slug": "a-dessert-for-constance",
-      "name": "A Dessert for Constance (1981)"
-    },
-    {
       "slug": "pressure-1975",
       "name": "Pressure (1975)"
+    },
+    {
+      "slug": "precious-2009",
+      "name": "Precious (2009)"
+    },
+    {
+      "slug": "a-dessert-for-constance",
+      "name": "A Dessert for Constance (1981)"
     },
     {
       "slug": "les-miserables-2019",
@@ -295,20 +299,8 @@
       "name": "Creed (2015)"
     },
     {
-      "slug": "precious-2009",
-      "name": "Precious (2009)"
-    },
-    {
       "slug": "red-white-and-blue-2020",
       "name": "Red, White and Blue (2020)"
-    },
-    {
-      "slug": "muna-moto",
-      "name": "Muna Moto (1975)"
-    },
-    {
-      "slug": "chameleon-street",
-      "name": "Chameleon Street (1989)"
     },
     {
       "slug": "straight-outta-compton",
@@ -317,6 +309,14 @@
     {
       "slug": "mandabi",
       "name": "Mandabi (1968)"
+    },
+    {
+      "slug": "chameleon-street",
+      "name": "Chameleon Street (1989)"
+    },
+    {
+      "slug": "muna-moto",
+      "name": "Muna Moto (1975)"
     },
     {
       "slug": "28-years-later-the-bone-temple",
@@ -343,20 +343,24 @@
       "name": "A Thousand and One (2023)"
     },
     {
-      "slug": "i-love-boosters",
-      "name": "I Love Boosters (2026)"
-    },
-    {
       "slug": "bamako",
       "name": "Bamako (2006)"
+    },
+    {
+      "slug": "coffee-with-cinnamon",
+      "name": "Coffee With Cinnamon (2017)"
+    },
+    {
+      "slug": "i-love-boosters",
+      "name": "I Love Boosters (2026)"
     },
     {
       "slug": "the-forty-year-old-version",
       "name": "The Forty-Year-Old Version (2020)"
     },
     {
-      "slug": "coffee-with-cinnamon",
-      "name": "Coffee With Cinnamon (2017)"
+      "slug": "benimana",
+      "name": "Ben&#039;Imana (2026)"
     },
     {
       "slug": "mudbound",
@@ -371,20 +375,24 @@
       "name": "Set It Off (1996)"
     },
     {
-      "slug": "saint-omer",
-      "name": "Saint Omer (2022)"
+      "slug": "southpaw-2015",
+      "name": "Southpaw (2015)"
     },
     {
       "slug": "debs",
       "name": "D.E.B.S. (2004)"
     },
     {
-      "slug": "daughters-of-the-dust",
-      "name": "Daughters of the Dust (1991)"
+      "slug": "saint-omer",
+      "name": "Saint Omer (2022)"
     },
     {
-      "slug": "southpaw-2015",
-      "name": "Southpaw (2015)"
+      "slug": "naked-acts",
+      "name": "Naked Acts (1996)"
+    },
+    {
+      "slug": "daughters-of-the-dust",
+      "name": "Daughters of the Dust (1991)"
     },
     {
       "slug": "eyimofe-this-is-my-desire",
@@ -399,24 +407,28 @@
       "name": "American Fiction (2023)"
     },
     {
-      "slug": "shame-2011",
-      "name": "Shame (2011)"
-    },
-    {
       "slug": "white-chicks",
       "name": "White Chicks (2004)"
+    },
+    {
+      "slug": "shame-2011",
+      "name": "Shame (2011)"
     },
     {
       "slug": "my-brothers-wedding",
       "name": "My Brother&#039;s Wedding (1983)"
     },
     {
+      "slug": "magazine-dreams",
+      "name": "Magazine Dreams (2023)"
+    },
+    {
       "slug": "sorry-to-bother-you",
       "name": "Sorry to Bother You (2018)"
     },
     {
-      "slug": "magazine-dreams",
-      "name": "Magazine Dreams (2023)"
+      "slug": "black-panther",
+      "name": "Black Panther (2018)"
     },
     {
       "slug": "watermelon-man",
@@ -427,8 +439,12 @@
       "name": "King Richard (2021)"
     },
     {
-      "slug": "black-panther",
-      "name": "Black Panther (2018)"
+      "slug": "tales-from-the-hood",
+      "name": "Tales from the Hood (1995)"
+    },
+    {
+      "slug": "snow-on-tha-bluff",
+      "name": "Snow on tha Bluff (2011)"
     },
     {
       "slug": "one-false-move",
@@ -439,16 +455,8 @@
       "name": "The Boy Who Harnessed the Wind (2019)"
     },
     {
-      "slug": "snow-on-tha-bluff",
-      "name": "Snow on tha Bluff (2011)"
-    },
-    {
       "slug": "queen-slim",
       "name": "Queen &amp; Slim (2019)"
-    },
-    {
-      "slug": "tales-from-the-hood",
-      "name": "Tales from the Hood (1995)"
     },
     {
       "slug": "a-bruddahs-mind",
@@ -463,16 +471,20 @@
       "name": "Inside Man (2006)"
     },
     {
-      "slug": "the-hate-u-give",
-      "name": "The Hate U Give (2018)"
-    },
-    {
       "slug": "devil-in-a-blue-dress",
       "name": "Devil in a Blue Dress (1995)"
     },
     {
+      "slug": "the-hate-u-give",
+      "name": "The Hate U Give (2018)"
+    },
+    {
       "slug": "they-cloned-tyrone",
       "name": "They Cloned Tyrone (2023)"
+    },
+    {
+      "slug": "aya-of-yop-city",
+      "name": "Aya of Yop City (2013)"
     },
     {
       "slug": "the-inevitable-defeat-of-mister-pete",
@@ -483,10 +495,6 @@
       "name": "Till (2022)"
     },
     {
-      "slug": "aya-of-yop-city",
-      "name": "Aya of Yop City (2013)"
-    },
-    {
       "slug": "the-woman-king",
       "name": "The Woman King (2022)"
     },
@@ -495,44 +503,44 @@
       "name": "Sankofa (1993)"
     },
     {
-      "slug": "atlantics-2019",
-      "name": "Atlantics (2019)"
-    },
-    {
       "slug": "clockers",
       "name": "Clockers (1995)"
+    },
+    {
+      "slug": "atlantics-2019",
+      "name": "Atlantics (2019)"
     },
     {
       "slug": "one-night-in-miami",
       "name": "One Night in Miami... (2020)"
     },
     {
+      "slug": "rise-of-the-guardians",
+      "name": "Rise of the Guardians (2012)"
+    },
+    {
       "slug": "yeelen",
       "name": "Yeelen (1987)"
     },
     {
-      "slug": "cooley-high",
-      "name": "Cooley High (1975)"
-    },
-    {
-      "slug": "in-the-heart-of-the-world",
-      "name": "In the Heart of the World (2019)"
-    },
-    {
-      "slug": "young-soul-rebels",
-      "name": "Young Soul Rebels (1991)"
-    },
-    {
-      "slug": "rise-of-the-guardians",
-      "name": "Rise of the Guardians (2012)"
+      "slug": "the-five-heartbeats",
+      "name": "The Five Heartbeats (1991)"
     },
     {
       "slug": "almas-rainbow",
       "name": "Alma&#039;s Rainbow (1994)"
     },
     {
-      "slug": "the-five-heartbeats",
-      "name": "The Five Heartbeats (1991)"
+      "slug": "cooley-high",
+      "name": "Cooley High (1975)"
+    },
+    {
+      "slug": "young-soul-rebels",
+      "name": "Young Soul Rebels (1991)"
+    },
+    {
+      "slug": "in-the-heart-of-the-world",
+      "name": "In the Heart of the World (2019)"
     },
     {
       "slug": "belly",
@@ -543,6 +551,10 @@
       "name": "Get on the Bus (1996)"
     },
     {
+      "slug": "hollywood-shuffle",
+      "name": "Hollywood Shuffle (1987)"
+    },
+    {
       "slug": "professor-marston-and-the-wonder-women",
       "name": "Professor Marston and the Wonder Women (2017)"
     },
@@ -551,16 +563,16 @@
       "name": "Lumumba (2000)"
     },
     {
+      "slug": "trees-of-peace",
+      "name": "Trees of Peace (2021)"
+    },
+    {
       "slug": "nope",
       "name": "Nope (2022)"
     },
     {
-      "slug": "hollywood-shuffle",
-      "name": "Hollywood Shuffle (1987)"
-    },
-    {
-      "slug": "trees-of-peace",
-      "name": "Trees of Peace (2021)"
+      "slug": "jackies-back",
+      "name": "Jackie&#039;s Back! (1999)"
     },
     {
       "slug": "top-of-the-heap",
@@ -575,16 +587,12 @@
       "name": "Love &amp; Basketball (2000)"
     },
     {
-      "slug": "jackies-back",
-      "name": "Jackie&#039;s Back! (1999)"
+      "slug": "the-great-debaters",
+      "name": "The Great Debaters (2007)"
     },
     {
       "slug": "the-day-i-met-you",
       "name": "The Day I Met You (2023)"
-    },
-    {
-      "slug": "the-great-debaters",
-      "name": "The Great Debaters (2007)"
     },
     {
       "slug": "destiny-1997",
@@ -595,24 +603,24 @@
       "name": "Dao (2026)"
     },
     {
-      "slug": "ganja-hess",
-      "name": "Ganja &amp; Hess (1973)"
-    },
-    {
-      "slug": "long-way-home",
-      "name": "Long Way Home (2018)"
-    },
-    {
-      "slug": "he-got-game",
-      "name": "He Got Game (1998)"
+      "slug": "novitiate",
+      "name": "Novitiate (2017)"
     },
     {
       "slug": "rosewood",
       "name": "Rosewood (1997)"
     },
     {
-      "slug": "novitiate",
-      "name": "Novitiate (2017)"
+      "slug": "ganja-hess",
+      "name": "Ganja &amp; Hess (1973)"
+    },
+    {
+      "slug": "he-got-game",
+      "name": "He Got Game (1998)"
+    },
+    {
+      "slug": "long-way-home",
+      "name": "Long Way Home (2018)"
     },
     {
       "slug": "ceddo",
@@ -625,6 +633,10 @@
     {
       "slug": "the-learning-tree",
       "name": "The Learning Tree (1969)"
+    },
+    {
+      "slug": "a-dry-white-season",
+      "name": "A Dry White Season (1989)"
     },
     {
       "slug": "shes-gotta-have-it",
@@ -647,36 +659,36 @@
       "name": "Residue (2020)"
     },
     {
+      "slug": "animol",
+      "name": "Animol (2026)"
+    },
+    {
       "slug": "is-god-is",
       "name": "Is God Is (2026)"
-    },
-    {
-      "slug": "a-dry-white-season",
-      "name": "A Dry White Season (1989)"
-    },
-    {
-      "slug": "the-negotiator",
-      "name": "The Negotiator (1998)"
     },
     {
       "slug": "antwone-fisher",
       "name": "Antwone Fisher (2002)"
     },
     {
-      "slug": "friday",
-      "name": "Friday (1995)"
+      "slug": "the-negotiator",
+      "name": "The Negotiator (1998)"
     },
     {
-      "slug": "michael-2026",
-      "name": "Michael (2026)"
+      "slug": "marie-madeleine",
+      "name": "Marie Madeleine (2026)"
+    },
+    {
+      "slug": "friday",
+      "name": "Friday (1995)"
     },
     {
       "slug": "juice",
       "name": "Juice (1992)"
     },
     {
-      "slug": "i-like-it-like-that",
-      "name": "I Like It Like That (1994)"
+      "slug": "a-screaming-man",
+      "name": "A Screaming Man (2010)"
     },
     {
       "slug": "the-wood",
@@ -687,28 +699,36 @@
       "name": "Living (2022)"
     },
     {
-      "slug": "a-screaming-man",
-      "name": "A Screaming Man (2010)"
-    },
-    {
       "slug": "dead-presidents",
       "name": "Dead Presidents (1995)"
+    },
+    {
+      "slug": "michael-2026",
+      "name": "Michael (2026)"
+    },
+    {
+      "slug": "i-like-it-like-that",
+      "name": "I Like It Like That (1994)"
     },
     {
       "slug": "farewell-amor",
       "name": "Farewell Amor (2020)"
     },
     {
-      "slug": "welcome-ii-the-terrordome",
-      "name": "Welcome II the Terrordome (1995)"
+      "slug": "lingui-the-sacred-bonds",
+      "name": "Lingui, the Sacred Bonds (2021)"
     },
     {
       "slug": "rafiki-2018",
       "name": "Rafiki (2018)"
     },
     {
-      "slug": "lingui-the-sacred-bonds",
-      "name": "Lingui, the Sacred Bonds (2021)"
+      "slug": "welcome-ii-the-terrordome",
+      "name": "Welcome II the Terrordome (1995)"
+    },
+    {
+      "slug": "the-secret-life-of-bees",
+      "name": "The Secret Life of Bees (2008)"
     },
     {
       "slug": "brother-2022",
@@ -719,40 +739,44 @@
       "name": "Just Another Girl on the I.R.T. (1992)"
     },
     {
-      "slug": "the-secret-life-of-bees",
-      "name": "The Secret Life of Bees (2008)"
-    },
-    {
       "slug": "creed-ii",
       "name": "Creed II (2018)"
-    },
-    {
-      "slug": "test-pattern",
-      "name": "Test Pattern (2019)"
     },
     {
       "slug": "the-color-purple-2023",
       "name": "The Color Purple (2023)"
     },
     {
-      "slug": "the-double-2013",
-      "name": "The Double (2013)"
+      "slug": "test-pattern",
+      "name": "Test Pattern (2019)"
     },
     {
-      "slug": "clarissa-2026",
-      "name": "Clarissa (2026)"
+      "slug": "the-double-2013",
+      "name": "The Double (2013)"
     },
     {
       "slug": "suncoast",
       "name": "Suncoast (2024)"
     },
     {
+      "slug": "clarissa-2026",
+      "name": "Clarissa (2026)"
+    },
+    {
       "slug": "the-village-next-to-paradise",
       "name": "The Village Next to Paradise (2024)"
     },
     {
+      "slug": "on-behalf-of-my-son",
+      "name": "On Behalf of My Son (2026)"
+    },
+    {
       "slug": "summer-of-sam",
       "name": "Summer of Sam (1999)"
+    },
+    {
+      "slug": "men-of-honor",
+      "name": "Men of Honor (2000)"
     },
     {
       "slug": "you-will-die-at-twenty",
@@ -763,16 +787,12 @@
       "name": "Moffie (2019)"
     },
     {
-      "slug": "men-of-honor",
-      "name": "Men of Honor (2000)"
+      "slug": "baadasssss",
+      "name": "Baadasssss! (2003)"
     },
     {
       "slug": "bruiser-2022",
       "name": "Bruiser (2022)"
-    },
-    {
-      "slug": "baadasssss",
-      "name": "Baadasssss! (2003)"
     },
     {
       "slug": "miss-juneteenth",
@@ -783,20 +803,20 @@
       "name": "Widows (2018)"
     },
     {
-      "slug": "mami-wata-2023",
-      "name": "Mami Wata (2023)"
-    },
-    {
-      "slug": "pretty-red-dress",
-      "name": "Pretty Red Dress (2022)"
-    },
-    {
       "slug": "roll-bounce",
       "name": "Roll Bounce (2005)"
     },
     {
       "slug": "our-father-the-devil",
       "name": "Our Father, the Devil (2021)"
+    },
+    {
+      "slug": "mami-wata-2023",
+      "name": "Mami Wata (2023)"
+    },
+    {
+      "slug": "pretty-red-dress",
+      "name": "Pretty Red Dress (2022)"
     },
     {
       "slug": "neptune-frost",
@@ -811,32 +831,44 @@
       "name": "ATL (2006)"
     },
     {
-      "slug": "the-last-tree",
-      "name": "The Last Tree (2019)"
-    },
-    {
       "slug": "origin-2023-1",
       "name": "Origin (2023)"
     },
     {
-      "slug": "the-harder-they-fall-2021",
-      "name": "The Harder They Fall (2021)"
-    },
-    {
-      "slug": "baps",
-      "name": "B.A.P.S (1997)"
+      "slug": "the-last-tree",
+      "name": "The Last Tree (2019)"
     },
     {
       "slug": "freda",
       "name": "Freda (2021)"
     },
     {
+      "slug": "mussum-o-filmis",
+      "name": "Mussum, o Filmis (2023)"
+    },
+    {
+      "slug": "baps",
+      "name": "B.A.P.S (1997)"
+    },
+    {
+      "slug": "the-harder-they-fall-2021",
+      "name": "The Harder They Fall (2021)"
+    },
+    {
       "slug": "belle-2013",
       "name": "Belle (2013)"
     },
     {
+      "slug": "dreamers-2025",
+      "name": "Dreamers (2025)"
+    },
+    {
       "slug": "xala",
       "name": "Xala (1975)"
+    },
+    {
+      "slug": "white-house-2024",
+      "name": "White House (2024)"
     },
     {
       "slug": "ma-raineys-black-bottom",
@@ -855,40 +887,40 @@
       "name": "Jungle Fever (1991)"
     },
     {
-      "slug": "dope-2015",
-      "name": "Dope (2015)"
-    },
-    {
       "slug": "tendaberry",
       "name": "Tendaberry (2024)"
-    },
-    {
-      "slug": "talk-to-me",
-      "name": "Talk to Me (2007)"
     },
     {
       "slug": "one-true-thing",
       "name": "One True Thing (1998)"
     },
     {
+      "slug": "dope-2015",
+      "name": "Dope (2015)"
+    },
+    {
+      "slug": "talk-to-me",
+      "name": "Talk to Me (2007)"
+    },
+    {
       "slug": "petey-wheatstraw",
       "name": "Petey Wheatstraw (1977)"
-    },
-    {
-      "slug": "clemency",
-      "name": "Clemency (2019)"
-    },
-    {
-      "slug": "the-equalizer",
-      "name": "The Equalizer (2014)"
     },
     {
       "slug": "rags",
       "name": "Rags (2012)"
     },
     {
+      "slug": "the-equalizer",
+      "name": "The Equalizer (2014)"
+    },
+    {
       "slug": "girl-6",
       "name": "Girl 6 (1996)"
+    },
+    {
+      "slug": "clemency",
+      "name": "Clemency (2019)"
     },
     {
       "slug": "swing-kids",
@@ -935,72 +967,40 @@
       "name": "Imperial Dreams (2014)"
     },
     {
-      "slug": "dear-white-people",
-      "name": "Dear White People (2014)"
-    },
-    {
-      "slug": "the-glass-shield",
-      "name": "The Glass Shield (1994)"
-    },
-    {
       "slug": "the-butler",
       "name": "The Butler (2013)"
+    },
+    {
+      "slug": "dear-white-people",
+      "name": "Dear White People (2014)"
     },
     {
       "slug": "gridlockd",
       "name": "Gridlock&#039;d (1997)"
     },
     {
-      "slug": "omen-2023",
-      "name": "Omen (2023)"
+      "slug": "the-glass-shield",
+      "name": "The Glass Shield (1994)"
     },
     {
-      "slug": "the-last-dragon",
-      "name": "The Last Dragon (1985)"
+      "slug": "omen-2023",
+      "name": "Omen (2023)"
     },
     {
       "slug": "harriet",
       "name": "Harriet (2019)"
     },
     {
+      "slug": "the-last-dragon",
+      "name": "The Last Dragon (1985)"
+    },
+    {
       "slug": "ruby-bridges",
       "name": "Ruby Bridges (1998)"
     },
     {
-      "slug": "bessie",
-      "name": "Bessie (2015)"
-    },
-    {
-      "slug": "creed-iii",
-      "name": "Creed III (2023)"
-    },
-    {
-      "slug": "tales-from-the-crypt-demon-knight",
-      "name": "Tales from the Crypt: Demon Knight (1995)"
-    },
-    {
-      "slug": "soul-food",
-      "name": "Soul Food (1997)"
-    },
-    {
-      "slug": "law-abiding-citizen",
-      "name": "Law Abiding Citizen (2009)"
-    },
-    {
-      "slug": "cotton-comes-to-harlem",
-      "name": "Cotton Comes to Harlem (1970)"
-    },
-    {
-      "slug": "within-our-gates",
-      "name": "Within Our Gates (1920)"
-    },
-    {
-      "slug": "felicite-2017",
-      "name": "Félicité (2017)"
-    },
-    {
-      "slug": "saloum",
-      "name": "Saloum (2021)"
+      "slug": "our-secret-2026",
+      "name": "Our Secret (2026)"
     }
   ]
 }

@@ -55,6 +55,10 @@
     "tmdb_id": 1100988,
     "tmdb_type": "movie"
   },
+  "28-years-later-the-bone-temple": {
+    "tmdb_id": 1272837,
+    "tmdb_type": "movie"
+  },
   "30-days-of-night": {
     "tmdb_id": 4513,
     "tmdb_type": "movie"
@@ -571,6 +575,10 @@
     "tmdb_id": 507076,
     "tmdb_type": "movie"
   },
+  "close-encounters-of-the-third-kind": {
+    "tmdb_id": 840,
+    "tmdb_type": "movie"
+  },
   "cloud-atlas": {
     "tmdb_id": 83542,
     "tmdb_type": "movie"
@@ -597,6 +605,10 @@
   },
   "conclave": {
     "tmdb_id": 974576,
+    "tmdb_type": "movie"
+  },
+  "coraline": {
+    "tmdb_id": 14836,
     "tmdb_type": "movie"
   },
   "cowboy-bebop": {
@@ -1061,6 +1073,10 @@
   },
   "good-boy-2025": {
     "tmdb_id": 1422096,
+    "tmdb_type": "movie"
+  },
+  "good-luck-have-fun-dont-die": {
+    "tmdb_id": 1119449,
     "tmdb_type": "movie"
   },
   "good-luck-to-you-leo-grande": {
@@ -1563,6 +1579,10 @@
     "tmdb_id": 49444,
     "tmdb_type": "movie"
   },
+  "la-bola-negra": {
+    "tmdb_id": 1422041,
+    "tmdb_type": "movie"
+  },
   "la-chimera": {
     "tmdb_id": 837335,
     "tmdb_type": "movie"
@@ -1831,6 +1851,10 @@
     "tmdb_id": 241,
     "tmdb_type": "movie"
   },
+  "neo-tokyo": {
+    "tmdb_id": 37433,
+    "tmdb_type": "movie"
+  },
   "nerve-2016": {
     "tmdb_id": 328387,
     "tmdb_type": "movie"
@@ -2067,6 +2091,10 @@
     "tmdb_id": 766507,
     "tmdb_type": "movie"
   },
+  "primetime-2026": {
+    "tmdb_id": 1375441,
+    "tmdb_type": "movie"
+  },
   "prince-of-persia-the-sands-of-time": {
     "tmdb_id": 9543,
     "tmdb_type": "movie"
@@ -2133,6 +2161,10 @@
   },
   "resident-evil": {
     "tmdb_id": 1576,
+    "tmdb_type": "movie"
+  },
+  "resident-evil-2026": {
+    "tmdb_id": 1423191,
     "tmdb_type": "movie"
   },
   "resident-evil-afterlife": {
@@ -2669,6 +2701,10 @@
   },
   "the-dictator-2012": {
     "tmdb_id": 76493,
+    "tmdb_type": "movie"
+  },
+  "the-drama": {
+    "tmdb_id": 1325734,
     "tmdb_type": "movie"
   },
   "the-emperors-new-groove": {

@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-07",
   "username": "osvajorge",
   "totals": {
-    "films": 856,
-    "hours": 1564,
-    "directors": 546,
+    "films": 865,
+    "hours": 1581,
+    "directors": 553,
     "countries": 48,
     "longest_streak_weeks": 16,
     "multi_film_days": 45
   },
   "coverage": {
-    "films_total": 856,
-    "films_with_a_date": 313,
-    "films_with_a_rating": 854,
-    "films_with_tmdb_data": 817
+    "films_total": 865,
+    "films_with_a_date": 322,
+    "films_with_a_rating": 863,
+    "films_with_tmdb_data": 826
   },
   "row_totals": {
     "genres.most_watched": 19,
     "genres.highest_rated": 19,
-    "countries.most_watched": 48,
-    "countries.highest_rated": 20,
+    "countries.most_watched": 49,
+    "countries.highest_rated": 21,
     "languages.most_watched": 69,
     "languages.highest_rated": 26,
-    "cast": 32336,
-    "directors": 546,
-    "studios": 1335,
+    "cast": 32605,
+    "directors": 553,
+    "studios": 1348,
     "collections": 208,
     "world_map": 48,
-    "extras.director_completeness": 164,
+    "extras.director_completeness": 165,
     "extras.lucky_director": 23,
     "extras.unlucky_director": 23,
-    "extras.contrarian_index.hotter_than_crowd": 345,
-    "extras.contrarian_index.colder_than_crowd": 468,
-    "extras.obscurity.most_obscure": 817,
-    "extras.obscurity.most_popular": 817,
+    "extras.contrarian_index.hotter_than_crowd": 352,
+    "extras.contrarian_index.colder_than_crowd": 469,
+    "extras.obscurity.most_obscure": 826,
+    "extras.obscurity.most_popular": 826,
     "extras.liked_but_low": 2,
-    "extras.background_actor": 1102,
-    "extras.crew_most_watched.composer": 403,
-    "extras.crew_most_watched.cinematographer": 457,
-    "extras.crew_most_watched.editor": 630,
-    "extras.crew_most_watched.writer": 964,
-    "extras.title_words": 1154,
+    "extras.background_actor": 1115,
+    "extras.crew_most_watched.composer": 406,
+    "extras.crew_most_watched.cinematographer": 465,
+    "extras.crew_most_watched.editor": 635,
+    "extras.crew_most_watched.writer": 974,
+    "extras.title_words": 1166,
     "list_progress": 16
   },
   "by_year": [
     {
       "year": 2026,
-      "films": 31,
-      "diary": 31,
+      "films": 40,
+      "diary": 40,
       "ratings": {
         "0.5": 1,
         "1.0": 1,
         "2.5": 3,
-        "3.0": 6,
-        "3.5": 5,
-        "4.0": 8,
-        "4.5": 5,
-        "5.0": 2
+        "3.0": 7,
+        "3.5": 7,
+        "4.0": 11,
+        "4.5": 7,
+        "5.0": 3
       }
     },
     {
@@ -140,13 +140,13 @@
     },
     {
       "decade": 1970,
-      "films": 12,
-      "average_rating": 3.96
+      "films": 13,
+      "average_rating": 3.88
     },
     {
       "decade": 1980,
-      "films": 19,
-      "average_rating": 3.89
+      "films": 20,
+      "average_rating": 3.88
     },
     {
       "decade": 1990,
@@ -155,7 +155,7 @@
     },
     {
       "decade": 2000,
-      "films": 161,
+      "films": 162,
       "average_rating": 3.35
     },
     {
@@ -165,55 +165,55 @@
     },
     {
       "decade": 2020,
-      "films": 270,
-      "average_rating": 3.42
+      "films": 276,
+      "average_rating": 3.44
     }
   ],
   "genres": {
     "most_watched": [
       {
         "name": "Drama",
-        "count": 282
+        "count": 286
       },
       {
         "name": "Action",
-        "count": 259
+        "count": 260
       },
       {
         "name": "Adventure",
-        "count": 227
+        "count": 230
       },
       {
         "name": "Comedy",
-        "count": 196
+        "count": 198
       },
       {
         "name": "Science Fiction",
-        "count": 191
+        "count": 196
       },
       {
         "name": "Thriller",
-        "count": 187
+        "count": 189
       },
       {
         "name": "Fantasy",
-        "count": 157
+        "count": 159
       },
       {
         "name": "Animation",
-        "count": 139
+        "count": 141
       },
       {
         "name": "Horror",
-        "count": 134
+        "count": 137
       },
       {
         "name": "Family",
-        "count": 122
+        "count": 123
       },
       {
         "name": "Crime",
-        "count": 120
+        "count": 121
       },
       {
         "name": "Mystery",
@@ -221,7 +221,7 @@
       },
       {
         "name": "Romance",
-        "count": 57
+        "count": 58
       },
       {
         "name": "History",
@@ -229,7 +229,7 @@
       },
       {
         "name": "War",
-        "count": 25
+        "count": 26
       },
       {
         "name": "Documentary",
@@ -251,8 +251,8 @@
     "highest_rated": [
       {
         "name": "War",
-        "average": 3.96,
-        "count": 25
+        "average": 4.0,
+        "count": 26
       },
       {
         "name": "Western",
@@ -266,13 +266,13 @@
       },
       {
         "name": "Drama",
-        "average": 3.65,
-        "count": 282
+        "average": 3.66,
+        "count": 286
       },
       {
         "name": "Crime",
         "average": 3.63,
-        "count": 120
+        "count": 121
       },
       {
         "name": "History",
@@ -282,12 +282,12 @@
       {
         "name": "Animation",
         "average": 3.57,
-        "count": 138
+        "count": 140
       },
       {
         "name": "Thriller",
-        "average": 3.52,
-        "count": 187
+        "average": 3.53,
+        "count": 189
       },
       {
         "name": "Mystery",
@@ -295,44 +295,44 @@
         "count": 82
       },
       {
+        "name": "Science Fiction",
+        "average": 3.31,
+        "count": 196
+      },
+      {
         "name": "Comedy",
+        "average": 3.3,
+        "count": 197
+      },
+      {
+        "name": "Horror",
         "average": 3.29,
-        "count": 195
+        "count": 137
       },
       {
         "name": "Romance",
         "average": 3.29,
-        "count": 57
-      },
-      {
-        "name": "Science Fiction",
-        "average": 3.29,
-        "count": 191
+        "count": 58
       },
       {
         "name": "Action",
-        "average": 3.27,
-        "count": 259
-      },
-      {
-        "name": "Horror",
-        "average": 3.27,
-        "count": 134
+        "average": 3.28,
+        "count": 260
       },
       {
         "name": "Adventure",
-        "average": 3.26,
-        "count": 227
+        "average": 3.27,
+        "count": 230
       },
       {
         "name": "Fantasy",
         "average": 3.23,
-        "count": 157
+        "count": 159
       },
       {
         "name": "Family",
-        "average": 3.03,
-        "count": 122
+        "average": 3.04,
+        "count": 123
       },
       {
         "name": "Music",
@@ -354,19 +354,19 @@
       },
       {
         "name": "United Kingdom",
-        "count": 121
+        "count": 123
       },
       {
         "name": "France",
-        "count": 80
+        "count": 82
       },
       {
         "name": "Japan",
-        "count": 51
+        "count": 52
       },
       {
         "name": "Germany",
-        "count": 43
+        "count": 45
       },
       {
         "name": "Canada",
@@ -377,11 +377,11 @@
         "count": 22
       },
       {
-        "name": "Australia",
-        "count": 17
+        "name": "Spain",
+        "count": 18
       },
       {
-        "name": "Spain",
+        "name": "Australia",
         "count": 17
       },
       {
@@ -425,6 +425,10 @@
         "count": 7
       },
       {
+        "name": "United States",
+        "count": 7
+      },
+      {
         "name": "Brazil",
         "count": 5
       },
@@ -442,10 +446,6 @@
       },
       {
         "name": "India",
-        "count": 3
-      },
-      {
-        "name": "Soviet Union",
         "count": 3
       }
     ],
@@ -476,24 +476,34 @@
         "count": 7
       },
       {
+        "name": "United States",
+        "average": 3.93,
+        "count": 7
+      },
+      {
         "name": "Denmark",
         "average": 3.81,
         "count": 8
       },
       {
         "name": "Japan",
-        "average": 3.75,
-        "count": 51
+        "average": 3.74,
+        "count": 52
       },
       {
         "name": "France",
-        "average": 3.7,
-        "count": 80
+        "average": 3.72,
+        "count": 82
       },
       {
         "name": "Luxembourg",
         "average": 3.64,
         "count": 7
+      },
+      {
+        "name": "Spain",
+        "average": 3.61,
+        "count": 18
       },
       {
         "name": "Canada",
@@ -506,14 +516,9 @@
         "count": 12
       },
       {
-        "name": "Spain",
-        "average": 3.53,
-        "count": 17
-      },
-      {
         "name": "United Kingdom",
         "average": 3.51,
-        "count": 121
+        "count": 123
       },
       {
         "name": "New Zealand",
@@ -526,14 +531,14 @@
         "count": 15
       },
       {
+        "name": "Germany",
+        "average": 3.43,
+        "count": 45
+      },
+      {
         "name": "Australia",
         "average": 3.41,
         "count": 17
-      },
-      {
-        "name": "Germany",
-        "average": 3.4,
-        "count": 43
       },
       {
         "name": "Mexico",
@@ -556,19 +561,19 @@
     "most_watched": [
       {
         "name": "English",
-        "count": 697
+        "count": 705
       },
       {
         "name": "Spanish",
-        "count": 129
+        "count": 131
       },
       {
         "name": "French",
-        "count": 116
+        "count": 117
       },
       {
         "name": "Japanese",
-        "count": 89
+        "count": 90
       },
       {
         "name": "German",
@@ -580,7 +585,7 @@
       },
       {
         "name": "Italian",
-        "count": 44
+        "count": 45
       },
       {
         "name": "Mandarin",
@@ -619,12 +624,12 @@
         "count": 10
       },
       {
-        "name": "Vietnamese",
+        "name": "Hindi",
         "count": 7
       },
       {
-        "name": "Hindi",
-        "count": 6
+        "name": "Vietnamese",
+        "count": 7
       },
       {
         "name": "Dutch",
@@ -697,14 +702,9 @@
         "count": 58
       },
       {
-        "name": "Hindi",
-        "average": 3.67,
-        "count": 6
-      },
-      {
         "name": "Japanese",
         "average": 3.64,
-        "count": 89
+        "count": 90
       },
       {
         "name": "Cantonese",
@@ -717,9 +717,14 @@
         "count": 34
       },
       {
+        "name": "Hindi",
+        "average": 3.57,
+        "count": 7
+      },
+      {
         "name": "French",
         "average": 3.56,
-        "count": 116
+        "count": 117
       },
       {
         "name": "Hebrew",
@@ -738,8 +743,8 @@
       },
       {
         "name": "Italian",
-        "average": 3.4,
-        "count": 44
+        "average": 3.43,
+        "count": 45
       },
       {
         "name": "Russian",
@@ -753,18 +758,18 @@
       },
       {
         "name": "English",
-        "average": 3.31,
-        "count": 697
+        "average": 3.32,
+        "count": 705
+      },
+      {
+        "name": "Spanish",
+        "average": 3.26,
+        "count": 131
       },
       {
         "name": "Arabic",
         "average": 3.25,
         "count": 22
-      },
-      {
-        "name": "Spanish",
-        "average": 3.25,
-        "count": 129
       },
       {
         "name": "Thai",
@@ -839,6 +844,12 @@
       "profile_path": "/4K1HF10EvDjdaIoDAnWqFZjnmvk.jpg"
     },
     {
+      "tmdb_id": 5469,
+      "name": "Ralph Fiennes",
+      "count": 16,
+      "profile_path": "/tJr9GcmGNHhLVVEH3i7QYbj6hBi.jpg"
+    },
+    {
       "tmdb_id": 71580,
       "name": "Benedict Cumberbatch",
       "count": 15,
@@ -849,12 +860,6 @@
       "name": "Bradley Cooper",
       "count": 15,
       "profile_path": "/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg"
-    },
-    {
-      "tmdb_id": 5469,
-      "name": "Ralph Fiennes",
-      "count": 15,
-      "profile_path": "/tJr9GcmGNHhLVVEH3i7QYbj6hBi.jpg"
     },
     {
       "tmdb_id": 214701,
@@ -941,6 +946,12 @@
       "profile_path": "/AoRQOZRC0yINB0WeKnM569rV1wF.jpg"
     },
     {
+      "tmdb_id": 2037,
+      "name": "Cillian Murphy",
+      "count": 13,
+      "profile_path": "/2lKs67r7FI4bPu0AXxMUJZxmUXn.jpg"
+    },
+    {
       "tmdb_id": 18999,
       "name": "J.K. Simmons",
       "count": 13,
@@ -989,12 +1000,6 @@
       "profile_path": "/4TpgnS6l8YUXSne9Av9nda6mjxY.jpg"
     },
     {
-      "tmdb_id": 2037,
-      "name": "Cillian Murphy",
-      "count": 12,
-      "profile_path": "/2lKs67r7FI4bPu0AXxMUJZxmUXn.jpg"
-    },
-    {
       "tmdb_id": 1601441,
       "name": "Johnny Otto",
       "count": 12,
@@ -1037,6 +1042,12 @@
       "profile_path": "/dW5U5yrIIPmMjRThR9KT2xH6nTz.jpg"
     },
     {
+      "tmdb_id": 11288,
+      "name": "Robert Pattinson",
+      "count": 12,
+      "profile_path": "/sRUM2u8qLcsOaTm0jGJGlOEQhlQ.jpg"
+    },
+    {
       "tmdb_id": 31,
       "name": "Tom Hanks",
       "count": 12,
@@ -1077,12 +1088,6 @@
       "name": "Bill Murray",
       "count": 11,
       "profile_path": "/nnCsJc9x3ZiG3AFyiyc3FPehppy.jpg"
-    },
-    {
-      "tmdb_id": 543530,
-      "name": "Dave Bautista",
-      "count": 11,
-      "profile_path": "/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
     }
   ],
   "directors": [
@@ -1185,6 +1190,13 @@
       "profile_path": "/dr2yCgYtmNmO5vzjk9KNbjTpbzO.jpg"
     },
     {
+      "tmdb_id": 1704,
+      "name": "Gore Verbinski",
+      "count": 5,
+      "average_rating": 4.1,
+      "profile_path": "/rSQRdmLNAwdKxrtvBSSlBmWeSsj.jpg"
+    },
+    {
       "tmdb_id": 15218,
       "name": "James Gunn",
       "count": 5,
@@ -1239,6 +1251,13 @@
       "count": 5,
       "average_rating": 3.4,
       "profile_path": "/8gssvwiPrFRuFRlr5ruKx68k1Jl.jpg"
+    },
+    {
+      "tmdb_id": 488,
+      "name": "Steven Spielberg",
+      "count": 5,
+      "average_rating": 4.1,
+      "profile_path": "/tZxcg19YQ3e8fJ0pOs7hjlnmmr6.jpg"
     },
     {
       "tmdb_id": 12453,
@@ -1309,13 +1328,6 @@
       "count": 4,
       "average_rating": 2.88,
       "profile_path": "/pyGWo5mAwZ2Koe6leB2RjKd7vmc.jpg"
-    },
-    {
-      "tmdb_id": 1704,
-      "name": "Gore Verbinski",
-      "count": 4,
-      "average_rating": 4.0,
-      "profile_path": "/rSQRdmLNAwdKxrtvBSSlBmWeSsj.jpg"
     },
     {
       "tmdb_id": 10828,
@@ -1395,13 +1407,6 @@
       "profile_path": "/dux4DCDaL6c639DTXGiV7nm1wcN.jpg"
     },
     {
-      "tmdb_id": 488,
-      "name": "Steven Spielberg",
-      "count": 4,
-      "average_rating": 4.38,
-      "profile_path": "/tZxcg19YQ3e8fJ0pOs7hjlnmmr6.jpg"
-    },
-    {
       "tmdb_id": 57130,
       "name": "Todd Phillips",
       "count": 4,
@@ -1445,8 +1450,8 @@
     },
     {
       "name": "Columbia Pictures",
-      "count": 48,
-      "average_rating": 3.12
+      "count": 51,
+      "average_rating": 3.17
     },
     {
       "name": "20th Century Fox",
@@ -1464,14 +1469,14 @@
       "average_rating": 3.07
     },
     {
+      "name": "TSG Entertainment",
+      "count": 30,
+      "average_rating": 3.53
+    },
+    {
       "name": "Paramount Pictures",
       "count": 29,
       "average_rating": 3.34
-    },
-    {
-      "name": "TSG Entertainment",
-      "count": 29,
-      "average_rating": 3.5
     },
     {
       "name": "Walt Disney Pictures",
@@ -1489,14 +1494,14 @@
       "average_rating": 3.38
     },
     {
+      "name": "A24",
+      "count": 20,
+      "average_rating": 3.6
+    },
+    {
       "name": "Marvel Entertainment",
       "count": 19,
       "average_rating": 3.42
-    },
-    {
-      "name": "A24",
-      "count": 18,
-      "average_rating": 3.58
     },
     {
       "name": "Village Roadshow Pictures",
@@ -1786,6 +1791,11 @@
       "total": 13
     },
     {
+      "name": "28 Days/Weeks/Years Later Collection",
+      "seen": 4,
+      "total": 5
+    },
+    {
       "name": "The Purge Collection",
       "seen": 4,
       "total": 5
@@ -1899,11 +1909,6 @@
       "name": "X Collection",
       "seen": 2,
       "total": 3
-    },
-    {
-      "name": "28 Days/Weeks/Years Later Collection",
-      "seen": 3,
-      "total": 5
     },
     {
       "name": "Hotel Transylvania Collection",
@@ -2610,27 +2615,27 @@
     {
       "iso_3166_1": "US",
       "name": "United States of America",
-      "count": 653
+      "count": 660
     },
     {
       "iso_3166_1": "GB",
       "name": "United Kingdom",
-      "count": 121
+      "count": 123
     },
     {
       "iso_3166_1": "FR",
       "name": "France",
-      "count": 80
+      "count": 82
     },
     {
       "iso_3166_1": "JP",
       "name": "Japan",
-      "count": 51
+      "count": 52
     },
     {
       "iso_3166_1": "DE",
       "name": "Germany",
-      "count": 43
+      "count": 45
     },
     {
       "iso_3166_1": "CA",
@@ -2643,13 +2648,13 @@
       "count": 22
     },
     {
-      "iso_3166_1": "AU",
-      "name": "Australia",
-      "count": 17
-    },
-    {
       "iso_3166_1": "ES",
       "name": "Spain",
+      "count": 18
+    },
+    {
+      "iso_3166_1": "AU",
+      "name": "Australia",
       "count": 17
     },
     {
@@ -2852,7 +2857,7 @@
     {
       "id": "letterboxd-top-500",
       "title": "Letterboxd Top 500",
-      "seen": 94,
+      "seen": 96,
       "total": 500
     },
     {
@@ -2894,19 +2899,19 @@
     {
       "id": "1001-films",
       "title": "1001 Films To See Before You Die",
-      "seen": 82,
+      "seen": 83,
       "total": 1001
     },
     {
       "id": "tspdt-all-time",
       "title": "They Shoot Pictures All Time",
-      "seen": 77,
+      "seen": 78,
       "total": 1000
     },
     {
       "id": "tspdt-21st-century",
       "title": "They Shoot Pictures 21st Century",
-      "seen": 158,
+      "seen": 159,
       "total": 1000
     },
     {
@@ -2942,7 +2947,7 @@
     {
       "id": "top-250-horror",
       "title": "Top 250 Horror",
-      "seen": 34,
+      "seen": 37,
       "total": 250
     }
   ],
@@ -2967,15 +2972,15 @@
       },
       {
         "year": 2026,
-        "average": 3.52
+        "average": 3.62
       }
     ],
     "rewatch_rate": 0.015,
     "watchlist": {
-      "size": 1034,
-      "median_age_days": 1224,
+      "size": 1028,
+      "median_age_days": 1231,
       "conversion_rate": 0.018,
-      "estimated_date_share": 0.014
+      "estimated_date_share": 0.016
     },
     "heatmap": [
       {
@@ -4029,15 +4034,51 @@
       {
         "date": "2026-09-05",
         "count": 1
+      },
+      {
+        "date": "2026-09-22",
+        "count": 1
+      },
+      {
+        "date": "2026-10-18",
+        "count": 1
+      },
+      {
+        "date": "2026-10-23",
+        "count": 1
+      },
+      {
+        "date": "2026-11-10",
+        "count": 1
+      },
+      {
+        "date": "2026-11-18",
+        "count": 1
+      },
+      {
+        "date": "2026-11-28",
+        "count": 1
+      },
+      {
+        "date": "2026-12-02",
+        "count": 1
+      },
+      {
+        "date": "2026-12-04",
+        "count": 1
+      },
+      {
+        "date": "2026-12-06",
+        "count": 1
       }
     ],
     "runtime": {
-      "total_minutes": 93871,
+      "total_minutes": 94869,
       "median": 114,
       "distribution": [
         {
           "bucket": "under 60",
-          "count": 23
+          "count": 24
         },
         {
           "bucket": "60-89",
@@ -4045,15 +4086,15 @@
         },
         {
           "bucket": "90-119",
-          "count": 381
+          "count": 386
         },
         {
           "bucket": "120-149",
-          "count": 266
+          "count": 268
         },
         {
           "bucket": "150-179",
-          "count": 59
+          "count": 60
         },
         {
           "bucket": "180 and over",
@@ -4129,6 +4170,11 @@
         "filmography": 6
       },
       {
+        "name": "Zach Cregger",
+        "seen": 3,
+        "filmography": 6
+      },
+      {
         "name": "James Wong",
         "seen": 2,
         "filmography": 4
@@ -4199,6 +4245,11 @@
         "filmography": 11
       },
       {
+        "name": "Gore Verbinski",
+        "seen": 5,
+        "filmography": 14
+      },
+      {
         "name": "Wes Anderson",
         "seen": 8,
         "filmography": 23
@@ -4229,11 +4280,6 @@
         "filmography": 6
       },
       {
-        "name": "Zach Cregger",
-        "seen": 2,
-        "filmography": 6
-      },
-      {
         "name": "David Fincher",
         "seen": 6,
         "filmography": 19
@@ -4255,11 +4301,6 @@
       },
       {
         "name": "Anthony Russo",
-        "seen": 4,
-        "filmography": 14
-      },
-      {
-        "name": "Gore Verbinski",
         "seen": 4,
         "filmography": 14
       },
@@ -4646,11 +4687,11 @@
       ]
     },
     "obscurity": {
-      "median_vote_count": 5765,
+      "median_vote_count": 5670,
       "quartiles": [
-        2530,
-        5765,
-        11777
+        2493,
+        5670,
+        11733
       ],
       "most_obscure": [
         {
@@ -4858,7 +4899,7 @@
       ]
     },
     "release_recency": {
-      "median_days_after_release": 638,
+      "median_days_after_release": 618,
       "by_year": [
         {
           "year": 2023,
@@ -4874,12 +4915,12 @@
         },
         {
           "year": 2026,
-          "median_days": 334
+          "median_days": 321
         }
       ]
     },
     "half_star_usage": {
-      "half_star_share": 0.407,
+      "half_star_share": 0.408,
       "distribution": [
         {
           "rating": 0.5,
@@ -4903,23 +4944,23 @@
         },
         {
           "rating": 3.0,
-          "count": 195
+          "count": 196
         },
         {
           "rating": 3.5,
-          "count": 193
+          "count": 195
         },
         {
           "rating": 4.0,
-          "count": 187
+          "count": 190
         },
         {
           "rating": 4.5,
-          "count": 58
+          "count": 60
         },
         {
           "rating": 5.0,
-          "count": 71
+          "count": 72
         }
       ]
     },
@@ -4947,11 +4988,11 @@
       },
       {
         "weekday": "Tuesday",
-        "count": 33
+        "count": 35
       },
       {
         "weekday": "Wednesday",
-        "count": 49
+        "count": 51
       },
       {
         "weekday": "Thursday",
@@ -4959,15 +5000,15 @@
       },
       {
         "weekday": "Friday",
-        "count": 52
+        "count": 54
       },
       {
         "weekday": "Saturday",
-        "count": 58
+        "count": 59
       },
       {
         "weekday": "Sunday",
-        "count": 59
+        "count": 61
       }
     ],
     "month_seasonality": [
@@ -5005,19 +5046,19 @@
       },
       {
         "month": 9,
-        "count": 33
+        "count": 34
       },
       {
         "month": 10,
-        "count": 25
+        "count": 27
       },
       {
         "month": 11,
-        "count": 21
+        "count": 24
       },
       {
         "month": 12,
-        "count": 15
+        "count": 18
       }
     ],
     "logging_lag": {
@@ -5067,11 +5108,6 @@
         "average_rating": 4.4
       },
       {
-        "name": "Steven Spielberg",
-        "films": 4,
-        "average_rating": 4.38
-      },
-      {
         "name": "Christopher Nolan",
         "films": 11,
         "average_rating": 4.36
@@ -5092,6 +5128,11 @@
         "average_rating": 4.27
       },
       {
+        "name": "Gore Verbinski",
+        "films": 5,
+        "average_rating": 4.1
+      },
+      {
         "name": "Matthew Vaughn",
         "films": 5,
         "average_rating": 4.1
@@ -5102,17 +5143,17 @@
         "average_rating": 4.1
       },
       {
+        "name": "Steven Spielberg",
+        "films": 5,
+        "average_rating": 4.1
+      },
+      {
         "name": "Quentin Tarantino",
         "films": 8,
         "average_rating": 4.06
       },
       {
         "name": "Chad Stahelski",
-        "films": 4,
-        "average_rating": 4.0
-      },
-      {
-        "name": "Gore Verbinski",
         "films": 4,
         "average_rating": 4.0
       },
@@ -5629,13 +5670,13 @@
           "count": 12
         },
         {
-          "tmdb_id": 37,
-          "name": "Alan Silvestri",
-          "count": 11
-        },
-        {
           "tmdb_id": 491,
           "name": "John Williams",
+          "count": 12
+        },
+        {
+          "tmdb_id": 37,
+          "name": "Alan Silvestri",
           "count": 11
         },
         {
@@ -5704,6 +5745,11 @@
           "count": 8
         },
         {
+          "tmdb_id": 582922,
+          "name": "Daniel Pemberton",
+          "count": 7
+        },
+        {
           "tmdb_id": 1729,
           "name": "James Horner",
           "count": 7
@@ -5722,11 +5768,6 @@
           "tmdb_id": 153,
           "name": "Thomas Newman",
           "count": 7
-        },
-        {
-          "tmdb_id": 582922,
-          "name": "Daniel Pemberton",
-          "count": 6
         },
         {
           "tmdb_id": 9039,
@@ -5846,6 +5887,11 @@
           "count": 8
         },
         {
+          "tmdb_id": 120,
+          "name": "Dariusz Wolski",
+          "count": 8
+        },
+        {
           "tmdb_id": 7988,
           "name": "Jeremy Lasky",
           "count": 8
@@ -5868,11 +5914,6 @@
         {
           "tmdb_id": 1313,
           "name": "Andrew Lesnie",
-          "count": 7
-        },
-        {
-          "tmdb_id": 120,
-          "name": "Dariusz Wolski",
           "count": 7
         },
         {
@@ -6118,6 +6159,11 @@
           "count": 8
         },
         {
+          "tmdb_id": 1722,
+          "name": "Craig Wood",
+          "count": 8
+        },
+        {
           "tmdb_id": 6051,
           "name": "David Brenner",
           "count": 8
@@ -6131,11 +6177,6 @@
           "tmdb_id": 15349,
           "name": "Maryann Brandon",
           "count": 8
-        },
-        {
-          "tmdb_id": 1722,
-          "name": "Craig Wood",
-          "count": 7
         },
         {
           "tmdb_id": 11455,
@@ -6158,6 +6199,11 @@
           "count": 7
         },
         {
+          "tmdb_id": 493,
+          "name": "Michael Kahn",
+          "count": 7
+        },
+        {
           "tmdb_id": 38805,
           "name": "Andrew Weisblum",
           "count": 6
@@ -6170,11 +6216,6 @@
         {
           "tmdb_id": 7784,
           "name": "Bob Ducsay",
-          "count": 6
-        },
-        {
-          "tmdb_id": 493,
-          "name": "Michael Kahn",
           "count": 6
         },
         {
@@ -6375,6 +6416,11 @@
           "count": 8
         },
         {
+          "tmdb_id": 2036,
+          "name": "Alex Garland",
+          "count": 7
+        },
+        {
           "tmdb_id": 5551,
           "name": "Christopher Markus",
           "count": 7
@@ -6398,11 +6444,6 @@
           "tmdb_id": 1706,
           "name": "Terry Rossio",
           "count": 7
-        },
-        {
-          "tmdb_id": 2036,
-          "name": "Alex Garland",
-          "count": 6
         },
         {
           "tmdb_id": 58191,
@@ -6500,6 +6541,11 @@
           "count": 5
         },
         {
+          "tmdb_id": 2104243,
+          "name": "Shay Hatten",
+          "count": 5
+        },
+        {
           "tmdb_id": 12453,
           "name": "Wong Kar-Wai",
           "count": 5
@@ -6583,17 +6629,12 @@
           "tmdb_id": 4762,
           "name": "Paul Thomas Anderson",
           "count": 4
-        },
-        {
-          "tmdb_id": 138781,
-          "name": "Robert Eggers",
-          "count": 4
         }
       ]
     },
     "life_in_days": {
-      "days": 65.2,
-      "would_end_on": "2027-02-03"
+      "days": 65.9,
+      "would_end_on": "2027-02-10"
     },
     "extremes": {
       "shortest": {
@@ -6622,8 +6663,8 @@
       "buckets": [
         {
           "range": "under 60",
-          "films": 22,
-          "average_rating": 3.34
+          "films": 23,
+          "average_rating": 3.35
         },
         {
           "range": "60-89",
@@ -6632,18 +6673,18 @@
         },
         {
           "range": "90-119",
-          "films": 381,
-          "average_rating": 3.33
+          "films": 386,
+          "average_rating": 3.34
         },
         {
           "range": "120-149",
-          "films": 266,
+          "films": 268,
           "average_rating": 3.36
         },
         {
           "range": "150-179",
-          "films": 59,
-          "average_rating": 3.97
+          "films": 60,
+          "average_rating": 3.98
         },
         {
           "range": "180 and over",
@@ -6706,6 +6747,10 @@
         "count": 10
       },
       {
+        "word": "evil",
+        "count": 9
+      },
+      {
         "word": "harry",
         "count": 9
       },
@@ -6723,10 +6768,6 @@
       },
       {
         "word": "arc",
-        "count": 8
-      },
-      {
-        "word": "evil",
         "count": 8
       },
       {
@@ -6762,6 +6803,10 @@
         "count": 7
       },
       {
+        "word": "resident",
+        "count": 7
+      },
+      {
         "word": "star",
         "count": 7
       },
@@ -6776,6 +6821,10 @@
       {
         "word": "you",
         "count": 7
+      },
+      {
+        "word": "don",
+        "count": 6
       },
       {
         "word": "fast",
@@ -6794,10 +6843,6 @@
         "count": 6
       },
       {
-        "word": "resident",
-        "count": 6
-      },
-      {
         "word": "street",
         "count": 6
       },
@@ -6807,10 +6852,6 @@
       },
       {
         "word": "american",
-        "count": 5
-      },
-      {
-        "word": "beasts",
         "count": 5
       }
     ]

@@ -11,10 +11,6 @@
       "name": "Spirited Away (2001)"
     },
     {
-      "slug": "wildwood-2026",
-      "name": "Wildwood (2026)"
-    },
-    {
       "slug": "spider-man-across-the-spider-verse",
       "name": "Spider-Man: Across the Spider-Verse (2023)"
     },
@@ -31,6 +27,10 @@
       "name": "Perfect Blue (1997)"
     },
     {
+      "slug": "wildwood-2026",
+      "name": "Wildwood (2026)"
+    },
+    {
       "slug": "howls-moving-castle",
       "name": "Howl&#039;s Moving Castle (2004)"
     },
@@ -39,12 +39,12 @@
       "name": "It&#039;s Such a Beautiful Day (2012)"
     },
     {
-      "slug": "fantastic-mr-fox",
-      "name": "Fantastic Mr. Fox (2009)"
-    },
-    {
       "slug": "song-of-the-sea",
       "name": "Song of the Sea (2014)"
+    },
+    {
+      "slug": "fantastic-mr-fox",
+      "name": "Fantastic Mr. Fox (2009)"
     },
     {
       "slug": "evangelion-3010-thrice-upon-a-time",
@@ -71,12 +71,12 @@
       "name": "Mary and Max (2009)"
     },
     {
-      "slug": "the-tale-of-the-princess-kaguya",
-      "name": "The Tale of The Princess Kaguya (2013)"
-    },
-    {
       "slug": "tokyo-godfathers",
       "name": "Tokyo Godfathers (2003)"
+    },
+    {
+      "slug": "the-tale-of-the-princess-kaguya",
+      "name": "The Tale of The Princess Kaguya (2013)"
     },
     {
       "slug": "the-first-slam-dunk",
@@ -123,12 +123,12 @@
       "name": "Ratatouille (2007)"
     },
     {
-      "slug": "flee-2021",
-      "name": "Flee (2021)"
-    },
-    {
       "slug": "azur-asmar-the-princes-quest",
       "name": "Azur &amp; Asmar: The Princes&#039; Quest (2006)"
+    },
+    {
+      "slug": "flee-2021",
+      "name": "Flee (2021)"
     },
     {
       "slug": "the-wild-robot",
@@ -143,12 +143,12 @@
       "name": "Revolutionary Girl Utena: The Movie (1999)"
     },
     {
-      "slug": "coraline",
-      "name": "Coraline (2009)"
-    },
-    {
       "slug": "nausicaa-of-the-valley-of-the-wind",
       "name": "Nausicaä of the Valley of the Wind (1984)"
+    },
+    {
+      "slug": "coraline",
+      "name": "Coraline (2009)"
     },
     {
       "slug": "vampire-hunter-d-bloodlust",
@@ -175,44 +175,48 @@
       "name": "Ernest &amp; Celestine (2012)"
     },
     {
-      "slug": "mind-game",
-      "name": "Mind Game (2004)"
-    },
-    {
       "slug": "blue-giant",
       "name": "Blue Giant (2023)"
+    },
+    {
+      "slug": "mind-game",
+      "name": "Mind Game (2004)"
     },
     {
       "slug": "memoir-of-a-snail",
       "name": "Memoir of a Snail (2024)"
     },
     {
+      "slug": "mulan",
+      "name": "Mulan (1998)"
+    },
+    {
       "slug": "patlabor-2-the-movie",
       "name": "Patlabor 2: The Movie (1993)"
-    },
-    {
-      "slug": "how-to-train-your-dragon",
-      "name": "How to Train Your Dragon (2010)"
-    },
-    {
-      "slug": "crayon-shinchan-the-movie-the-storm-called-2001",
-      "name": "Crayon Shinchan the Movie: The Storm Called: The Adult Empire Strikes Back (2001)"
     },
     {
       "slug": "iron-boy",
       "name": "Iron Boy (2026)"
     },
     {
-      "slug": "redline",
-      "name": "Redline (2009)"
-    },
-    {
-      "slug": "kikis-delivery-service",
-      "name": "Kiki&#039;s Delivery Service (1989)"
+      "slug": "how-to-train-your-dragon",
+      "name": "How to Train Your Dragon (2010)"
     },
     {
       "slug": "chiikawa-the-movie-the-secret-of-the-mermaid",
       "name": "Chiikawa the Movie: The Secret of the Mermaid Island (2026)"
+    },
+    {
+      "slug": "redline",
+      "name": "Redline (2009)"
+    },
+    {
+      "slug": "crayon-shinchan-the-movie-the-storm-called-2001",
+      "name": "Crayon Shinchan the Movie: The Storm Called: The Adult Empire Strikes Back (2001)"
+    },
+    {
+      "slug": "kikis-delivery-service",
+      "name": "Kiki&#039;s Delivery Service (1989)"
     },
     {
       "slug": "princes-and-princesses",
@@ -231,6 +235,10 @@
       "name": "Ponyo (2008)"
     },
     {
+      "slug": "in-this-corner-of-the-world",
+      "name": "In This Corner of the World (2016)"
+    },
+    {
       "slug": "puss-in-boots-the-last-wish",
       "name": "Puss in Boots: The Last Wish (2022)"
     },
@@ -239,16 +247,8 @@
       "name": "Wolf Children (2012)"
     },
     {
-      "slug": "in-this-corner-of-the-world",
-      "name": "In This Corner of the World (2016)"
-    },
-    {
       "slug": "the-wind-rises",
       "name": "The Wind Rises (2013)"
-    },
-    {
-      "slug": "ne-zha-2",
-      "name": "Ne Zha 2 (2025)"
     },
     {
       "slug": "coco-2017",
@@ -259,16 +259,20 @@
       "name": "Little Amélie or the Character of Rain (2025)"
     },
     {
+      "slug": "ne-zha-2",
+      "name": "Ne Zha 2 (2025)"
+    },
+    {
       "slug": "shrek",
       "name": "Shrek (2001)"
     },
     {
-      "slug": "shrek-2",
-      "name": "Shrek 2 (2004)"
-    },
-    {
       "slug": "tekkonkinkreet",
       "name": "Tekkonkinkreet (2006)"
+    },
+    {
+      "slug": "shrek-2",
+      "name": "Shrek 2 (2004)"
     },
     {
       "slug": "the-breadwinner",
@@ -287,20 +291,20 @@
       "name": "Dou kyu sei – Classmates (2016)"
     },
     {
-      "slug": "up",
-      "name": "Up (2009)"
-    },
-    {
       "slug": "flow-2024",
       "name": "Flow (2024)"
     },
     {
-      "slug": "the-prince-of-egypt",
-      "name": "The Prince of Egypt (1998)"
+      "slug": "up",
+      "name": "Up (2009)"
     },
     {
       "slug": "the-summit-of-the-gods",
       "name": "The Summit of the Gods (2021)"
+    },
+    {
+      "slug": "the-prince-of-egypt",
+      "name": "The Prince of Egypt (1998)"
     },
     {
       "slug": "isle-of-dogs-2018",
@@ -351,6 +355,10 @@
       "name": "Lilo &amp; Stitch (2002)"
     },
     {
+      "slug": "nobody-2025",
+      "name": "Nobody (2025)"
+    },
+    {
       "slug": "the-incredibles",
       "name": "The Incredibles (2004)"
     },
@@ -383,12 +391,12 @@
       "name": "A Town Called Panic (2009)"
     },
     {
-      "slug": "the-triplets-of-belleville",
-      "name": "The Triplets of Belleville (2003)"
-    },
-    {
       "slug": "barefoot-gen",
       "name": "Barefoot Gen (1983)"
+    },
+    {
+      "slug": "the-triplets-of-belleville",
+      "name": "The Triplets of Belleville (2003)"
     },
     {
       "slug": "when-the-wind-blows",
@@ -431,20 +439,20 @@
       "name": "The Lego Batman Movie (2017)"
     },
     {
-      "slug": "fantastic-planet",
-      "name": "Fantastic Planet (1973)"
-    },
-    {
       "slug": "the-princess-and-the-frog",
       "name": "The Princess and the Frog (2009)"
     },
     {
-      "slug": "evangelion-20-you-can-not-advance",
-      "name": "Evangelion: 2.0 You Can (Not) Advance (2009)"
+      "slug": "fantastic-planet",
+      "name": "Fantastic Planet (1973)"
     },
     {
       "slug": "100-meters-2025",
       "name": "100 METERS (2025)"
+    },
+    {
+      "slug": "evangelion-20-you-can-not-advance",
+      "name": "Evangelion: 2.0 You Can (Not) Advance (2009)"
     },
     {
       "slug": "junk-head",
@@ -467,16 +475,12 @@
       "name": "Boy &amp; the World (2013)"
     },
     {
-      "slug": "jim-queen",
-      "name": "Jim Queen (2026)"
+      "slug": "the-little-prince-2015",
+      "name": "The Little Prince (2015)"
     },
     {
       "slug": "waltz-with-bashir",
       "name": "Waltz with Bashir (2008)"
-    },
-    {
-      "slug": "the-little-prince-2015",
-      "name": "The Little Prince (2015)"
     },
     {
       "slug": "the-nightmare-before-christmas",
@@ -487,12 +491,12 @@
       "name": "Kubo and the Two Strings (2016)"
     },
     {
-      "slug": "nimona-2023",
-      "name": "Nimona (2023)"
-    },
-    {
       "slug": "yellow-submarine",
       "name": "Yellow Submarine (1968)"
+    },
+    {
+      "slug": "jim-queen",
+      "name": "Jim Queen (2026)"
     },
     {
       "slug": "i-want-to-eat-your-pancreas",
@@ -503,16 +507,20 @@
       "name": "Cars (2006)"
     },
     {
+      "slug": "nimona-2023",
+      "name": "Nimona (2023)"
+    },
+    {
       "slug": "detective-conan-the-phantom-of-baker-street",
       "name": "Detective Conan: The Phantom of Baker Street (2002)"
     },
     {
-      "slug": "the-spongebob-squarepants-movie",
-      "name": "The SpongeBob SquarePants Movie (2004)"
-    },
-    {
       "slug": "treasure-planet",
       "name": "Treasure Planet (2002)"
+    },
+    {
+      "slug": "the-spongebob-squarepants-movie",
+      "name": "The SpongeBob SquarePants Movie (2004)"
     },
     {
       "slug": "spirit-stallion-of-the-cimarron",
@@ -531,24 +539,24 @@
       "name": "Ethel &amp; Ernest (2016)"
     },
     {
-      "slug": "the-emperors-new-groove",
-      "name": "The Emperor&#039;s New Groove (2000)"
-    },
-    {
       "slug": "kung-fu-panda",
       "name": "Kung Fu Panda (2008)"
+    },
+    {
+      "slug": "the-emperors-new-groove",
+      "name": "The Emperor&#039;s New Groove (2000)"
     },
     {
       "slug": "jin-roh-the-wolf-brigade",
       "name": "Jin-Roh: The Wolf Brigade (1999)"
     },
     {
-      "slug": "batman-knightfall-part-1-knightfall",
-      "name": "Batman: Knightfall Part 1: Knightfall (2026)"
-    },
-    {
       "slug": "beauty-and-the-beast-1991",
       "name": "Beauty and the Beast (1991)"
+    },
+    {
+      "slug": "batman-knightfall-part-1-knightfall",
+      "name": "Batman: Knightfall Part 1: Knightfall (2026)"
     },
     {
       "slug": "lost-in-starlight",
@@ -567,16 +575,16 @@
       "name": "A Boy Named Charlie Brown (1969)"
     },
     {
+      "slug": "the-twelve-tasks-of-asterix",
+      "name": "The Twelve Tasks of Asterix (1976)"
+    },
+    {
       "slug": "sword-of-the-stranger",
       "name": "Sword of the Stranger (2007)"
     },
     {
       "slug": "the-illusionist-2010",
       "name": "The Illusionist (2010)"
-    },
-    {
-      "slug": "the-twelve-tasks-of-asterix",
-      "name": "The Twelve Tasks of Asterix (1976)"
     },
     {
       "slug": "when-marnie-was-there",
@@ -591,16 +599,16 @@
       "name": "Aladdin (1992)"
     },
     {
-      "slug": "only-yesterday",
-      "name": "Only Yesterday (1991)"
-    },
-    {
       "slug": "inu-oh",
       "name": "Inu-Oh (2021)"
     },
     {
       "slug": "waking-life",
       "name": "Waking Life (2001)"
+    },
+    {
+      "slug": "only-yesterday",
+      "name": "Only Yesterday (1991)"
     },
     {
       "slug": "no-dogs-or-italians-allowed",
@@ -615,8 +623,8 @@
       "name": "The Boy and the Heron (2023)"
     },
     {
-      "slug": "the-peasants-2023",
-      "name": "The Peasants (2023)"
+      "slug": "the-girl-from-the-other-side-2022",
+      "name": "The Girl from the Other Side (2022)"
     },
     {
       "slug": "fantasia",
@@ -627,32 +635,32 @@
       "name": "Bubble Bath (1980)"
     },
     {
-      "slug": "the-girl-from-the-other-side-2022",
-      "name": "The Girl from the Other Side (2022)"
+      "slug": "the-peasants-2023",
+      "name": "The Peasants (2023)"
     },
     {
       "slug": "watership-down",
       "name": "Watership Down (1978)"
     },
     {
-      "slug": "blood-tea-and-red-string",
-      "name": "Blood Tea and Red String (2006)"
-    },
-    {
       "slug": "ghost-in-the-shell-2-innocence",
       "name": "Ghost in the Shell 2: Innocence (2004)"
-    },
-    {
-      "slug": "hotarubi-no-mori-e",
-      "name": "Hotarubi no Mori e (2011)"
     },
     {
       "slug": "the-boy-and-the-beast",
       "name": "The Boy and the Beast (2015)"
     },
     {
+      "slug": "blood-tea-and-red-string",
+      "name": "Blood Tea and Red String (2006)"
+    },
+    {
       "slug": "wallace-gromit-the-curse-of-the-were-rabbit",
       "name": "Wallace &amp; Gromit: The Curse of the Were-Rabbit (2005)"
+    },
+    {
+      "slug": "hotarubi-no-mori-e",
+      "name": "Hotarubi no Mori e (2011)"
     },
     {
       "slug": "how-to-train-your-dragon-2",
@@ -679,10 +687,6 @@
       "name": "The Big Bad Fox and Other Tales (2017)"
     },
     {
-      "slug": "forgotten-island-2026",
-      "name": "Forgotten Island (2026)"
-    },
-    {
       "slug": "south-park-bigger-longer-uncut",
       "name": "South Park: Bigger, Longer &amp; Uncut (1999)"
     },
@@ -699,6 +703,10 @@
       "name": "Big Hero 6 (2014)"
     },
     {
+      "slug": "the-last-unicorn",
+      "name": "The Last Unicorn (1982)"
+    },
+    {
       "slug": "the-secret-of-nimh",
       "name": "The Secret of NIMH (1982)"
     },
@@ -707,16 +715,12 @@
       "name": "Josep (2020)"
     },
     {
-      "slug": "the-secret-of-kells",
-      "name": "The Secret of Kells (2009)"
-    },
-    {
-      "slug": "the-last-unicorn",
-      "name": "The Last Unicorn (1982)"
-    },
-    {
       "slug": "the-swallows-of-kabul",
       "name": "The Swallows of Kabul (2019)"
+    },
+    {
+      "slug": "the-secret-of-kells",
+      "name": "The Secret of Kells (2009)"
     },
     {
       "slug": "transformers-one",
@@ -727,12 +731,16 @@
       "name": "Hercules (1997)"
     },
     {
+      "slug": "brother-bear",
+      "name": "Brother Bear (2003)"
+    },
+    {
       "slug": "the-red-turtle",
       "name": "The Red Turtle (2016)"
     },
     {
-      "slug": "brother-bear",
-      "name": "Brother Bear (2003)"
+      "slug": "chicken-for-linda",
+      "name": "Chicken for Linda! (2023)"
     },
     {
       "slug": "the-thief-and-the-cobbler",
@@ -743,28 +751,28 @@
       "name": "Summer Wars (2009)"
     },
     {
-      "slug": "chicken-for-linda",
-      "name": "Chicken for Linda! (2023)"
-    },
-    {
-      "slug": "ninja-scroll",
-      "name": "Ninja Scroll (1993)"
+      "slug": "forgotten-island-2026",
+      "name": "Forgotten Island (2026)"
     },
     {
       "slug": "the-book-of-life-2014",
       "name": "The Book of Life (2014)"
     },
     {
-      "slug": "anomalisa",
-      "name": "Anomalisa (2015)"
+      "slug": "ninja-scroll",
+      "name": "Ninja Scroll (1993)"
+    },
+    {
+      "slug": "jack-and-the-cuckoo-clock-heart",
+      "name": "Jack and the Cuckoo-Clock Heart (2013)"
     },
     {
       "slug": "entergalactic",
       "name": "Entergalactic (2022)"
     },
     {
-      "slug": "jack-and-the-cuckoo-clock-heart",
-      "name": "Jack and the Cuckoo-Clock Heart (2013)"
+      "slug": "anomalisa",
+      "name": "Anomalisa (2015)"
     },
     {
       "slug": "wallace-gromit-vengeance-most-fowl",
@@ -775,12 +783,12 @@
       "name": "Suzume (2022)"
     },
     {
-      "slug": "inside-out-2015",
-      "name": "Inside Out (2015)"
-    },
-    {
       "slug": "cosmic-princess-kaguya",
       "name": "Cosmic Princess Kaguya! (2026)"
+    },
+    {
+      "slug": "inside-out-2015",
+      "name": "Inside Out (2015)"
     },
     {
       "slug": "metropolis-2001",
@@ -799,6 +807,14 @@
       "name": "Alice in Wonderland (1951)"
     },
     {
+      "slug": "bouchra",
+      "name": "Bouchra (2025)"
+    },
+    {
+      "slug": "detective-conan-the-last-wizard-of-the-century",
+      "name": "Detective Conan: The Last Wizard of the Century (1999)"
+    },
+    {
       "slug": "night-on-the-galactic-railroad",
       "name": "Night on the Galactic Railroad (1985)"
     },
@@ -807,24 +823,12 @@
       "name": "The Mitchells vs. the Machines (2021)"
     },
     {
-      "slug": "coyote-vs-acme",
-      "name": "Coyote vs. Acme (2026)"
-    },
-    {
-      "slug": "detective-conan-the-last-wizard-of-the-century",
-      "name": "Detective Conan: The Last Wizard of the Century (1999)"
-    },
-    {
-      "slug": "promare",
-      "name": "Promare (2019)"
-    },
-    {
       "slug": "the-land-before-time",
       "name": "The Land Before Time (1988)"
     },
     {
-      "slug": "birdboy-the-forgotten-children",
-      "name": "Birdboy: The Forgotten Children (2015)"
+      "slug": "promare",
+      "name": "Promare (2019)"
     },
     {
       "slug": "the-most-precious-of-cargoes",
@@ -835,32 +839,36 @@
       "name": "Josee, the Tiger and the Fish (2020)"
     },
     {
+      "slug": "birdboy-the-forgotten-children",
+      "name": "Birdboy: The Forgotten Children (2015)"
+    },
+    {
       "slug": "detective-conan-captured-in-her-eyes",
       "name": "Detective Conan: Captured in Her Eyes (2000)"
+    },
+    {
+      "slug": "coyote-vs-acme",
+      "name": "Coyote vs. Acme (2026)"
     },
     {
       "slug": "kung-fu-panda-2",
       "name": "Kung Fu Panda 2 (2011)"
     },
     {
-      "slug": "mad-god",
-      "name": "Mad God (2021)"
-    },
-    {
-      "slug": "dead-leaves",
-      "name": "Dead Leaves (2004)"
-    },
-    {
-      "slug": "in-waves",
-      "name": "In Waves (2026)"
-    },
-    {
       "slug": "surfs-up",
       "name": "Surf&#039;s Up (2007)"
     },
     {
+      "slug": "mad-god",
+      "name": "Mad God (2021)"
+    },
+    {
       "slug": "the-aristocats",
       "name": "The Aristocats (1970)"
+    },
+    {
+      "slug": "dead-leaves",
+      "name": "Dead Leaves (2004)"
     },
     {
       "slug": "kase-san-and-morning-glories",
@@ -887,10 +895,6 @@
       "name": "The Fox and the Hound (1981)"
     },
     {
-      "slug": "killer-bean-forever",
-      "name": "Killer Bean Forever (2008)"
-    },
-    {
       "slug": "sailor-moon-r-the-movie-the-promise-of-the",
       "name": "Sailor Moon R: The Movie - The Promise of the Rose (1993)"
     },
@@ -899,12 +903,20 @@
       "name": "Robin Hood (1973)"
     },
     {
+      "slug": "killer-bean-forever",
+      "name": "Killer Bean Forever (2008)"
+    },
+    {
+      "slug": "in-waves",
+      "name": "In Waves (2026)"
+    },
+    {
       "slug": "megamind",
       "name": "Megamind (2010)"
     },
     {
-      "slug": "mulan",
-      "name": "Mulan (1998)"
+      "slug": "paranorman",
+      "name": "ParaNorman (2012)"
     },
     {
       "slug": "time-masters",
@@ -915,20 +927,12 @@
       "name": "Rango (2011)"
     },
     {
-      "slug": "paranorman",
-      "name": "ParaNorman (2012)"
-    },
-    {
       "slug": "the-hunchback-of-notre-dame-1996",
       "name": "The Hunchback of Notre Dame (1996)"
     },
     {
       "slug": "a-monster-in-paris",
       "name": "A Monster in Paris (2011)"
-    },
-    {
-      "slug": "kirikou-and-the-wild-beasts",
-      "name": "Kirikou and the Wild Beasts (2005)"
     },
     {
       "slug": "from-up-on-poppy-hill",
@@ -939,6 +943,10 @@
       "name": "Teenage Mutant Ninja Turtles: Mutant Mayhem (2023)"
     },
     {
+      "slug": "kirikou-and-the-wild-beasts",
+      "name": "Kirikou and the Wild Beasts (2005)"
+    },
+    {
       "slug": "predator-killer-of-killers",
       "name": "Predator: Killer of Killers (2025)"
     },
@@ -947,12 +955,12 @@
       "name": "One Hundred and One Dalmatians (1961)"
     },
     {
-      "slug": "tarzan",
-      "name": "Tarzan (1999)"
-    },
-    {
       "slug": "evangelion-30-you-can-not-redo",
       "name": "Evangelion: 3.0 You Can (Not) Redo (2012)"
+    },
+    {
+      "slug": "tarzan",
+      "name": "Tarzan (1999)"
     },
     {
       "slug": "the-animatrix",
@@ -963,16 +971,16 @@
       "name": "Berserk: The Golden Age Arc II – The Battle for Doldrey (2012)"
     },
     {
-      "slug": "kirikou-and-the-men-and-women",
-      "name": "Kirikou and the Men and Women (2012)"
-    },
-    {
       "slug": "ultraman-rising",
       "name": "Ultraman: Rising (2024)"
     },
     {
       "slug": "rio-2096-a-story-of-love-and-fury",
       "name": "Rio 2096: A Story of Love and Fury (2013)"
+    },
+    {
+      "slug": "kirikou-and-the-men-and-women",
+      "name": "Kirikou and the Men and Women (2012)"
     },
     {
       "slug": "long-way-north",
@@ -993,14 +1001,6 @@
     {
       "slug": "a-goofy-movie",
       "name": "A Goofy Movie (1995)"
-    },
-    {
-      "slug": "neo-tokyo",
-      "name": "Neo Tokyo (1987)"
-    },
-    {
-      "slug": "weathering-with-you",
-      "name": "Weathering with You (2019)"
     }
   ]
 }

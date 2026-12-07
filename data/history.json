@@ -1,7 +1,115 @@
 {
   "username": "osvajorge",
-  "entry_count": 860,
+  "entry_count": 869,
   "entries": [
+    {
+      "guid": "letterboxd-watch-1618162132",
+      "slug": "28-years-later-the-bone-temple",
+      "title": "28 Years Later: The Bone Temple",
+      "year": 2026,
+      "watched_date": "2026-12-06",
+      "rating": 4.5,
+      "rewatch": false,
+      "liked": true,
+      "tmdb_id": 1272837,
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-watch-1618162694",
+      "slug": "primetime-2026",
+      "title": "Primetime",
+      "year": 2026,
+      "watched_date": "2026-12-04",
+      "rating": 4.0,
+      "rewatch": false,
+      "liked": false,
+      "tmdb_id": 1375441,
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-watch-1618163026",
+      "slug": "la-bola-negra",
+      "title": "La Bola Negra",
+      "year": 2026,
+      "watched_date": "2026-12-02",
+      "rating": 5.0,
+      "rewatch": false,
+      "liked": true,
+      "tmdb_id": 1422041,
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-watch-1618169380",
+      "slug": "coraline",
+      "title": "Coraline",
+      "year": 2009,
+      "watched_date": "2026-11-28",
+      "rating": 4.0,
+      "rewatch": false,
+      "liked": true,
+      "tmdb_id": 14836,
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-watch-1618164444",
+      "slug": "the-drama",
+      "title": "The Drama",
+      "year": 2026,
+      "watched_date": "2026-11-18",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "tmdb_id": 1325734,
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-watch-1618166807",
+      "slug": "neo-tokyo",
+      "title": "Neo Tokyo",
+      "year": 1987,
+      "watched_date": "2026-11-10",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "tmdb_id": 37433,
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-watch-1618163929",
+      "slug": "resident-evil-2026",
+      "title": "Resident Evil",
+      "year": 2026,
+      "watched_date": "2026-10-23",
+      "rating": 4.0,
+      "rewatch": false,
+      "liked": false,
+      "tmdb_id": 1423191,
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-watch-1618168138",
+      "slug": "good-luck-have-fun-dont-die",
+      "title": "Good Luck, Have Fun, Don't Die",
+      "year": 2025,
+      "watched_date": "2026-10-18",
+      "rating": 4.5,
+      "rewatch": false,
+      "liked": true,
+      "tmdb_id": 1119449,
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-watch-1618173892",
+      "slug": "close-encounters-of-the-third-kind",
+      "title": "Close Encounters of the Third Kind",
+      "year": 1977,
+      "watched_date": "2026-09-22",
+      "rating": 3.0,
+      "rewatch": false,
+      "liked": false,
+      "tmdb_id": 840,
+      "source": "rss"
+    },
     {
       "guid": "letterboxd-watch-1485116725",
       "slug": "coyote-vs-acme",
@@ -13645,6 +13753,27 @@
   ],
   "watchlist": [
     {
+      "slug": "you-can-see-everything",
+      "title": "You Can See Everything",
+      "year": 2026,
+      "added_date": "2026-12-07",
+      "added_date_estimated": true
+    },
+    {
+      "slug": "club-kid",
+      "title": "Club Kid",
+      "year": 2026,
+      "added_date": "2026-12-07",
+      "added_date_estimated": true
+    },
+    {
+      "slug": "all-of-a-sudden-2026",
+      "title": "All of a Sudden",
+      "year": 2026,
+      "added_date": "2026-12-07",
+      "added_date_estimated": true
+    },
+    {
       "slug": "naza",
       "title": "NAZA",
       "year": 2026,
@@ -13722,13 +13851,6 @@
       "added_date_estimated": true
     },
     {
-      "slug": "primetime-2026",
-      "title": "Primetime",
-      "year": 2026,
-      "added_date": "2026-08-16",
-      "added_date_estimated": false
-    },
-    {
       "slug": "the-testament-of-ann-lee",
       "title": "The Testament of Ann Lee",
       "year": 2025,
@@ -13768,13 +13890,6 @@
       "title": "They Will Be Dust",
       "year": 2024,
       "added_date": "2026-05-28",
-      "added_date_estimated": false
-    },
-    {
-      "slug": "la-bola-negra",
-      "title": "La Bola Negra",
-      "year": 2026,
-      "added_date": "2026-05-23",
       "added_date_estimated": false
     },
     {
@@ -13862,13 +13977,6 @@
       "added_date_estimated": false
     },
     {
-      "slug": "resident-evil-2026",
-      "title": "Resident Evil",
-      "year": 2026,
-      "added_date": "2026-09-21",
-      "added_date_estimated": true
-    },
-    {
       "slug": "werwulf",
       "title": "Werwulf",
       "year": 2026,
@@ -13876,22 +13984,8 @@
       "added_date_estimated": false
     },
     {
-      "slug": "28-years-later-the-bone-temple",
-      "title": "28 Years Later: The Bone Temple",
-      "year": 2026,
-      "added_date": "2025-12-24",
-      "added_date_estimated": false
-    },
-    {
       "slug": "the-bride-2026",
       "title": "The Bride!",
-      "year": 2026,
-      "added_date": "2025-12-24",
-      "added_date_estimated": false
-    },
-    {
-      "slug": "the-drama",
-      "title": "The Drama",
       "year": 2026,
       "added_date": "2025-12-24",
       "added_date_estimated": false
@@ -14632,13 +14726,6 @@
       "added_date_estimated": false
     },
     {
-      "slug": "neo-tokyo",
-      "title": "Neo Tokyo",
-      "year": 1987,
-      "added_date": "2024-07-22",
-      "added_date_estimated": false
-    },
-    {
       "slug": "the-color-of-pomegranates",
       "title": "The Color of Pomegranates",
       "year": 1969,
@@ -14919,10 +15006,10 @@
       "added_date_estimated": false
     },
     {
-      "slug": "war-and-peace-1965",
+      "slug": "war-and-peace-1968",
       "title": "War and Peace",
-      "year": 1965,
-      "added_date": "2026-11-02",
+      "year": 1968,
+      "added_date": "2026-12-07",
       "added_date_estimated": true
     },
     {
@@ -16347,13 +16434,6 @@
       "added_date_estimated": false
     },
     {
-      "slug": "red-white-royal-blue",
-      "title": "Red, White &amp; Royal Blue",
-      "year": 2023,
-      "added_date": "2023-08-24",
-      "added_date_estimated": false
-    },
-    {
       "slug": "devils-freedom",
       "title": "Devil’s Freedom",
       "year": 2017,
@@ -16966,13 +17046,6 @@
       "slug": "the-nightmare-before-christmas",
       "title": "The Nightmare Before Christmas",
       "year": 1993,
-      "added_date": "2023-07-27",
-      "added_date_estimated": false
-    },
-    {
-      "slug": "coraline",
-      "title": "Coraline",
-      "year": 2009,
       "added_date": "2023-07-27",
       "added_date_estimated": false
     },
@@ -20523,13 +20596,6 @@
       "title": "Stalker",
       "year": 1979,
       "added_date": "2023-04-03",
-      "added_date_estimated": false
-    },
-    {
-      "slug": "close-encounters-of-the-third-kind",
-      "title": "Close Encounters of the Third Kind",
-      "year": 1977,
-      "added_date": "2023-03-24",
       "added_date_estimated": false
     },
     {

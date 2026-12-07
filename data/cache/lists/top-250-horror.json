@@ -171,12 +171,12 @@
       "name": "Peeping Tom (1960)"
     },
     {
-      "slug": "let-the-right-one-in",
-      "name": "Let the Right One In (2008)"
-    },
-    {
       "slug": "hour-of-the-wolf",
       "name": "Hour of the Wolf (1968)"
+    },
+    {
+      "slug": "let-the-right-one-in",
+      "name": "Let the Right One In (2008)"
     },
     {
       "slug": "possession",
@@ -195,24 +195,20 @@
       "name": "Alice (1988)"
     },
     {
-      "slug": "the-lighthouse-2019",
-      "name": "The Lighthouse (2019)"
-    },
-    {
       "slug": "train-to-busan",
       "name": "Train to Busan (2016)"
     },
     {
-      "slug": "the-fly-1986",
-      "name": "The Fly (1986)"
+      "slug": "the-lighthouse-2019",
+      "name": "The Lighthouse (2019)"
     },
     {
       "slug": "misery",
       "name": "Misery (1990)"
     },
     {
-      "slug": "godzilla-minus-zero",
-      "name": "Godzilla Minus Zero (2026)"
+      "slug": "the-fly-1986",
+      "name": "The Fly (1986)"
     },
     {
       "slug": "the-wailing",
@@ -221,6 +217,10 @@
     {
       "slug": "house",
       "name": "House (1977)"
+    },
+    {
+      "slug": "godzilla-minus-zero",
+      "name": "Godzilla Minus Zero (2026)"
     },
     {
       "slug": "evil-dead-ii",
@@ -295,12 +295,12 @@
       "name": "Hereditary (2018)"
     },
     {
-      "slug": "deep-red",
-      "name": "Deep Red (1975)"
-    },
-    {
       "slug": "the-skeleton-of-mrs-morales",
       "name": "The Skeleton of Mrs. Morales (1960)"
+    },
+    {
+      "slug": "deep-red",
+      "name": "Deep Red (1975)"
     },
     {
       "slug": "jaws",
@@ -399,12 +399,12 @@
       "name": "Morgiana (1972)"
     },
     {
-      "slug": "bramayugam",
-      "name": "Bramayugam (2024)"
-    },
-    {
       "slug": "tetsuo-the-iron-man",
       "name": "Tetsuo: The Iron Man (1989)"
+    },
+    {
+      "slug": "bramayugam",
+      "name": "Bramayugam (2024)"
     },
     {
       "slug": "dead-talents-society",
@@ -515,44 +515,44 @@
       "name": "Thirst (2009)"
     },
     {
-      "slug": "elvira-mistress-of-the-dark",
-      "name": "Elvira: Mistress of the Dark (1988)"
-    },
-    {
       "slug": "clearcut",
       "name": "Clearcut (1991)"
     },
     {
-      "slug": "night-of-the-demon",
-      "name": "Night of the Demon (1957)"
+      "slug": "elvira-mistress-of-the-dark",
+      "name": "Elvira: Mistress of the Dark (1988)"
     },
     {
       "slug": "death-becomes-her",
       "name": "Death Becomes Her (1992)"
     },
     {
-      "slug": "the-hunchback-of-notre-dame-1939",
-      "name": "The Hunchback of Notre Dame (1939)"
+      "slug": "night-of-the-demon",
+      "name": "Night of the Demon (1957)"
     },
     {
       "slug": "carnival-of-souls",
       "name": "Carnival of Souls (1962)"
     },
     {
-      "slug": "the-skin-i-live-in",
-      "name": "The Skin I Live In (2011)"
+      "slug": "a-page-of-madness",
+      "name": "A Page of Madness (1926)"
     },
     {
       "slug": "the-boxers-omen",
       "name": "The Boxer&#039;s Omen (1983)"
     },
     {
-      "slug": "a-page-of-madness",
-      "name": "A Page of Madness (1926)"
+      "slug": "the-skin-i-live-in",
+      "name": "The Skin I Live In (2011)"
     },
     {
       "slug": "day-of-the-dead",
       "name": "Day of the Dead (1985)"
+    },
+    {
+      "slug": "the-hunchback-of-notre-dame-1939",
+      "name": "The Hunchback of Notre Dame (1939)"
     },
     {
       "slug": "the-haunting",
@@ -575,16 +575,16 @@
       "name": "The Texas Chain Saw Massacre (1974)"
     },
     {
+      "slug": "the-stepford-wives",
+      "name": "The Stepford Wives (1975)"
+    },
+    {
       "slug": "frankenstein-1931",
       "name": "Frankenstein (1931)"
     },
     {
       "slug": "re-animator",
       "name": "Re-Animator (1985)"
-    },
-    {
-      "slug": "the-stepford-wives",
-      "name": "The Stepford Wives (1975)"
     },
     {
       "slug": "the-host",
@@ -635,16 +635,20 @@
       "name": "Bram Stoker&#039;s Dracula (1992)"
     },
     {
-      "slug": "the-phantom-of-the-opera",
-      "name": "The Phantom of the Opera (1925)"
-    },
-    {
       "slug": "the-demon-1963",
       "name": "The Demon (1963)"
     },
     {
+      "slug": "the-phantom-of-the-opera",
+      "name": "The Phantom of the Opera (1925)"
+    },
+    {
       "slug": "retribution",
       "name": "Retribution (2006)"
+    },
+    {
+      "slug": "little-otik",
+      "name": "Little Otik (2000)"
     },
     {
       "slug": "tenebre",
@@ -653,10 +657,6 @@
     {
       "slug": "the-birds",
       "name": "The Birds (1963)"
-    },
-    {
-      "slug": "little-otik",
-      "name": "Little Otik (2000)"
     },
     {
       "slug": "midsommar",
@@ -679,12 +679,12 @@
       "name": "Suspiria (2018)"
     },
     {
-      "slug": "blood-and-black-lace",
-      "name": "Blood and Black Lace (1964)"
-    },
-    {
       "slug": "cemetery-man",
       "name": "Cemetery Man (1994)"
+    },
+    {
+      "slug": "blood-and-black-lace",
+      "name": "Blood and Black Lace (1964)"
     },
     {
       "slug": "tales-from-the-hood",
@@ -719,12 +719,12 @@
       "name": "A Tale of Two Sisters (2003)"
     },
     {
-      "slug": "clayface",
-      "name": "Clayface (2026)"
-    },
-    {
       "slug": "a-nightmare-on-elm-street",
       "name": "A Nightmare on Elm Street (1984)"
+    },
+    {
+      "slug": "clayface",
+      "name": "Clayface (2026)"
     },
     {
       "slug": "martin",
@@ -743,12 +743,12 @@
       "name": "Army of Darkness (1992)"
     },
     {
-      "slug": "altered-states",
-      "name": "Altered States (1980)"
-    },
-    {
       "slug": "pearl-2022",
       "name": "Pearl (2022)"
+    },
+    {
+      "slug": "altered-states",
+      "name": "Altered States (1980)"
     },
     {
       "slug": "tumbbad",
@@ -759,16 +759,20 @@
       "name": "Angst (1983)"
     },
     {
-      "slug": "ghost-story-of-yotsuya",
-      "name": "Ghost Story of Yotsuya (1959)"
-    },
-    {
       "slug": "the-bad-seed",
       "name": "The Bad Seed (1956)"
     },
     {
+      "slug": "ghost-story-of-yotsuya",
+      "name": "Ghost Story of Yotsuya (1959)"
+    },
+    {
       "slug": "cold-fish",
       "name": "Cold Fish (2010)"
+    },
+    {
+      "slug": "strange-circus",
+      "name": "Strange Circus (2005)"
     },
     {
       "slug": "pulse-2001",
@@ -777,10 +781,6 @@
     {
       "slug": "white-dog",
       "name": "White Dog (1982)"
-    },
-    {
-      "slug": "strange-circus",
-      "name": "Strange Circus (2005)"
     },
     {
       "slug": "poison-for-the-fairies",
@@ -811,12 +811,16 @@
       "name": "[REC] (2007)"
     },
     {
+      "slug": "the-vourdalak",
+      "name": "The Vourdalak (2023)"
+    },
+    {
       "slug": "gozu",
       "name": "Gozu (2003)"
     },
     {
-      "slug": "the-vourdalak",
-      "name": "The Vourdalak (2023)"
+      "slug": "the-lost-boys",
+      "name": "The Lost Boys (1987)"
     },
     {
       "slug": "i-walked-with-a-zombie",
@@ -825,10 +829,6 @@
     {
       "slug": "gemini",
       "name": "Gemini (1999)"
-    },
-    {
-      "slug": "the-lost-boys",
-      "name": "The Lost Boys (1987)"
     },
     {
       "slug": "angel-heart",
@@ -851,10 +851,6 @@
       "name": "Leviticus (2026)"
     },
     {
-      "slug": "tucker-and-dale-vs-evil",
-      "name": "Tucker and Dale vs. Evil (2010)"
-    },
-    {
       "slug": "island-of-lost-souls",
       "name": "Island of Lost Souls (1932)"
     },
@@ -863,12 +859,12 @@
       "name": "You Won&#039;t Be Alone (2022)"
     },
     {
-      "slug": "cat-people",
-      "name": "Cat People (1942)"
+      "slug": "tucker-and-dale-vs-evil",
+      "name": "Tucker and Dale vs. Evil (2010)"
     },
     {
-      "slug": "raw-2016",
-      "name": "Raw (2016)"
+      "slug": "cat-people",
+      "name": "Cat People (1942)"
     },
     {
       "slug": "mr-vampire",
@@ -877,6 +873,10 @@
     {
       "slug": "the-devils-advocate",
       "name": "The Devil&#039;s Advocate (1997)"
+    },
+    {
+      "slug": "raw-2016",
+      "name": "Raw (2016)"
     },
     {
       "slug": "ravenous",
@@ -899,12 +899,12 @@
       "name": "Ginger Snaps (2000)"
     },
     {
-      "slug": "anguish",
-      "name": "Anguish (1987)"
-    },
-    {
       "slug": "arundhati",
       "name": "Arundhati (2009)"
+    },
+    {
+      "slug": "anguish",
+      "name": "Anguish (1987)"
     },
     {
       "slug": "may",
@@ -915,20 +915,20 @@
       "name": "Bedevilled (2010)"
     },
     {
-      "slug": "nosferatu-2024",
-      "name": "Nosferatu (2024)"
-    },
-    {
       "slug": "singapore-sling",
       "name": "Singapore Sling (1990)"
     },
     {
-      "slug": "celia",
-      "name": "Celia (1989)"
+      "slug": "nosferatu-2024",
+      "name": "Nosferatu (2024)"
     },
     {
       "slug": "theatre-of-blood",
       "name": "Theatre of Blood (1973)"
+    },
+    {
+      "slug": "celia",
+      "name": "Celia (1989)"
     },
     {
       "slug": "the-ugly-stepsister",
@@ -943,16 +943,16 @@
       "name": "Opera (1987)"
     },
     {
+      "slug": "pizza-2012",
+      "name": "Pizza (2012)"
+    },
+    {
       "slug": "the-orphanage",
       "name": "The Orphanage (2007)"
     },
     {
       "slug": "in-a-glass-cage",
       "name": "In a Glass Cage (1986)"
-    },
-    {
-      "slug": "pizza-2012",
-      "name": "Pizza (2012)"
     },
     {
       "slug": "the-conjuring",
@@ -979,28 +979,28 @@
       "name": "The Spiral Staircase (1946)"
     },
     {
-      "slug": "a-quiet-place-2018",
-      "name": "A Quiet Place (2018)"
-    },
-    {
       "slug": "the-hitcher",
       "name": "The Hitcher (1986)"
+    },
+    {
+      "slug": "a-quiet-place-2018",
+      "name": "A Quiet Place (2018)"
     },
     {
       "slug": "the-masque-of-the-red-death",
       "name": "The Masque of the Red Death (1964)"
     },
     {
+      "slug": "pisaasu",
+      "name": "Pisaasu (2014)"
+    },
+    {
       "slug": "the-hidden",
       "name": "The Hidden (1987)"
     },
     {
-      "slug": "unicorn-wars",
-      "name": "Unicorn Wars (2022)"
-    },
-    {
-      "slug": "mad-love",
-      "name": "Mad Love (1935)"
+      "slug": "the-blob-1988",
+      "name": "The Blob (1988)"
     }
   ]
 }
