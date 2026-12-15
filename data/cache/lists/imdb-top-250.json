@@ -135,12 +135,12 @@
       "name": "The Pianist (2002)"
     },
     {
-      "slug": "kill-bill-the-whole-bloody-affair",
-      "name": "Kill Bill: The Whole Bloody Affair (2004)"
-    },
-    {
       "slug": "parasite-2019",
       "name": "Parasite (2019)"
+    },
+    {
+      "slug": "kill-bill-the-whole-bloody-affair",
+      "name": "Kill Bill: The Whole Bloody Affair (2004)"
     },
     {
       "slug": "grave-of-the-fireflies",
@@ -255,12 +255,12 @@
       "name": "The Lives of Others (2006)"
     },
     {
-      "slug": "sunset-boulevard",
-      "name": "Sunset Boulevard (1950)"
-    },
-    {
       "slug": "witness-for-the-prosecution-1957",
       "name": "Witness for the Prosecution (1957)"
+    },
+    {
+      "slug": "sunset-boulevard",
+      "name": "Sunset Boulevard (1950)"
     },
     {
       "slug": "paths-of-glory",
@@ -319,12 +319,12 @@
       "name": "Your Name. (2016)"
     },
     {
-      "slug": "3-idiots",
-      "name": "3 Idiots (2009)"
+      "slug": "attack-on-titan-the-last-attack",
+      "name": "Attack on Titan: THE LAST ATTACK (2024)"
     },
     {
-      "slug": "wildwood-2026",
-      "name": "Wildwood (2026)"
+      "slug": "3-idiots",
+      "name": "3 Idiots (2009)"
     },
     {
       "slug": "braveheart",
@@ -339,10 +339,6 @@
       "name": "Princess Mononoke (1997)"
     },
     {
-      "slug": "attack-on-titan-the-last-attack",
-      "name": "Attack on Titan: THE LAST ATTACK (2024)"
-    },
-    {
       "slug": "oldboy",
       "name": "Oldboy (2003)"
     },
@@ -355,12 +351,12 @@
       "name": "American Beauty (1999)"
     },
     {
-      "slug": "the-odyssey-2026",
-      "name": "The Odyssey (2026)"
-    },
-    {
       "slug": "capernaum",
       "name": "Capernaum (2018)"
+    },
+    {
+      "slug": "the-odyssey-2026",
+      "name": "The Odyssey (2026)"
     },
     {
       "slug": "singin-in-the-rain",
@@ -401,6 +397,10 @@
     {
       "slug": "the-hunt-2012",
       "name": "The Hunt (2012)"
+    },
+    {
+      "slug": "wildwood-2026",
+      "name": "Wildwood (2026)"
     },
     {
       "slug": "eternal-sunshine-of-the-spotless-mind",
@@ -479,12 +479,12 @@
       "name": "Amélie (2001)"
     },
     {
-      "slug": "citizen-kane",
-      "name": "Citizen Kane (1941)"
-    },
-    {
       "slug": "vertigo",
       "name": "Vertigo (1958)"
+    },
+    {
+      "slug": "citizen-kane",
+      "name": "Citizen Kane (1941)"
     },
     {
       "slug": "the-sting",
@@ -507,12 +507,12 @@
       "name": "1917 (2019)"
     },
     {
-      "slug": "metropolis",
-      "name": "Metropolis (1927)"
-    },
-    {
       "slug": "shutter-island",
       "name": "Shutter Island (2010)"
+    },
+    {
+      "slug": "metropolis",
+      "name": "Metropolis (1927)"
     },
     {
       "slug": "snatch",
@@ -539,12 +539,12 @@
       "name": "Bicycle Thieves (1948)"
     },
     {
-      "slug": "judgment-at-nuremberg",
-      "name": "Judgment at Nuremberg (1961)"
-    },
-    {
       "slug": "jurassic-park",
       "name": "Jurassic Park (1993)"
+    },
+    {
+      "slug": "judgment-at-nuremberg",
+      "name": "Judgment at Nuremberg (1961)"
     },
     {
       "slug": "batman-begins",
@@ -559,12 +559,12 @@
       "name": "For a Few Dollars More (1965)"
     },
     {
-      "slug": "woman-in-the-dunes",
-      "name": "Woman in the Dunes (1964)"
-    },
-    {
       "slug": "there-will-be-blood",
       "name": "There Will Be Blood (2007)"
+    },
+    {
+      "slug": "woman-in-the-dunes",
+      "name": "Woman in the Dunes (1964)"
     },
     {
       "slug": "hamilton-2020",
@@ -599,12 +599,12 @@
       "name": "Ran (1985)"
     },
     {
-      "slug": "the-thing",
-      "name": "The Thing (1982)"
-    },
-    {
       "slug": "prisoners",
       "name": "Prisoners (2013)"
+    },
+    {
+      "slug": "the-thing",
+      "name": "The Thing (1982)"
     },
     {
       "slug": "no-country-for-old-men",
@@ -707,12 +707,12 @@
       "name": "Dead Poets Society (1989)"
     },
     {
-      "slug": "inside-out-2015",
-      "name": "Inside Out (2015)"
-    },
-    {
       "slug": "harry-potter-and-the-deathly-hallows-part-2",
       "name": "Harry Potter and the Deathly Hallows: Part 2 (2011)"
+    },
+    {
+      "slug": "inside-out-2015",
+      "name": "Inside Out (2015)"
     },
     {
       "slug": "trainspotting",
@@ -751,12 +751,12 @@
       "name": "Hacksaw Ridge (2016)"
     },
     {
-      "slug": "warrior",
-      "name": "Warrior (2011)"
-    },
-    {
       "slug": "ratatouille",
       "name": "Ratatouille (2007)"
+    },
+    {
+      "slug": "warrior",
+      "name": "Warrior (2011)"
     },
     {
       "slug": "mad-max-fury-road",
@@ -883,24 +883,24 @@
       "name": "The General (1926)"
     },
     {
-      "slug": "mr-smith-goes-to-washington",
-      "name": "Mr. Smith Goes to Washington (1939)"
-    },
-    {
       "slug": "maharaja-2024",
       "name": "Maharaja (2024)"
+    },
+    {
+      "slug": "mr-smith-goes-to-washington",
+      "name": "Mr. Smith Goes to Washington (1939)"
     },
     {
       "slug": "the-sound-of-music",
       "name": "The Sound of Music (1965)"
     },
     {
-      "slug": "jai-bhim",
-      "name": "Jai Bhim (2021)"
-    },
-    {
       "slug": "tokyo-story",
       "name": "Tokyo Story (1953)"
+    },
+    {
+      "slug": "jai-bhim",
+      "name": "Jai Bhim (2021)"
     },
     {
       "slug": "la-haine",
@@ -967,12 +967,16 @@
       "name": "Platoon (1986)"
     },
     {
+      "slug": "the-battle-of-algiers",
+      "name": "The Battle of Algiers (1966)"
+    },
+    {
       "slug": "rush-2013",
       "name": "Rush (2013)"
     },
     {
-      "slug": "the-battle-of-algiers",
-      "name": "The Battle of Algiers (1966)"
+      "slug": "the-wizard-of-oz-1939",
+      "name": "The Wizard of Oz (1939)"
     },
     {
       "slug": "the-seventh-seal",
@@ -983,20 +987,16 @@
       "name": "Stand by Me (1986)"
     },
     {
-      "slug": "the-wizard-of-oz-1939",
-      "name": "The Wizard of Oz (1939)"
+      "slug": "drishyam-2015",
+      "name": "Drishyam (2015)"
     },
     {
       "slug": "my-father-and-my-son",
       "name": "My Father and My Son (2005)"
     },
     {
-      "slug": "drishyam-2015",
-      "name": "Drishyam (2015)"
-    },
-    {
-      "slug": "96-2018",
-      "name": "96 (2018)"
+      "slug": "the-passion-of-joan-of-arc",
+      "name": "The Passion of Joan of Arc (1928)"
     },
     {
       "slug": "gangs-of-wasseypur-part-1",

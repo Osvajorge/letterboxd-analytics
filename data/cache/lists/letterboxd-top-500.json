@@ -79,12 +79,12 @@
       "name": "Ran (1985)"
     },
     {
-      "slug": "la-haine",
-      "name": "La Haine (1995)"
-    },
-    {
       "slug": "le-trou",
       "name": "Le Trou (1960)"
+    },
+    {
+      "slug": "la-haine",
+      "name": "La Haine (1995)"
     },
     {
       "slug": "autumn-sonata",
@@ -191,10 +191,6 @@
       "name": "Tokyo Story (1953)"
     },
     {
-      "slug": "club-kid",
-      "name": "Club Kid (2026)"
-    },
-    {
       "slug": "lawrence-of-arabia",
       "name": "Lawrence of Arabia (1962)"
     },
@@ -219,24 +215,28 @@
       "name": "Witness for the Prosecution (1957)"
     },
     {
+      "slug": "nobody-knows",
+      "name": "Nobody Knows (2004)"
+    },
+    {
       "slug": "mishima-a-life-in-four-chapters",
       "name": "Mishima: A Life in Four Chapters (1985)"
     },
     {
-      "slug": "the-passion-of-joan-of-arc",
-      "name": "The Passion of Joan of Arc (1928)"
-    },
-    {
-      "slug": "nobody-knows",
-      "name": "Nobody Knows (2004)"
+      "slug": "farewell-my-concubine",
+      "name": "Farewell My Concubine (1993)"
     },
     {
       "slug": "barry-lyndon",
       "name": "Barry Lyndon (1975)"
     },
     {
-      "slug": "farewell-my-concubine",
-      "name": "Farewell My Concubine (1993)"
+      "slug": "the-passion-of-joan-of-arc",
+      "name": "The Passion of Joan of Arc (1928)"
+    },
+    {
+      "slug": "club-kid",
+      "name": "Club Kid (2026)"
     },
     {
       "slug": "the-voice-of-hind-rajab",
@@ -283,16 +283,16 @@
       "name": "Fanny and Alexander (1982)"
     },
     {
-      "slug": "do-the-right-thing",
-      "name": "Do the Right Thing (1989)"
-    },
-    {
       "slug": "love-exposure",
       "name": "Love Exposure (2008)"
     },
     {
       "slug": "spider-man-into-the-spider-verse",
       "name": "Spider-Man: Into the Spider-Verse (2018)"
+    },
+    {
+      "slug": "do-the-right-thing",
+      "name": "Do the Right Thing (1989)"
     },
     {
       "slug": "good-will-hunting",
@@ -303,14 +303,6 @@
       "name": "The Lord of the Rings: The Fellowship of the Ring (2001)"
     },
     {
-      "slug": "paper-moon",
-      "name": "Paper Moon (1973)"
-    },
-    {
-      "slug": "the-handmaiden",
-      "name": "The Handmaiden (2016)"
-    },
-    {
       "slug": "an-elephant-sitting-still",
       "name": "An Elephant Sitting Still (2018)"
     },
@@ -319,8 +311,16 @@
       "name": "Nights of Cabiria (1957)"
     },
     {
+      "slug": "paper-moon",
+      "name": "Paper Moon (1973)"
+    },
+    {
       "slug": "once-upon-a-time-in-the-west",
       "name": "Once Upon a Time in the West (1968)"
+    },
+    {
+      "slug": "the-handmaiden",
+      "name": "The Handmaiden (2016)"
     },
     {
       "slug": "se7en",
@@ -375,32 +375,32 @@
       "name": "Persona (1966)"
     },
     {
-      "slug": "the-wages-of-fear",
-      "name": "The Wages of Fear (1953)"
-    },
-    {
       "slug": "inglourious-basterds",
       "name": "Inglourious Basterds (2009)"
+    },
+    {
+      "slug": "the-wages-of-fear",
+      "name": "The Wages of Fear (1953)"
     },
     {
       "slug": "howls-moving-castle",
       "name": "Howl&#039;s Moving Castle (2004)"
     },
     {
-      "slug": "wildwood-2026",
-      "name": "Wildwood (2026)"
+      "slug": "scenes-from-a-marriage",
+      "name": "Scenes from a Marriage (1974)"
     },
     {
       "slug": "all-about-eve",
       "name": "All About Eve (1950)"
     },
     {
-      "slug": "scenes-from-a-marriage",
-      "name": "Scenes from a Marriage (1974)"
-    },
-    {
       "slug": "where-is-the-friends-house",
       "name": "Where Is the Friend&#039;s House? (1987)"
+    },
+    {
+      "slug": "wildwood-2026",
+      "name": "Wildwood (2026)"
     },
     {
       "slug": "satantango",
@@ -415,40 +415,40 @@
       "name": "Dead Poets Society (1989)"
     },
     {
-      "slug": "chainsaw-man-the-movie-reze-arc",
-      "name": "Chainsaw Man – The Movie: Reze Arc (2025)"
-    },
-    {
       "slug": "twin-peaks-fire-walk-with-me",
       "name": "Twin Peaks: Fire Walk with Me (1992)"
     },
     {
-      "slug": "oldboy",
-      "name": "Oldboy (2003)"
+      "slug": "chainsaw-man-the-movie-reze-arc",
+      "name": "Chainsaw Man – The Movie: Reze Arc (2025)"
     },
     {
       "slug": "central-station",
       "name": "Central Station (1998)"
     },
     {
-      "slug": "paris-texas",
-      "name": "Paris, Texas (1984)"
-    },
-    {
-      "slug": "its-such-a-beautiful-day",
-      "name": "It&#039;s Such a Beautiful Day (2012)"
+      "slug": "oldboy",
+      "name": "Oldboy (2003)"
     },
     {
       "slug": "raise-the-red-lantern",
       "name": "Raise the Red Lantern (1991)"
     },
     {
-      "slug": "monster-2023",
-      "name": "Monster (2023)"
+      "slug": "its-such-a-beautiful-day",
+      "name": "It&#039;s Such a Beautiful Day (2012)"
+    },
+    {
+      "slug": "paris-texas",
+      "name": "Paris, Texas (1984)"
     },
     {
       "slug": "the-departed",
       "name": "The Departed (2006)"
+    },
+    {
+      "slug": "monster-2023",
+      "name": "Monster (2023)"
     },
     {
       "slug": "sherlock-jr",
@@ -495,12 +495,12 @@
       "name": "Still Walking (2008)"
     },
     {
-      "slug": "the-silence-of-the-lambs",
-      "name": "The Silence of the Lambs (1991)"
-    },
-    {
       "slug": "a-special-day",
       "name": "A Special Day (1977)"
+    },
+    {
+      "slug": "the-silence-of-the-lambs",
+      "name": "The Silence of the Lambs (1991)"
     },
     {
       "slug": "im-still-here-2024",
@@ -515,12 +515,12 @@
       "name": "Three Colours: Red (1994)"
     },
     {
-      "slug": "to-be-or-not-to-be",
-      "name": "To Be or Not to Be (1942)"
-    },
-    {
       "slug": "heat-1995",
       "name": "Heat (1995)"
+    },
+    {
+      "slug": "to-be-or-not-to-be",
+      "name": "To Be or Not to Be (1942)"
     },
     {
       "slug": "the-young-girls-of-rochefort",
@@ -529,10 +529,6 @@
     {
       "slug": "ordet",
       "name": "Ordet (1955)"
-    },
-    {
-      "slug": "the-odyssey-2026",
-      "name": "The Odyssey (2026)"
     },
     {
       "slug": "the-elephant-man",
@@ -549,6 +545,10 @@
     {
       "slug": "the-celebration",
       "name": "The Celebration (1998)"
+    },
+    {
+      "slug": "the-odyssey-2026",
+      "name": "The Odyssey (2026)"
     },
     {
       "slug": "rocco-and-his-brothers",
@@ -611,12 +611,12 @@
       "name": "City Lights (1931)"
     },
     {
-      "slug": "before-sunset",
-      "name": "Before Sunset (2004)"
-    },
-    {
       "slug": "the-green-mile",
       "name": "The Green Mile (1999)"
+    },
+    {
+      "slug": "before-sunset",
+      "name": "Before Sunset (2004)"
     },
     {
       "slug": "mirror",
@@ -631,12 +631,12 @@
       "name": "Chinatown (1974)"
     },
     {
-      "slug": "wings-of-desire",
-      "name": "Wings of Desire (1987)"
-    },
-    {
       "slug": "fail-safe",
       "name": "Fail Safe (1964)"
+    },
+    {
+      "slug": "wings-of-desire",
+      "name": "Wings of Desire (1987)"
     },
     {
       "slug": "underground-1995",
@@ -655,16 +655,16 @@
       "name": "No Country for Old Men (2007)"
     },
     {
-      "slug": "children-of-men",
-      "name": "Children of Men (2006)"
-    },
-    {
       "slug": "malcolm-x-1992",
       "name": "Malcolm X (1992)"
     },
     {
       "slug": "the-father-2020",
       "name": "The Father (2020)"
+    },
+    {
+      "slug": "children-of-men",
+      "name": "Children of Men (2006)"
     },
     {
       "slug": "yojimbo",
@@ -691,16 +691,16 @@
       "name": "The Treasure of the Sierra Madre (1948)"
     },
     {
+      "slug": "dersu-uzala",
+      "name": "Dersu Uzala (1975)"
+    },
+    {
       "slug": "terminator-2-judgment-day",
       "name": "Terminator 2: Judgment Day (1991)"
     },
     {
       "slug": "tampopo",
       "name": "Tampopo (1985)"
-    },
-    {
-      "slug": "dersu-uzala",
-      "name": "Dersu Uzala (1975)"
     },
     {
       "slug": "life-and-nothing-more",
@@ -719,10 +719,6 @@
       "name": "The Fall (2006)"
     },
     {
-      "slug": "before-sunrise",
-      "name": "Before Sunrise (1995)"
-    },
-    {
       "slug": "the-iron-giant",
       "name": "The Iron Giant (1999)"
     },
@@ -731,12 +727,16 @@
       "name": "The Lives of Others (2006)"
     },
     {
+      "slug": "secrets-lies",
+      "name": "Secrets &amp; Lies (1996)"
+    },
+    {
       "slug": "the-hunt-2012",
       "name": "The Hunt (2012)"
     },
     {
-      "slug": "secrets-lies",
-      "name": "Secrets &amp; Lies (1996)"
+      "slug": "before-sunrise",
+      "name": "Before Sunrise (1995)"
     },
     {
       "slug": "the-400-blows",
@@ -755,12 +755,12 @@
       "name": "Look Back (2024)"
     },
     {
-      "slug": "m",
-      "name": "M (1931)"
-    },
-    {
       "slug": "interstella-5555-the-5tory-of-the-5ecret-5tar-5ystem",
       "name": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem (2003)"
+    },
+    {
+      "slug": "m",
+      "name": "M (1931)"
     },
     {
       "slug": "opening-night",
@@ -771,12 +771,12 @@
       "name": "Kizumonogatari Part 3: Reiketsu (2017)"
     },
     {
-      "slug": "casablanca",
-      "name": "Casablanca (1942)"
-    },
-    {
       "slug": "the-devils",
       "name": "The Devils (1971)"
+    },
+    {
+      "slug": "casablanca",
+      "name": "Casablanca (1942)"
     },
     {
       "slug": "cure",
@@ -795,44 +795,48 @@
       "name": "We All Loved Each Other So Much (1974)"
     },
     {
-      "slug": "bicycle-thieves",
-      "name": "Bicycle Thieves (1948)"
-    },
-    {
       "slug": "ace-in-the-hole",
       "name": "Ace in the Hole (1951)"
     },
     {
-      "slug": "akira",
-      "name": "Akira (1988)"
+      "slug": "bicycle-thieves",
+      "name": "Bicycle Thieves (1948)"
     },
     {
       "slug": "the-sacrifice",
       "name": "The Sacrifice (1986)"
     },
     {
-      "slug": "sorcerer",
-      "name": "Sorcerer (1977)"
+      "slug": "akira",
+      "name": "Akira (1988)"
     },
     {
-      "slug": "fight-club",
-      "name": "Fight Club (1999)"
+      "slug": "nayakan",
+      "name": "Nayakan (1987)"
+    },
+    {
+      "slug": "sorcerer",
+      "name": "Sorcerer (1977)"
     },
     {
       "slug": "mary-and-max",
       "name": "Mary and Max (2009)"
     },
     {
+      "slug": "fight-club",
+      "name": "Fight Club (1999)"
+    },
+    {
       "slug": "whos-afraid-of-virginia-woolf",
       "name": "Who&#039;s Afraid of Virginia Woolf? (1966)"
     },
     {
-      "slug": "chungking-express",
-      "name": "Chungking Express (1994)"
-    },
-    {
       "slug": "the-holdovers",
       "name": "The Holdovers (2023)"
+    },
+    {
+      "slug": "chungking-express",
+      "name": "Chungking Express (1994)"
     },
     {
       "slug": "kamikaze-girls",
@@ -855,6 +859,10 @@
       "name": "Saving Private Ryan (1998)"
     },
     {
+      "slug": "the-sound-of-music",
+      "name": "The Sound of Music (1965)"
+    },
+    {
       "slug": "i-swear",
       "name": "I Swear (2025)"
     },
@@ -863,20 +871,16 @@
       "name": "Network (1976)"
     },
     {
-      "slug": "the-sound-of-music",
-      "name": "The Sound of Music (1965)"
-    },
-    {
       "slug": "la-notte",
       "name": "La Notte (1961)"
     },
     {
-      "slug": "rififi",
-      "name": "Rififi (1955)"
-    },
-    {
       "slug": "aparajito",
       "name": "Aparajito (1956)"
+    },
+    {
+      "slug": "rififi",
+      "name": "Rififi (1955)"
     },
     {
       "slug": "better-days-2019",
@@ -907,6 +911,10 @@
       "name": "The First Slam Dunk (2022)"
     },
     {
+      "slug": "meiyazhagan",
+      "name": "Meiyazhagan (2024)"
+    },
+    {
       "slug": "la-dolce-vita",
       "name": "La Dolce Vita (1960)"
     },
@@ -919,16 +927,12 @@
       "name": "4 Months, 3 Weeks and 2 Days (2007)"
     },
     {
-      "slug": "meiyazhagan",
-      "name": "Meiyazhagan (2024)"
+      "slug": "wolfwalkers",
+      "name": "Wolfwalkers (2020)"
     },
     {
       "slug": "the-night-of-the-hunter",
       "name": "The Night of the Hunter (1955)"
-    },
-    {
-      "slug": "wolfwalkers",
-      "name": "Wolfwalkers (2020)"
     },
     {
       "slug": "for-a-few-dollars-more",
@@ -955,12 +959,12 @@
       "name": "The Face of Another (1966)"
     },
     {
-      "slug": "the-secret-in-their-eyes",
-      "name": "The Secret in Their Eyes (2009)"
-    },
-    {
       "slug": "the-best-years-of-our-lives",
       "name": "The Best Years of Our Lives (1946)"
+    },
+    {
+      "slug": "the-secret-in-their-eyes",
+      "name": "The Secret in Their Eyes (2009)"
     },
     {
       "slug": "quo-vadis-aida",
@@ -971,6 +975,10 @@
       "name": "Capernaum (2018)"
     },
     {
+      "slug": "anatomy-of-a-murder",
+      "name": "Anatomy of a Murder (1959)"
+    },
+    {
       "slug": "marcel-the-shell-with-shoes-on-2021",
       "name": "Marcel the Shell with Shoes On (2021)"
     },
@@ -979,8 +987,12 @@
       "name": "Dreams (1990)"
     },
     {
-      "slug": "anatomy-of-a-murder",
-      "name": "Anatomy of a Murder (1959)"
+      "slug": "turtles-can-fly",
+      "name": "Turtles Can Fly (2004)"
+    },
+    {
+      "slug": "inception",
+      "name": "Inception (2010)"
     },
     {
       "slug": "the-bridge-on-the-river-kwai",
@@ -989,10 +1001,6 @@
     {
       "slug": "alien",
       "name": "Alien (1979)"
-    },
-    {
-      "slug": "inception",
-      "name": "Inception (2010)"
     },
     {
       "slug": "vada-chennai",
@@ -1005,10 +1013,6 @@
     {
       "slug": "umberto-d",
       "name": "Umberto D. (1952)"
-    },
-    {
-      "slug": "turtles-can-fly",
-      "name": "Turtles Can Fly (2004)"
     },
     {
       "slug": "the-king-of-comedy",
@@ -1027,40 +1031,40 @@
       "name": "Eternal Sunshine of the Spotless Mind (2004)"
     },
     {
-      "slug": "millennium-actress",
-      "name": "Millennium Actress (2001)"
+      "slug": "children-of-heaven",
+      "name": "Children of Heaven (1997)"
     },
     {
       "slug": "kes",
       "name": "Kes (1969)"
     },
     {
-      "slug": "children-of-heaven",
-      "name": "Children of Heaven (1997)"
+      "slug": "millennium-actress",
+      "name": "Millennium Actress (2001)"
     },
     {
       "slug": "a-taxi-driver",
       "name": "A Taxi Driver (2017)"
     },
     {
+      "slug": "poetry",
+      "name": "Poetry (2010)"
+    },
+    {
       "slug": "joint-security-area",
       "name": "Joint Security Area (2000)"
+    },
+    {
+      "slug": "hope-2013",
+      "name": "Hope (2013)"
     },
     {
       "slug": "amour",
       "name": "Amour (2012)"
     },
     {
-      "slug": "poetry",
-      "name": "Poetry (2010)"
-    },
-    {
       "slug": "metropolis",
       "name": "Metropolis (1927)"
-    },
-    {
-      "slug": "hope-2013",
-      "name": "Hope (2013)"
     },
     {
       "slug": "sweet-smell-of-success",
@@ -1087,12 +1091,16 @@
       "name": "A Silent Voice: The Movie (2016)"
     },
     {
+      "slug": "manila-in-the-claws-of-light",
+      "name": "Manila in the Claws of Light (1975)"
+    },
+    {
       "slug": "everything-everywhere-all-at-once",
       "name": "Everything Everywhere All at Once (2022)"
     },
     {
-      "slug": "manila-in-the-claws-of-light",
-      "name": "Manila in the Claws of Light (1975)"
+      "slug": "to-live",
+      "name": "To Live (1994)"
     },
     {
       "slug": "magnolia",
@@ -1101,10 +1109,6 @@
     {
       "slug": "thelma-louise",
       "name": "Thelma &amp; Louise (1991)"
-    },
-    {
-      "slug": "to-live",
-      "name": "To Live (1994)"
     },
     {
       "slug": "trainspotting",
@@ -1119,12 +1123,12 @@
       "name": "Son of the White Mare (1981)"
     },
     {
-      "slug": "winter-light",
-      "name": "Winter Light (1963)"
-    },
-    {
       "slug": "persepolis",
       "name": "Persepolis (2007)"
+    },
+    {
+      "slug": "winter-light",
+      "name": "Winter Light (1963)"
     },
     {
       "slug": "mysterious-skin",
@@ -1147,12 +1151,12 @@
       "name": "Ratatouille (2007)"
     },
     {
-      "slug": "pulp-fiction",
-      "name": "Pulp Fiction (1994)"
-    },
-    {
       "slug": "the-deer-hunter",
       "name": "The Deer Hunter (1978)"
+    },
+    {
+      "slug": "pulp-fiction",
+      "name": "Pulp Fiction (1994)"
     },
     {
       "slug": "2001-a-space-odyssey",
@@ -1163,20 +1167,20 @@
       "name": "Azur &amp; Asmar: The Princes&#039; Quest (2006)"
     },
     {
-      "slug": "casino",
-      "name": "Casino (1995)"
-    },
-    {
       "slug": "once-upon-a-time-in-america",
       "name": "Once Upon a Time in America (1984)"
     },
     {
-      "slug": "kwaidan",
-      "name": "Kwaidan (1964)"
+      "slug": "casino",
+      "name": "Casino (1995)"
     },
     {
       "slug": "big-world-2024",
       "name": "Big World (2024)"
+    },
+    {
+      "slug": "kwaidan",
+      "name": "Kwaidan (1964)"
     },
     {
       "slug": "little-miss-sunshine",
@@ -1191,32 +1195,32 @@
       "name": "The Truman Show (1998)"
     },
     {
-      "slug": "they-shoot-horses-dont-they",
-      "name": "They Shoot Horses, Don&#039;t They? (1969)"
-    },
-    {
-      "slug": "the-lovers-on-the-bridge",
-      "name": "The Lovers on the Bridge (1991)"
-    },
-    {
       "slug": "time-of-the-gypsies",
       "name": "Time of the Gypsies (1988)"
+    },
+    {
+      "slug": "they-shoot-horses-dont-they",
+      "name": "They Shoot Horses, Don&#039;t They? (1969)"
     },
     {
       "slug": "in-the-name-of-the-father-1993",
       "name": "In the Name of the Father (1993)"
     },
     {
+      "slug": "the-lovers-on-the-bridge",
+      "name": "The Lovers on the Bridge (1991)"
+    },
+    {
       "slug": "back-to-the-future",
       "name": "Back to the Future (1985)"
     },
     {
-      "slug": "solaris",
-      "name": "Solaris (1972)"
-    },
-    {
       "slug": "sound-of-metal",
       "name": "Sound of Metal (2019)"
+    },
+    {
+      "slug": "solaris",
+      "name": "Solaris (1972)"
     },
     {
       "slug": "haikyu-the-dumpster-battle",
@@ -1243,16 +1247,16 @@
       "name": "An Autumn Afternoon (1962)"
     },
     {
+      "slug": "the-taste-of-tea",
+      "name": "The Taste of Tea (2004)"
+    },
+    {
       "slug": "unforgiven",
       "name": "Unforgiven (1992)"
     },
     {
       "slug": "vertigo",
       "name": "Vertigo (1958)"
-    },
-    {
-      "slug": "the-taste-of-tea",
-      "name": "The Taste of Tea (2004)"
     },
     {
       "slug": "the-shining",
@@ -1271,6 +1275,10 @@
       "name": "Drive My Car (2021)"
     },
     {
+      "slug": "kumbalangi-nights",
+      "name": "Kumbalangi Nights (2019)"
+    },
+    {
       "slug": "aftersun",
       "name": "Aftersun (2022)"
     },
@@ -1283,32 +1291,28 @@
       "name": "The White Ribbon (2009)"
     },
     {
-      "slug": "kumbalangi-nights",
-      "name": "Kumbalangi Nights (2019)"
+      "slug": "investigation-of-a-citizen-above-suspicion",
+      "name": "Investigation of a Citizen Above Suspicion (1970)"
     },
     {
       "slug": "shame",
       "name": "Shame (1968)"
     },
     {
-      "slug": "investigation-of-a-citizen-above-suspicion",
-      "name": "Investigation of a Citizen Above Suspicion (1970)"
+      "slug": "gladiator-2000",
+      "name": "Gladiator (2000)"
     },
     {
       "slug": "linda-linda-linda",
       "name": "Linda Linda Linda (2005)"
     },
     {
-      "slug": "gladiator-2000",
-      "name": "Gladiator (2000)"
+      "slug": "shutter-island",
+      "name": "Shutter Island (2010)"
     },
     {
       "slug": "rosemarys-baby",
       "name": "Rosemary&#039;s Baby (1968)"
-    },
-    {
-      "slug": "shutter-island",
-      "name": "Shutter Island (2010)"
     },
     {
       "slug": "le-cercle-rouge",
@@ -1323,12 +1327,12 @@
       "name": "Comrades, Almost a Love Story (1996)"
     },
     {
-      "slug": "rrr",
-      "name": "RRR (2022)"
-    },
-    {
       "slug": "night-is-short-walk-on-girl",
       "name": "Night Is Short, Walk On Girl (2017)"
+    },
+    {
+      "slug": "rrr",
+      "name": "RRR (2022)"
     },
     {
       "slug": "y-tu-mama-tambien",
@@ -1343,32 +1347,28 @@
       "name": "Boogie Nights (1997)"
     },
     {
-      "slug": "baththa",
-      "name": "Baththa (2026)"
-    },
-    {
       "slug": "nausicaa-of-the-valley-of-the-wind",
       "name": "Nausicaä of the Valley of the Wind (1984)"
-    },
-    {
-      "slug": "au-revoir-les-enfants",
-      "name": "Au Revoir les Enfants (1987)"
     },
     {
       "slug": "the-last-picture-show",
       "name": "The Last Picture Show (1971)"
     },
     {
+      "slug": "vampire-hunter-d-bloodlust",
+      "name": "Vampire Hunter D: Bloodlust (2000)"
+    },
+    {
       "slug": "gangs-of-wasseypur-part-2",
       "name": "Gangs of Wasseypur – Part 2 (2012)"
     },
     {
-      "slug": "coraline",
-      "name": "Coraline (2009)"
+      "slug": "au-revoir-les-enfants",
+      "name": "Au Revoir les Enfants (1987)"
     },
     {
-      "slug": "vampire-hunter-d-bloodlust",
-      "name": "Vampire Hunter D: Bloodlust (2000)"
+      "slug": "coraline",
+      "name": "Coraline (2009)"
     },
     {
       "slug": "amelie",
@@ -1379,28 +1379,32 @@
       "name": "A Face in the Crowd (1957)"
     },
     {
+      "slug": "joyland-2022",
+      "name": "Joyland (2022)"
+    },
+    {
       "slug": "the-straight-story",
       "name": "The Straight Story (1999)"
     },
     {
-      "slug": "nirvanna-the-band-the-show-the-movie",
-      "name": "Nirvanna the Band the Show the Movie (2025)"
-    },
-    {
-      "slug": "joyland-2022",
-      "name": "Joyland (2022)"
+      "slug": "klaus",
+      "name": "Klaus (2019)"
     },
     {
       "slug": "cria",
       "name": "Cria! (1976)"
     },
     {
+      "slug": "nirvanna-the-band-the-show-the-movie",
+      "name": "Nirvanna the Band the Show the Movie (2025)"
+    },
+    {
       "slug": "like-father-like-son-2013",
       "name": "Like Father, Like Son (2013)"
     },
     {
-      "slug": "klaus",
-      "name": "Klaus (2019)"
+      "slug": "baththa",
+      "name": "Baththa (2026)"
     },
     {
       "slug": "hard-boiled",
@@ -1415,10 +1419,6 @@
       "name": "Little Women (2019)"
     },
     {
-      "slug": "the-man-who-sleeps",
-      "name": "The Man Who Sleeps (1974)"
-    },
-    {
       "slug": "stand-by-me",
       "name": "Stand by Me (1986)"
     },
@@ -1427,20 +1427,24 @@
       "name": "North by Northwest (1959)"
     },
     {
+      "slug": "all-about-my-mother",
+      "name": "All About My Mother (1999)"
+    },
+    {
       "slug": "hamnet",
       "name": "Hamnet (2025)"
     },
     {
-      "slug": "good-morning",
-      "name": "Good Morning (1959)"
+      "slug": "the-man-who-sleeps",
+      "name": "The Man Who Sleeps (1974)"
     },
     {
       "slug": "moonlight-2016",
       "name": "Moonlight (2016)"
     },
     {
-      "slug": "all-about-my-mother",
-      "name": "All About My Mother (1999)"
+      "slug": "good-morning",
+      "name": "Good Morning (1959)"
     },
     {
       "slug": "threads",
@@ -1451,16 +1455,16 @@
       "name": "My Neighbor Totoro (1988)"
     },
     {
+      "slug": "the-conformist",
+      "name": "The Conformist (1970)"
+    },
+    {
       "slug": "full-metal-jacket",
       "name": "Full Metal Jacket (1987)"
     },
     {
       "slug": "the-turin-horse",
       "name": "The Turin Horse (2011)"
-    },
-    {
-      "slug": "the-conformist",
-      "name": "The Conformist (1970)"
     },
     {
       "slug": "grand-illusion",
@@ -1479,32 +1483,32 @@
       "name": "Ivan&#039;s Childhood (1962)"
     },
     {
-      "slug": "the-kid",
-      "name": "The Kid (1921)"
+      "slug": "my-life-as-a-zucchini",
+      "name": "My Life as a Zucchini (2016)"
     },
     {
       "slug": "amores-perros",
       "name": "Amores Perros (2000)"
     },
     {
-      "slug": "my-life-as-a-zucchini",
-      "name": "My Life as a Zucchini (2016)"
-    },
-    {
-      "slug": "forrest-gump",
-      "name": "Forrest Gump (1994)"
-    },
-    {
-      "slug": "all-the-presidents-men",
-      "name": "All the President&#039;s Men (1976)"
+      "slug": "the-kid",
+      "name": "The Kid (1921)"
     },
     {
       "slug": "winter-sleep",
       "name": "Winter Sleep (2014)"
     },
     {
+      "slug": "forrest-gump",
+      "name": "Forrest Gump (1994)"
+    },
+    {
       "slug": "tokyo-sonata",
       "name": "Tokyo Sonata (2008)"
+    },
+    {
+      "slug": "all-the-presidents-men",
+      "name": "All the President&#039;s Men (1976)"
     },
     {
       "slug": "ernest-celestine",
@@ -1531,6 +1535,10 @@
       "name": "Blue Giant (2023)"
     },
     {
+      "slug": "a-prophet",
+      "name": "A Prophet (2009)"
+    },
+    {
       "slug": "mind-game",
       "name": "Mind Game (2004)"
     },
@@ -1539,12 +1547,12 @@
       "name": "Rashomon (1950)"
     },
     {
-      "slug": "a-prophet",
-      "name": "A Prophet (2009)"
-    },
-    {
       "slug": "all-quiet-on-the-western-front",
       "name": "All Quiet on the Western Front (1930)"
+    },
+    {
+      "slug": "lilya-4-ever",
+      "name": "Lilya 4-ever (2002)"
     },
     {
       "slug": "memoir-of-a-snail",
@@ -1553,10 +1561,6 @@
     {
       "slug": "citizen-kane",
       "name": "Citizen Kane (1941)"
-    },
-    {
-      "slug": "lilya-4-ever",
-      "name": "Lilya 4-ever (2002)"
     },
     {
       "slug": "dogville",
@@ -1575,24 +1579,24 @@
       "name": "Memento (2000)"
     },
     {
-      "slug": "carandiru",
-      "name": "Carandiru (2003)"
-    },
-    {
       "slug": "cabaret",
       "name": "Cabaret (1972)"
-    },
-    {
-      "slug": "the-shop-around-the-corner",
-      "name": "The Shop Around the Corner (1940)"
     },
     {
       "slug": "silenced",
       "name": "Silenced (2011)"
     },
     {
+      "slug": "carandiru",
+      "name": "Carandiru (2003)"
+    },
+    {
       "slug": "mulan",
       "name": "Mulan (1998)"
+    },
+    {
+      "slug": "the-shop-around-the-corner",
+      "name": "The Shop Around the Corner (1940)"
     },
     {
       "slug": "celine-and-julie-go-boating",
@@ -1619,24 +1623,20 @@
       "name": "In a Lonely Place (1950)"
     },
     {
-      "slug": "the-general",
-      "name": "The General (1926)"
-    },
-    {
       "slug": "the-killer",
       "name": "The Killer (1989)"
     },
     {
-      "slug": "cleo-from-5-to-7",
-      "name": "Cléo from 5 to 7 (1962)"
+      "slug": "the-general",
+      "name": "The General (1926)"
     },
     {
       "slug": "cries-and-whispers",
       "name": "Cries and Whispers (1972)"
     },
     {
-      "slug": "a-dogs-will",
-      "name": "A Dog&#039;s Will (2000)"
+      "slug": "cleo-from-5-to-7",
+      "name": "Cléo from 5 to 7 (1962)"
     },
     {
       "slug": "to-wong-foo-thanks-for-everything-julie-newmar",
@@ -1645,6 +1645,10 @@
     {
       "slug": "american-history-x",
       "name": "American History X (1998)"
+    },
+    {
+      "slug": "a-dogs-will",
+      "name": "A Dog&#039;s Will (2000)"
     },
     {
       "slug": "mother-2009",
@@ -1671,6 +1675,10 @@
       "name": "All About Lily Chou-Chou (2001)"
     },
     {
+      "slug": "black-swan",
+      "name": "Black Swan (2010)"
+    },
+    {
       "slug": "touch-of-evil",
       "name": "Touch of Evil (1958)"
     },
@@ -1679,48 +1687,48 @@
       "name": "Rome, Open City (1945)"
     },
     {
-      "slug": "black-swan",
-      "name": "Black Swan (2010)"
+      "slug": "gueros",
+      "name": "Güeros (2014)"
     },
     {
       "slug": "the-great-escape",
       "name": "The Great Escape (1963)"
     },
     {
-      "slug": "who-killed-captain-alex",
-      "name": "Who Killed Captain Alex? (2010)"
-    },
-    {
       "slug": "through-the-olive-trees",
       "name": "Through the Olive Trees (1994)"
     },
     {
-      "slug": "gueros",
-      "name": "Güeros (2014)"
+      "slug": "who-killed-captain-alex",
+      "name": "Who Killed Captain Alex? (2010)"
     },
     {
       "slug": "iron-boy",
       "name": "Iron Boy (2026)"
     },
     {
-      "slug": "sunrise-a-song-of-two-humans",
-      "name": "Sunrise: A Song of Two Humans (1927)"
+      "slug": "love-streams",
+      "name": "Love Streams (1984)"
     },
     {
       "slug": "phantom-thread",
       "name": "Phantom Thread (2017)"
     },
     {
+      "slug": "sunrise-a-song-of-two-humans",
+      "name": "Sunrise: A Song of Two Humans (1927)"
+    },
+    {
       "slug": "the-green-ray",
       "name": "The Green Ray (1986)"
     },
     {
-      "slug": "love-streams",
-      "name": "Love Streams (1984)"
-    },
-    {
       "slug": "the-fire-within",
       "name": "The Fire Within (1963)"
+    },
+    {
+      "slug": "brokeback-mountain",
+      "name": "Brokeback Mountain (2005)"
     },
     {
       "slug": "spring-summer-fall-winter-and-spring",
@@ -1731,20 +1739,16 @@
       "name": "Mad Max: Fury Road (2015)"
     },
     {
-      "slug": "brokeback-mountain",
-      "name": "Brokeback Mountain (2005)"
-    },
-    {
       "slug": "rio-bravo",
       "name": "Rio Bravo (1959)"
     },
     {
-      "slug": "cool-hand-luke",
-      "name": "Cool Hand Luke (1967)"
-    },
-    {
       "slug": "the-ox-bow-incident",
       "name": "The Ox-Bow Incident (1943)"
+    },
+    {
+      "slug": "cool-hand-luke",
+      "name": "Cool Hand Luke (1967)"
     },
     {
       "slug": "how-to-train-your-dragon",
@@ -1755,24 +1759,24 @@
       "name": "Pride (2014)"
     },
     {
-      "slug": "pink-floyd-the-wall",
-      "name": "Pink Floyd: The Wall (1982)"
-    },
-    {
       "slug": "my-fathers-shadow-2025",
       "name": "My Father&#039;s Shadow (2025)"
+    },
+    {
+      "slug": "pink-floyd-the-wall",
+      "name": "Pink Floyd: The Wall (1982)"
     },
     {
       "slug": "star-wars",
       "name": "Star Wars (1977)"
     },
     {
-      "slug": "society-of-the-snow",
-      "name": "Society of the Snow (2023)"
-    },
-    {
       "slug": "dial-m-for-murder",
       "name": "Dial M for Murder (1954)"
+    },
+    {
+      "slug": "society-of-the-snow",
+      "name": "Society of the Snow (2023)"
     },
     {
       "slug": "la-strada",
@@ -1783,12 +1787,16 @@
       "name": "The Intouchables (2011)"
     },
     {
-      "slug": "after-life",
-      "name": "After Life (1998)"
-    },
-    {
       "slug": "the-second-mother",
       "name": "The Second Mother (2015)"
+    },
+    {
+      "slug": "dorothy-2026",
+      "name": "Dorothy (2026)"
+    },
+    {
+      "slug": "12th-fail",
+      "name": "12th Fail (2023)"
     },
     {
       "slug": "mustang-2015",
@@ -1799,24 +1807,20 @@
       "name": "Scarface (1983)"
     },
     {
-      "slug": "love-letter",
-      "name": "Love Letter (1995)"
+      "slug": "after-life",
+      "name": "After Life (1998)"
     },
     {
-      "slug": "12th-fail",
-      "name": "12th Fail (2023)"
+      "slug": "love-letter",
+      "name": "Love Letter (1995)"
     },
     {
       "slug": "phantom-of-the-paradise",
       "name": "Phantom of the Paradise (1974)"
     },
     {
-      "slug": "dorothy-2026",
-      "name": "Dorothy (2026)"
-    },
-    {
-      "slug": "fallen-angels",
-      "name": "Fallen Angels (1995)"
+      "slug": "the-great-silence",
+      "name": "The Great Silence (1968)"
     },
     {
       "slug": "mr-smith-goes-to-washington",
@@ -1827,52 +1831,60 @@
       "name": "Nashville (1975)"
     },
     {
-      "slug": "the-great-silence",
-      "name": "The Great Silence (1968)"
-    },
-    {
       "slug": "i-dream-in-another-language",
       "name": "I Dream in Another Language (2017)"
+    },
+    {
+      "slug": "fallen-angels",
+      "name": "Fallen Angels (1995)"
     },
     {
       "slug": "raiders-of-the-lost-ark",
       "name": "Raiders of the Lost Ark (1981)"
     },
     {
-      "slug": "past-lives",
-      "name": "Past Lives (2023)"
-    },
-    {
       "slug": "pans-labyrinth",
       "name": "Pan&#039;s Labyrinth (2006)"
+    },
+    {
+      "slug": "past-lives",
+      "name": "Past Lives (2023)"
     },
     {
       "slug": "the-return",
       "name": "The Return (2003)"
     },
     {
-      "slug": "the-virgin-spring",
-      "name": "The Virgin Spring (1960)"
-    },
-    {
       "slug": "harry-potter-and-the-prisoner-of-azkaban",
       "name": "Harry Potter and the Prisoner of Azkaban (2004)"
     },
     {
-      "slug": "on-the-waterfront",
-      "name": "On the Waterfront (1954)"
-    },
-    {
-      "slug": "synecdoche-new-york",
-      "name": "Synecdoche, New York (2008)"
+      "slug": "the-virgin-spring",
+      "name": "The Virgin Spring (1960)"
     },
     {
       "slug": "redline",
       "name": "Redline (2009)"
     },
     {
+      "slug": "on-the-waterfront",
+      "name": "On the Waterfront (1954)"
+    },
+    {
       "slug": "sentimental-value-2025",
       "name": "Sentimental Value (2025)"
+    },
+    {
+      "slug": "midnight-cowboy",
+      "name": "Midnight Cowboy (1969)"
+    },
+    {
+      "slug": "synecdoche-new-york",
+      "name": "Synecdoche, New York (2008)"
+    },
+    {
+      "slug": "punishment-park",
+      "name": "Punishment Park (1971)"
     },
     {
       "slug": "the-mother-and-the-whore",
@@ -1883,14 +1895,6 @@
       "name": "Oppenheimer (2023)"
     },
     {
-      "slug": "midnight-cowboy",
-      "name": "Midnight Cowboy (1969)"
-    },
-    {
-      "slug": "punishment-park",
-      "name": "Punishment Park (1971)"
-    },
-    {
       "slug": "monty-python-and-the-holy-grail",
       "name": "Monty Python and the Holy Grail (1975)"
     },
@@ -1899,24 +1903,24 @@
       "name": "Le Bonheur (1965)"
     },
     {
-      "slug": "theres-still-tomorrow",
-      "name": "There&#039;s Still Tomorrow (2023)"
+      "slug": "pride-prejudice",
+      "name": "Pride &amp; Prejudice (2005)"
     },
     {
       "slug": "kikis-delivery-service",
       "name": "Kiki&#039;s Delivery Service (1989)"
     },
     {
-      "slug": "pride-prejudice",
-      "name": "Pride &amp; Prejudice (2005)"
+      "slug": "billy-elliot",
+      "name": "Billy Elliot (2000)"
+    },
+    {
+      "slug": "theres-still-tomorrow",
+      "name": "There&#039;s Still Tomorrow (2023)"
     },
     {
       "slug": "the-spirit-of-the-beehive",
       "name": "The Spirit of the Beehive (1973)"
-    },
-    {
-      "slug": "billy-elliot",
-      "name": "Billy Elliot (2000)"
     },
     {
       "slug": "the-hidden-fortress",
@@ -1931,24 +1935,24 @@
       "name": "My Night at Maud&#039;s (1969)"
     },
     {
+      "slug": "the-sword-of-doom",
+      "name": "The Sword of Doom (1966)"
+    },
+    {
       "slug": "seconds",
       "name": "Seconds (1966)"
-    },
-    {
-      "slug": "princes-and-princesses",
-      "name": "Princes and Princesses (2000)"
-    },
-    {
-      "slug": "the-umbrellas-of-cherbourg",
-      "name": "The Umbrellas of Cherbourg (1964)"
     },
     {
       "slug": "arrival-2016",
       "name": "Arrival (2016)"
     },
     {
-      "slug": "the-sword-of-doom",
-      "name": "The Sword of Doom (1966)"
+      "slug": "the-umbrellas-of-cherbourg",
+      "name": "The Umbrellas of Cherbourg (1964)"
+    },
+    {
+      "slug": "princes-and-princesses",
+      "name": "Princes and Princesses (2000)"
     },
     {
       "slug": "alice-in-the-cities",
@@ -1959,12 +1963,16 @@
       "name": "The Leopard (1963)"
     },
     {
+      "slug": "rope",
+      "name": "Rope (1948)"
+    },
+    {
       "slug": "through-a-glass-darkly",
       "name": "Through a Glass Darkly (1961)"
     },
     {
-      "slug": "rope",
-      "name": "Rope (1948)"
+      "slug": "hundreds-of-beavers",
+      "name": "Hundreds of Beavers (2022)"
     },
     {
       "slug": "the-wolf-house",
@@ -1979,16 +1987,12 @@
       "name": "The Exterminating Angel (1962)"
     },
     {
-      "slug": "hundreds-of-beavers",
-      "name": "Hundreds of Beavers (2022)"
+      "slug": "cowboy-bebop-the-movie",
+      "name": "Cowboy Bebop: The Movie (2001)"
     },
     {
       "slug": "us-and-them-2018",
       "name": "Us and Them (2018)"
-    },
-    {
-      "slug": "cowboy-bebop-the-movie",
-      "name": "Cowboy Bebop: The Movie (2001)"
     },
     {
       "slug": "little-fish-2020",
@@ -1997,10 +2001,6 @@
     {
       "slug": "hiroshima-mon-amour",
       "name": "Hiroshima Mon Amour (1959)"
-    },
-    {
-      "slug": "about-elly",
-      "name": "About Elly (2009)"
     }
   ]
 }
