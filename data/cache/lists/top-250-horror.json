@@ -227,24 +227,24 @@
       "name": "The Wicker Man (1973)"
     },
     {
-      "slug": "godzilla-minus-zero",
-      "name": "Godzilla Minus Zero (2026)"
-    },
-    {
       "slug": "beauty-and-the-beast-1978",
       "name": "Beauty and the Beast (1978)"
+    },
+    {
+      "slug": "godzilla-minus-zero",
+      "name": "Godzilla Minus Zero (2026)"
     },
     {
       "slug": "the-hourglass-sanatorium",
       "name": "The Hourglass Sanatorium (1973)"
     },
     {
-      "slug": "bride-of-frankenstein",
-      "name": "Bride of Frankenstein (1935)"
-    },
-    {
       "slug": "thesis",
       "name": "Thesis (1996)"
+    },
+    {
+      "slug": "bride-of-frankenstein",
+      "name": "Bride of Frankenstein (1935)"
     },
     {
       "slug": "dawn-of-the-dead",
@@ -291,16 +291,16 @@
       "name": "Suspiria (1977)"
     },
     {
+      "slug": "deep-red",
+      "name": "Deep Red (1975)"
+    },
+    {
       "slug": "hereditary",
       "name": "Hereditary (2018)"
     },
     {
       "slug": "the-skeleton-of-mrs-morales",
       "name": "The Skeleton of Mrs. Morales (1960)"
-    },
-    {
-      "slug": "deep-red",
-      "name": "Deep Red (1975)"
     },
     {
       "slug": "little-shop-of-horrors",
@@ -443,16 +443,16 @@
       "name": "The Unknown (1927)"
     },
     {
-      "slug": "black-christmas",
-      "name": "Black Christmas (1974)"
-    },
-    {
       "slug": "the-devils-backbone",
       "name": "The Devil&#039;s Backbone (2001)"
     },
     {
       "slug": "taste-of-fear",
       "name": "Taste of Fear (1961)"
+    },
+    {
+      "slug": "black-christmas",
+      "name": "Black Christmas (1974)"
     },
     {
       "slug": "a-chinese-ghost-story",
@@ -551,12 +551,12 @@
       "name": "Day of the Dead (1985)"
     },
     {
-      "slug": "the-haunting",
-      "name": "The Haunting (1963)"
-    },
-    {
       "slug": "bones-and-all",
       "name": "Bones and All (2022)"
+    },
+    {
+      "slug": "the-haunting",
+      "name": "The Haunting (1963)"
     },
     {
       "slug": "the-hunchback-of-notre-dame-1939",
@@ -683,12 +683,12 @@
       "name": "Blood and Black Lace (1964)"
     },
     {
-      "slug": "resident-evil-2026",
-      "name": "Resident Evil (2026)"
-    },
-    {
       "slug": "tales-from-the-hood",
       "name": "Tales from the Hood (1995)"
+    },
+    {
+      "slug": "resident-evil-2026",
+      "name": "Resident Evil (2026)"
     },
     {
       "slug": "sick-of-myself",
@@ -699,24 +699,24 @@
       "name": "The Seventh Curse (1986)"
     },
     {
-      "slug": "gamera-2-attack-of-legion",
-      "name": "Gamera 2: Attack of Legion (1996)"
-    },
-    {
       "slug": "the-substance",
       "name": "The Substance (2024)"
+    },
+    {
+      "slug": "gamera-2-attack-of-legion",
+      "name": "Gamera 2: Attack of Legion (1996)"
     },
     {
       "slug": "the-fall-of-the-house-of-usher",
       "name": "The Fall of the House of Usher (1928)"
     },
     {
-      "slug": "godzilla-mothra-and-king-ghidorah-giant-monsters-all-out-attack",
-      "name": "Godzilla, Mothra and King Ghidorah: Giant Monsters All-Out Attack (2001)"
-    },
-    {
       "slug": "a-tale-of-two-sisters",
       "name": "A Tale of Two Sisters (2003)"
+    },
+    {
+      "slug": "godzilla-mothra-and-king-ghidorah-giant-monsters-all-out-attack",
+      "name": "Godzilla, Mothra and King Ghidorah: Giant Monsters All-Out Attack (2001)"
     },
     {
       "slug": "a-nightmare-on-elm-street",
@@ -735,32 +735,28 @@
       "name": "The Bird with the Crystal Plumage (1970)"
     },
     {
-      "slug": "army-of-darkness",
-      "name": "Army of Darkness (1992)"
-    },
-    {
       "slug": "altered-states",
       "name": "Altered States (1980)"
+    },
+    {
+      "slug": "army-of-darkness",
+      "name": "Army of Darkness (1992)"
     },
     {
       "slug": "pearl-2022",
       "name": "Pearl (2022)"
     },
     {
-      "slug": "clayface",
-      "name": "Clayface (2026)"
-    },
-    {
       "slug": "tumbbad",
       "name": "Tumbbad (2018)"
     },
     {
-      "slug": "angst",
-      "name": "Angst (1983)"
-    },
-    {
       "slug": "the-bad-seed",
       "name": "The Bad Seed (1956)"
+    },
+    {
+      "slug": "angst",
+      "name": "Angst (1983)"
     },
     {
       "slug": "ghost-story-of-yotsuya",
@@ -783,20 +779,24 @@
       "name": "Pulse (2001)"
     },
     {
-      "slug": "poison-for-the-fairies",
-      "name": "Poison for the Fairies (1986)"
-    },
-    {
       "slug": "blind-beast",
       "name": "Blind Beast (1969)"
     },
     {
-      "slug": "the-golem-how-he-came-into-the-world",
-      "name": "The Golem: How He Came Into the World (1920)"
+      "slug": "clayface",
+      "name": "Clayface (2026)"
+    },
+    {
+      "slug": "poison-for-the-fairies",
+      "name": "Poison for the Fairies (1986)"
     },
     {
       "slug": "encounters-of-the-spooky-kind",
       "name": "Encounters of the Spooky Kind (1980)"
+    },
+    {
+      "slug": "the-golem-how-he-came-into-the-world",
+      "name": "The Golem: How He Came Into the World (1920)"
     },
     {
       "slug": "saw",
@@ -819,16 +819,16 @@
       "name": "Gozu (2003)"
     },
     {
+      "slug": "gemini",
+      "name": "Gemini (1999)"
+    },
+    {
       "slug": "i-walked-with-a-zombie",
       "name": "I Walked with a Zombie (1943)"
     },
     {
       "slug": "the-lost-boys",
       "name": "The Lost Boys (1987)"
-    },
-    {
-      "slug": "gemini",
-      "name": "Gemini (1999)"
     },
     {
       "slug": "angel-heart",
@@ -839,12 +839,16 @@
       "name": "Bring Her Back (2025)"
     },
     {
+      "slug": "black-sunday-1960",
+      "name": "Black Sunday (1960)"
+    },
+    {
       "slug": "dont-torture-a-duckling",
       "name": "Don&#039;t Torture a Duckling (1972)"
     },
     {
-      "slug": "black-sunday-1960",
-      "name": "Black Sunday (1960)"
+      "slug": "you-wont-be-alone",
+      "name": "You Won&#039;t Be Alone (2022)"
     },
     {
       "slug": "leviticus-2026",
@@ -857,10 +861,6 @@
     {
       "slug": "tucker-and-dale-vs-evil",
       "name": "Tucker and Dale vs. Evil (2010)"
-    },
-    {
-      "slug": "you-wont-be-alone",
-      "name": "You Won&#039;t Be Alone (2022)"
     },
     {
       "slug": "cat-people",
@@ -891,16 +891,16 @@
       "name": "Candyman (1992)"
     },
     {
+      "slug": "arundhati",
+      "name": "Arundhati (2009)"
+    },
+    {
       "slug": "ginger-snaps",
       "name": "Ginger Snaps (2000)"
     },
     {
       "slug": "nope",
       "name": "Nope (2022)"
-    },
-    {
-      "slug": "arundhati",
-      "name": "Arundhati (2009)"
     },
     {
       "slug": "anguish",
@@ -931,32 +931,36 @@
       "name": "Celia (1989)"
     },
     {
-      "slug": "ganja-hess",
-      "name": "Ganja &amp; Hess (1973)"
-    },
-    {
       "slug": "the-ugly-stepsister",
       "name": "The Ugly Stepsister (2025)"
+    },
+    {
+      "slug": "ganja-hess",
+      "name": "Ganja &amp; Hess (1973)"
     },
     {
       "slug": "opera",
       "name": "Opera (1987)"
     },
     {
-      "slug": "the-orphanage",
-      "name": "The Orphanage (2007)"
-    },
-    {
-      "slug": "in-a-glass-cage",
-      "name": "In a Glass Cage (1986)"
-    },
-    {
       "slug": "pizza-2012",
       "name": "Pizza (2012)"
     },
     {
+      "slug": "the-orphanage",
+      "name": "The Orphanage (2007)"
+    },
+    {
       "slug": "the-conjuring",
       "name": "The Conjuring (2013)"
+    },
+    {
+      "slug": "chandramukhi",
+      "name": "Chandramukhi (2005)"
+    },
+    {
+      "slug": "in-a-glass-cage",
+      "name": "In a Glass Cage (1986)"
     },
     {
       "slug": "gremlins",
@@ -965,10 +969,6 @@
     {
       "slug": "black-sabbath",
       "name": "Black Sabbath (1963)"
-    },
-    {
-      "slug": "chandramukhi",
-      "name": "Chandramukhi (2005)"
     },
     {
       "slug": "marrowbone",
@@ -991,16 +991,16 @@
       "name": "The Masque of the Red Death (1964)"
     },
     {
-      "slug": "the-hidden",
-      "name": "The Hidden (1987)"
-    },
-    {
       "slug": "pisaasu",
       "name": "Pisaasu (2014)"
     },
     {
-      "slug": "the-blob-1988",
-      "name": "The Blob (1988)"
+      "slug": "the-hidden",
+      "name": "The Hidden (1987)"
+    },
+    {
+      "slug": "unicorn-wars",
+      "name": "Unicorn Wars (2022)"
     }
   ]
 }
