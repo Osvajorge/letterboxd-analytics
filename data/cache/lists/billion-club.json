@@ -3,6 +3,10 @@
   "path": "/000_leo/list/1-billion-club/",
   "films": [
     {
+      "slug": "avengers-doomsday",
+      "name": "Avengers: Doomsday (2026)"
+    },
+    {
       "slug": "the-odyssey-2026",
       "name": "The Odyssey (2026)"
     },

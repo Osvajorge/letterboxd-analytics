@@ -1,7 +1,43 @@
 {
   "username": "osvajorge",
-  "entry_count": 869,
+  "entry_count": 872,
   "entries": [
+    {
+      "guid": "letterboxd-review-1648159939",
+      "slug": "home-alone",
+      "title": "Home Alone",
+      "year": 1990,
+      "watched_date": "2026-12-23",
+      "rating": 2.5,
+      "rewatch": false,
+      "liked": false,
+      "tmdb_id": 771,
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-review-1648161151",
+      "slug": "dune-part-three",
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "watched_date": "2026-12-23",
+      "rating": 4.0,
+      "rewatch": false,
+      "liked": true,
+      "tmdb_id": 1170608,
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-review-1648162651",
+      "slug": "11-22-63",
+      "title": "11.22.63",
+      "year": 2016,
+      "watched_date": "2026-12-12",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "tmdb_id": null,
+      "source": "rss"
+    },
     {
       "guid": "letterboxd-watch-1618162132",
       "slug": "28-years-later-the-bone-temple",
@@ -13753,6 +13789,41 @@
   ],
   "watchlist": [
     {
+      "slug": "la-gradiva",
+      "title": "La Gradiva",
+      "year": 2026,
+      "added_date": "2026-12-28",
+      "added_date_estimated": true
+    },
+    {
+      "slug": "wild-horse-nine",
+      "title": "Wild Horse Nine",
+      "year": 2026,
+      "added_date": "2026-12-28",
+      "added_date_estimated": true
+    },
+    {
+      "slug": "possible-love",
+      "title": "Possible Love",
+      "year": 2026,
+      "added_date": "2026-12-28",
+      "added_date_estimated": true
+    },
+    {
+      "slug": "i-play-rocky",
+      "title": "I Play Rocky",
+      "year": 2026,
+      "added_date": "2026-12-28",
+      "added_date_estimated": true
+    },
+    {
+      "slug": "chronovisor",
+      "title": "Chronovisor",
+      "year": 2026,
+      "added_date": "2026-12-28",
+      "added_date_estimated": true
+    },
+    {
       "slug": "you-can-see-everything",
       "title": "You Can See Everything",
       "year": 2026,
@@ -13804,13 +13875,6 @@
     {
       "slug": "avengers-doomsday",
       "title": "Avengers: Doomsday",
-      "year": 2026,
-      "added_date": "2026-09-28",
-      "added_date_estimated": true
-    },
-    {
-      "slug": "dune-part-three",
-      "title": "Dune: Part Three",
       "year": 2026,
       "added_date": "2026-09-28",
       "added_date_estimated": true
@@ -17866,13 +17930,6 @@
       "title": "Atonement",
       "year": 2007,
       "added_date": "2023-07-16",
-      "added_date_estimated": false
-    },
-    {
-      "slug": "11-22-63",
-      "title": "11.22.63",
-      "year": 2016,
-      "added_date": "2023-07-13",
       "added_date_estimated": false
     },
     {

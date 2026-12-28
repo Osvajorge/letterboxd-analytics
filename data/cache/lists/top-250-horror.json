@@ -135,12 +135,12 @@
       "name": "Kuroneko (1968)"
     },
     {
-      "slug": "the-phantom-carriage",
-      "name": "The Phantom Carriage (1921)"
-    },
-    {
       "slug": "manichitrathazhu",
       "name": "Manichitrathazhu (1993)"
+    },
+    {
+      "slug": "the-phantom-carriage",
+      "name": "The Phantom Carriage (1921)"
     },
     {
       "slug": "onibaba",
@@ -155,12 +155,12 @@
       "name": "The Cabinet of Dr. Caligari (1920)"
     },
     {
-      "slug": "obsession-2025",
-      "name": "Obsession (2025)"
-    },
-    {
       "slug": "i-saw-the-devil",
       "name": "I Saw the Devil (2010)"
+    },
+    {
+      "slug": "obsession-2025",
+      "name": "Obsession (2025)"
     },
     {
       "slug": "santa-sangre",
@@ -203,12 +203,12 @@
       "name": "Misery (1990)"
     },
     {
-      "slug": "the-lighthouse-2019",
-      "name": "The Lighthouse (2019)"
-    },
-    {
       "slug": "the-fly-1986",
       "name": "The Fly (1986)"
+    },
+    {
+      "slug": "the-lighthouse-2019",
+      "name": "The Lighthouse (2019)"
     },
     {
       "slug": "the-wailing",
@@ -231,12 +231,12 @@
       "name": "Beauty and the Beast (1978)"
     },
     {
-      "slug": "godzilla-minus-zero",
-      "name": "Godzilla Minus Zero (2026)"
-    },
-    {
       "slug": "the-hourglass-sanatorium",
       "name": "The Hourglass Sanatorium (1973)"
+    },
+    {
+      "slug": "godzilla-minus-zero",
+      "name": "Godzilla Minus Zero (2026)"
     },
     {
       "slug": "thesis",
@@ -255,12 +255,12 @@
       "name": "Braindead (1992)"
     },
     {
-      "slug": "invasion-of-the-body-snatchers-1978",
-      "name": "Invasion of the Body Snatchers (1978)"
-    },
-    {
       "slug": "mother-joan-of-the-angels",
       "name": "Mother Joan of the Angels (1961)"
+    },
+    {
+      "slug": "invasion-of-the-body-snatchers-1978",
+      "name": "Invasion of the Body Snatchers (1978)"
     },
     {
       "slug": "the-exorcist",
@@ -291,16 +291,16 @@
       "name": "Suspiria (1977)"
     },
     {
+      "slug": "the-skeleton-of-mrs-morales",
+      "name": "The Skeleton of Mrs. Morales (1960)"
+    },
+    {
       "slug": "deep-red",
       "name": "Deep Red (1975)"
     },
     {
       "slug": "hereditary",
       "name": "Hereditary (2018)"
-    },
-    {
-      "slug": "the-skeleton-of-mrs-morales",
-      "name": "The Skeleton of Mrs. Morales (1960)"
     },
     {
       "slug": "little-shop-of-horrors",
@@ -407,20 +407,20 @@
       "name": "Tetsuo: The Iron Man (1989)"
     },
     {
-      "slug": "dead-talents-society",
-      "name": "Dead Talents Society (2024)"
-    },
-    {
       "slug": "the-third-part-of-the-night",
       "name": "The Third Part of the Night (1971)"
     },
     {
-      "slug": "carrie-1976",
-      "name": "Carrie (1976)"
+      "slug": "dead-talents-society",
+      "name": "Dead Talents Society (2024)"
     },
     {
       "slug": "gamera-3-revenge-of-iris",
       "name": "Gamera 3: Revenge of Iris (1999)"
+    },
+    {
+      "slug": "carrie-1976",
+      "name": "Carrie (1976)"
     },
     {
       "slug": "invasion-of-the-body-snatchers",
@@ -447,12 +447,12 @@
       "name": "The Devil&#039;s Backbone (2001)"
     },
     {
-      "slug": "taste-of-fear",
-      "name": "Taste of Fear (1961)"
-    },
-    {
       "slug": "black-christmas",
       "name": "Black Christmas (1974)"
+    },
+    {
+      "slug": "taste-of-fear",
+      "name": "Taste of Fear (1961)"
     },
     {
       "slug": "a-chinese-ghost-story",
@@ -483,12 +483,12 @@
       "name": "In the Mouth of Madness (1994)"
     },
     {
-      "slug": "28-years-later-the-bone-temple",
-      "name": "28 Years Later: The Bone Temple (2026)"
-    },
-    {
       "slug": "eraserhead",
       "name": "Eraserhead (1977)"
+    },
+    {
+      "slug": "28-years-later-the-bone-temple",
+      "name": "28 Years Later: The Bone Temple (2026)"
     },
     {
       "slug": "a-girl-walks-home-alone-at-night",
@@ -539,28 +539,28 @@
       "name": "A Page of Madness (1926)"
     },
     {
-      "slug": "the-boxers-omen",
-      "name": "The Boxer&#039;s Omen (1983)"
-    },
-    {
       "slug": "the-skin-i-live-in",
       "name": "The Skin I Live In (2011)"
     },
     {
-      "slug": "day-of-the-dead",
-      "name": "Day of the Dead (1985)"
+      "slug": "the-boxers-omen",
+      "name": "The Boxer&#039;s Omen (1983)"
     },
     {
       "slug": "bones-and-all",
       "name": "Bones and All (2022)"
     },
     {
-      "slug": "the-haunting",
-      "name": "The Haunting (1963)"
+      "slug": "day-of-the-dead",
+      "name": "Day of the Dead (1985)"
     },
     {
       "slug": "the-hunchback-of-notre-dame-1939",
       "name": "The Hunchback of Notre Dame (1939)"
+    },
+    {
+      "slug": "the-haunting",
+      "name": "The Haunting (1963)"
     },
     {
       "slug": "dont-look-now",
@@ -611,12 +611,12 @@
       "name": "Who Can Kill a Child? (1976)"
     },
     {
-      "slug": "images",
-      "name": "Images (1972)"
-    },
-    {
       "slug": "dantes-inferno-1911",
       "name": "Dante&#039;s Inferno (1911)"
+    },
+    {
+      "slug": "images",
+      "name": "Images (1972)"
     },
     {
       "slug": "american-psycho",
@@ -627,12 +627,12 @@
       "name": "Halloween (1978)"
     },
     {
-      "slug": "guilty-of-romance",
-      "name": "Guilty of Romance (2011)"
-    },
-    {
       "slug": "bram-stokers-dracula",
       "name": "Bram Stoker&#039;s Dracula (1992)"
+    },
+    {
+      "slug": "guilty-of-romance",
+      "name": "Guilty of Romance (2011)"
     },
     {
       "slug": "the-phantom-of-the-opera",
@@ -647,16 +647,16 @@
       "name": "Retribution (2006)"
     },
     {
-      "slug": "tenebre",
-      "name": "Tenebre (1982)"
+      "slug": "the-birds",
+      "name": "The Birds (1963)"
     },
     {
       "slug": "little-otik",
       "name": "Little Otik (2000)"
     },
     {
-      "slug": "the-birds",
-      "name": "The Birds (1963)"
+      "slug": "tenebre",
+      "name": "Tenebre (1982)"
     },
     {
       "slug": "midsommar",
@@ -699,12 +699,12 @@
       "name": "The Seventh Curse (1986)"
     },
     {
-      "slug": "the-substance",
-      "name": "The Substance (2024)"
-    },
-    {
       "slug": "gamera-2-attack-of-legion",
       "name": "Gamera 2: Attack of Legion (1996)"
+    },
+    {
+      "slug": "the-substance",
+      "name": "The Substance (2024)"
     },
     {
       "slug": "the-fall-of-the-house-of-usher",
@@ -759,48 +759,48 @@
       "name": "Angst (1983)"
     },
     {
-      "slug": "ghost-story-of-yotsuya",
-      "name": "Ghost Story of Yotsuya (1959)"
-    },
-    {
       "slug": "strange-circus",
       "name": "Strange Circus (2005)"
     },
     {
-      "slug": "cold-fish",
-      "name": "Cold Fish (2010)"
+      "slug": "ghost-story-of-yotsuya",
+      "name": "Ghost Story of Yotsuya (1959)"
     },
     {
       "slug": "white-dog",
       "name": "White Dog (1982)"
     },
     {
+      "slug": "cold-fish",
+      "name": "Cold Fish (2010)"
+    },
+    {
       "slug": "pulse-2001",
       "name": "Pulse (2001)"
-    },
-    {
-      "slug": "blind-beast",
-      "name": "Blind Beast (1969)"
-    },
-    {
-      "slug": "clayface",
-      "name": "Clayface (2026)"
-    },
-    {
-      "slug": "poison-for-the-fairies",
-      "name": "Poison for the Fairies (1986)"
     },
     {
       "slug": "encounters-of-the-spooky-kind",
       "name": "Encounters of the Spooky Kind (1980)"
     },
     {
-      "slug": "the-golem-how-he-came-into-the-world",
-      "name": "The Golem: How He Came Into the World (1920)"
+      "slug": "poison-for-the-fairies",
+      "name": "Poison for the Fairies (1986)"
+    },
+    {
+      "slug": "blind-beast",
+      "name": "Blind Beast (1969)"
     },
     {
       "slug": "saw",
       "name": "Saw (2004)"
+    },
+    {
+      "slug": "the-golem-how-he-came-into-the-world",
+      "name": "The Golem: How He Came Into the World (1920)"
+    },
+    {
+      "slug": "clayface",
+      "name": "Clayface (2026)"
     },
     {
       "slug": "the-day-of-the-beast",
@@ -823,12 +823,12 @@
       "name": "Gemini (1999)"
     },
     {
-      "slug": "i-walked-with-a-zombie",
-      "name": "I Walked with a Zombie (1943)"
-    },
-    {
       "slug": "the-lost-boys",
       "name": "The Lost Boys (1987)"
+    },
+    {
+      "slug": "i-walked-with-a-zombie",
+      "name": "I Walked with a Zombie (1943)"
     },
     {
       "slug": "angel-heart",
@@ -843,44 +843,44 @@
       "name": "Black Sunday (1960)"
     },
     {
-      "slug": "dont-torture-a-duckling",
-      "name": "Don&#039;t Torture a Duckling (1972)"
-    },
-    {
-      "slug": "you-wont-be-alone",
-      "name": "You Won&#039;t Be Alone (2022)"
-    },
-    {
       "slug": "leviticus-2026",
       "name": "Leviticus (2026)"
+    },
+    {
+      "slug": "dont-torture-a-duckling",
+      "name": "Don&#039;t Torture a Duckling (1972)"
     },
     {
       "slug": "island-of-lost-souls",
       "name": "Island of Lost Souls (1932)"
     },
     {
-      "slug": "tucker-and-dale-vs-evil",
-      "name": "Tucker and Dale vs. Evil (2010)"
+      "slug": "you-wont-be-alone",
+      "name": "You Won&#039;t Be Alone (2022)"
     },
     {
-      "slug": "cat-people",
-      "name": "Cat People (1942)"
+      "slug": "tucker-and-dale-vs-evil",
+      "name": "Tucker and Dale vs. Evil (2010)"
     },
     {
       "slug": "the-devils-advocate",
       "name": "The Devil&#039;s Advocate (1997)"
     },
     {
+      "slug": "cat-people",
+      "name": "Cat People (1942)"
+    },
+    {
       "slug": "mr-vampire",
       "name": "Mr. Vampire (1985)"
     },
     {
-      "slug": "raw-2016",
-      "name": "Raw (2016)"
-    },
-    {
       "slug": "ravenous",
       "name": "Ravenous (1999)"
+    },
+    {
+      "slug": "raw-2016",
+      "name": "Raw (2016)"
     },
     {
       "slug": "the-abominable-dr-phibes",
@@ -931,6 +931,10 @@
       "name": "Celia (1989)"
     },
     {
+      "slug": "pizza-2012",
+      "name": "Pizza (2012)"
+    },
+    {
       "slug": "the-ugly-stepsister",
       "name": "The Ugly Stepsister (2025)"
     },
@@ -943,28 +947,24 @@
       "name": "Opera (1987)"
     },
     {
-      "slug": "pizza-2012",
-      "name": "Pizza (2012)"
+      "slug": "the-conjuring",
+      "name": "The Conjuring (2013)"
     },
     {
       "slug": "the-orphanage",
       "name": "The Orphanage (2007)"
     },
     {
-      "slug": "the-conjuring",
-      "name": "The Conjuring (2013)"
-    },
-    {
       "slug": "chandramukhi",
       "name": "Chandramukhi (2005)"
     },
     {
-      "slug": "in-a-glass-cage",
-      "name": "In a Glass Cage (1986)"
-    },
-    {
       "slug": "gremlins",
       "name": "Gremlins (1984)"
+    },
+    {
+      "slug": "in-a-glass-cage",
+      "name": "In a Glass Cage (1986)"
     },
     {
       "slug": "black-sabbath",

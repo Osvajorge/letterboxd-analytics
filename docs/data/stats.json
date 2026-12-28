@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "username": "osvajorge",
   "totals": {
-    "films": 865,
-    "hours": 1581,
+    "films": 867,
+    "hours": 1583,
     "directors": 553,
     "countries": 48,
     "longest_streak_weeks": 16,
-    "multi_film_days": 45
+    "multi_film_days": 46
   },
   "coverage": {
-    "films_total": 865,
-    "films_with_a_date": 322,
-    "films_with_a_rating": 863,
-    "films_with_tmdb_data": 826
+    "films_total": 867,
+    "films_with_a_date": 325,
+    "films_with_a_rating": 865,
+    "films_with_tmdb_data": 827
   },
   "row_totals": {
     "genres.most_watched": 19,
@@ -22,7 +22,7 @@
     "countries.highest_rated": 21,
     "languages.most_watched": 69,
     "languages.highest_rated": 26,
-    "cast": 32605,
+    "cast": 32630,
     "directors": 553,
     "studios": 1348,
     "collections": 208,
@@ -30,31 +30,31 @@
     "extras.director_completeness": 165,
     "extras.lucky_director": 23,
     "extras.unlucky_director": 23,
-    "extras.contrarian_index.hotter_than_crowd": 352,
+    "extras.contrarian_index.hotter_than_crowd": 353,
     "extras.contrarian_index.colder_than_crowd": 469,
-    "extras.obscurity.most_obscure": 826,
-    "extras.obscurity.most_popular": 826,
+    "extras.obscurity.most_obscure": 827,
+    "extras.obscurity.most_popular": 827,
     "extras.liked_but_low": 2,
-    "extras.background_actor": 1115,
+    "extras.background_actor": 1117,
     "extras.crew_most_watched.composer": 406,
     "extras.crew_most_watched.cinematographer": 465,
     "extras.crew_most_watched.editor": 635,
-    "extras.crew_most_watched.writer": 974,
+    "extras.crew_most_watched.writer": 975,
     "extras.title_words": 1166,
     "list_progress": 16
   },
   "by_year": [
     {
       "year": 2026,
-      "films": 40,
-      "diary": 40,
+      "films": 43,
+      "diary": 43,
       "ratings": {
         "0.5": 1,
         "1.0": 1,
-        "2.5": 3,
+        "2.5": 4,
         "3.0": 7,
-        "3.5": 7,
-        "4.0": 11,
+        "3.5": 8,
+        "4.0": 12,
         "4.5": 7,
         "5.0": 3
       }
@@ -160,12 +160,12 @@
     },
     {
       "decade": 2010,
-      "films": 321,
+      "films": 322,
       "average_rating": 3.29
     },
     {
       "decade": 2020,
-      "films": 276,
+      "films": 277,
       "average_rating": 3.44
     }
   ],
@@ -173,11 +173,11 @@
     "most_watched": [
       {
         "name": "Drama",
-        "count": 286
+        "count": 287
       },
       {
         "name": "Action",
-        "count": 260
+        "count": 261
       },
       {
         "name": "Adventure",
@@ -189,7 +189,7 @@
       },
       {
         "name": "Science Fiction",
-        "count": 196
+        "count": 197
       },
       {
         "name": "Thriller",
@@ -267,7 +267,7 @@
       {
         "name": "Drama",
         "average": 3.66,
-        "count": 286
+        "count": 287
       },
       {
         "name": "Crime",
@@ -297,7 +297,7 @@
       {
         "name": "Science Fiction",
         "average": 3.31,
-        "count": 196
+        "count": 197
       },
       {
         "name": "Comedy",
@@ -317,7 +317,7 @@
       {
         "name": "Action",
         "average": 3.28,
-        "count": 260
+        "count": 261
       },
       {
         "name": "Adventure",
@@ -413,6 +413,10 @@
         "count": 8
       },
       {
+        "name": "United States",
+        "count": 8
+      },
+      {
         "name": "Ireland",
         "count": 7
       },
@@ -422,10 +426,6 @@
       },
       {
         "name": "Sweden",
-        "count": 7
-      },
-      {
-        "name": "United States",
         "count": 7
       },
       {
@@ -471,12 +471,12 @@
         "count": 14
       },
       {
-        "name": "Ireland",
-        "average": 3.93,
-        "count": 7
+        "name": "United States",
+        "average": 3.94,
+        "count": 8
       },
       {
-        "name": "United States",
+        "name": "Ireland",
         "average": 3.93,
         "count": 7
       },
@@ -561,7 +561,7 @@
     "most_watched": [
       {
         "name": "English",
-        "count": 705
+        "count": 706
       },
       {
         "name": "Spanish",
@@ -759,7 +759,7 @@
       {
         "name": "English",
         "average": 3.32,
-        "count": 705
+        "count": 706
       },
       {
         "name": "Spanish",
@@ -982,10 +982,22 @@
       "profile_path": "/alTb0DlcPIbcwM08WSmxFai58sd.jpg"
     },
     {
+      "tmdb_id": 25072,
+      "name": "Oscar Isaac",
+      "count": 13,
+      "profile_path": "/dW5U5yrIIPmMjRThR9KT2xH6nTz.jpg"
+    },
+    {
       "tmdb_id": 202032,
       "name": "Ralph Ineson",
       "count": 13,
       "profile_path": "/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
+    },
+    {
+      "tmdb_id": 11288,
+      "name": "Robert Pattinson",
+      "count": 13,
+      "profile_path": "/sRUM2u8qLcsOaTm0jGJGlOEQhlQ.jpg"
     },
     {
       "tmdb_id": 21088,
@@ -1036,16 +1048,10 @@
       "profile_path": "/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg"
     },
     {
-      "tmdb_id": 25072,
-      "name": "Oscar Isaac",
+      "tmdb_id": 1190668,
+      "name": "Timothée Chalamet",
       "count": 12,
-      "profile_path": "/dW5U5yrIIPmMjRThR9KT2xH6nTz.jpg"
-    },
-    {
-      "tmdb_id": 11288,
-      "name": "Robert Pattinson",
-      "count": 12,
-      "profile_path": "/sRUM2u8qLcsOaTm0jGJGlOEQhlQ.jpg"
+      "profile_path": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
     },
     {
       "tmdb_id": 31,
@@ -1082,12 +1088,6 @@
       "name": "Bill Hader",
       "count": 11,
       "profile_path": "/qyT50vQ9PQIEctE1IxDTEsBKstU.jpg"
-    },
-    {
-      "tmdb_id": 1532,
-      "name": "Bill Murray",
-      "count": 11,
-      "profile_path": "/nnCsJc9x3ZiG3AFyiyc3FPehppy.jpg"
     }
   ],
   "directors": [
@@ -1134,6 +1134,13 @@
       "profile_path": "/hAHOxR0NK4cZDumqNIpDoEdGVAh.jpg"
     },
     {
+      "tmdb_id": 137427,
+      "name": "Denis Villeneuve",
+      "count": 7,
+      "average_rating": 4.29,
+      "profile_path": "/zdDx9Xs93UIrJFWYApYR28J8M6b.jpg"
+    },
+    {
       "tmdb_id": 956,
       "name": "Guy Ritchie",
       "count": 7,
@@ -1160,13 +1167,6 @@
       "count": 6,
       "average_rating": 3.33,
       "profile_path": "/tpEczFclQZeKAiCeKZZ0adRvtfz.jpg"
-    },
-    {
-      "tmdb_id": 137427,
-      "name": "Denis Villeneuve",
-      "count": 6,
-      "average_rating": 4.33,
-      "profile_path": "/zdDx9Xs93UIrJFWYApYR28J8M6b.jpg"
     },
     {
       "tmdb_id": 15217,
@@ -1509,6 +1509,11 @@
       "average_rating": 3.17
     },
     {
+      "name": "Legendary Pictures",
+      "count": 17,
+      "average_rating": 3.82
+    },
+    {
       "name": "Regency Enterprises",
       "count": 17,
       "average_rating": 3.44
@@ -1527,11 +1532,6 @@
       "name": "Heyday Films",
       "count": 16,
       "average_rating": 2.91
-    },
-    {
-      "name": "Legendary Pictures",
-      "count": 16,
-      "average_rating": 3.81
     },
     {
       "name": "RatPac Entertainment",
@@ -1612,6 +1612,11 @@
     },
     {
       "name": "Divergent Collection",
+      "seen": 3,
+      "total": 3
+    },
+    {
+      "name": "Dune Collection",
       "seen": 3,
       "total": 3
     },
@@ -1847,11 +1852,6 @@
     },
     {
       "name": "Black Panther Collection",
-      "seen": 2,
-      "total": 3
-    },
-    {
-      "name": "Dune Collection",
       "seen": 2,
       "total": 3
     },
@@ -2615,7 +2615,7 @@
     {
       "iso_3166_1": "US",
       "name": "United States of America",
-      "count": 660
+      "count": 661
     },
     {
       "iso_3166_1": "GB",
@@ -2728,6 +2728,11 @@
       "count": 4
     },
     {
+      "iso_3166_1": "AE",
+      "name": "United Arab Emirates",
+      "count": 3
+    },
+    {
       "iso_3166_1": "IN",
       "name": "India",
       "count": 3
@@ -2736,11 +2741,6 @@
       "iso_3166_1": "SU",
       "name": "Soviet Union",
       "count": 3
-    },
-    {
-      "iso_3166_1": "AE",
-      "name": "United Arab Emirates",
-      "count": 2
     },
     {
       "iso_3166_1": "AR",
@@ -2857,7 +2857,7 @@
     {
       "id": "letterboxd-top-500",
       "title": "Letterboxd Top 500",
-      "seen": 96,
+      "seen": 97,
       "total": 500
     },
     {
@@ -2882,7 +2882,7 @@
       "id": "billion-club",
       "title": "$1 Billion Club",
       "seen": 39,
-      "total": 65
+      "total": 66
     },
     {
       "id": "afi-100",
@@ -2972,15 +2972,15 @@
       },
       {
         "year": 2026,
-        "average": 3.62
+        "average": 3.6
       }
     ],
     "rewatch_rate": 0.015,
     "watchlist": {
-      "size": 1028,
-      "median_age_days": 1245,
+      "size": 1031,
+      "median_age_days": 1252,
       "conversion_rate": 0.018,
-      "estimated_date_share": 0.016
+      "estimated_date_share": 0.019
     },
     "heatmap": [
       {
@@ -4070,10 +4070,18 @@
       {
         "date": "2026-12-06",
         "count": 1
+      },
+      {
+        "date": "2026-12-12",
+        "count": 1
+      },
+      {
+        "date": "2026-12-23",
+        "count": 2
       }
     ],
     "runtime": {
-      "total_minutes": 94869,
+      "total_minutes": 95020,
       "median": 114,
       "distribution": [
         {
@@ -4094,7 +4102,7 @@
         },
         {
           "bucket": "150-179",
-          "count": 60
+          "count": 61
         },
         {
           "bucket": "180 and over",
@@ -4687,11 +4695,11 @@
       ]
     },
     "obscurity": {
-      "median_vote_count": 5670,
+      "median_vote_count": 5664,
       "quartiles": [
-        2493,
-        5670,
-        11733
+        2477,
+        5664,
+        11730
       ],
       "most_obscure": [
         {
@@ -4948,11 +4956,11 @@
         },
         {
           "rating": 3.5,
-          "count": 195
+          "count": 196
         },
         {
           "rating": 4.0,
-          "count": 190
+          "count": 191
         },
         {
           "rating": 4.5,
@@ -4992,7 +5000,7 @@
       },
       {
         "weekday": "Wednesday",
-        "count": 51
+        "count": 53
       },
       {
         "weekday": "Thursday",
@@ -5004,7 +5012,7 @@
       },
       {
         "weekday": "Saturday",
-        "count": 59
+        "count": 60
       },
       {
         "weekday": "Sunday",
@@ -5058,7 +5066,7 @@
       },
       {
         "month": 12,
-        "count": 18
+        "count": 21
       }
     ],
     "logging_lag": {
@@ -5114,8 +5122,8 @@
       },
       {
         "name": "Denis Villeneuve",
-        "films": 6,
-        "average_rating": 4.33
+        "films": 7,
+        "average_rating": 4.29
       },
       {
         "name": "Martin Scorsese",
@@ -5627,7 +5635,7 @@
         {
           "tmdb_id": 947,
           "name": "Hans Zimmer",
-          "count": 31
+          "count": 32
         },
         {
           "tmdb_id": 15347,
@@ -6107,6 +6115,11 @@
           "count": 4
         },
         {
+          "tmdb_id": 969171,
+          "name": "Linus Sandgren",
+          "count": 4
+        },
+        {
           "tmdb_id": 18265,
           "name": "Mauro Fiore",
           "count": 4
@@ -6119,11 +6132,6 @@
         {
           "tmdb_id": 11409,
           "name": "Oliver Wood",
-          "count": 4
-        },
-        {
-          "tmdb_id": 2950,
-          "name": "Robert Elswit",
           "count": 4
         }
       ],
@@ -6169,6 +6177,11 @@
           "count": 8
         },
         {
+          "tmdb_id": 999565,
+          "name": "Joe Walker",
+          "count": 8
+        },
+        {
           "tmdb_id": 11345,
           "name": "Mark Day",
           "count": 8
@@ -6191,11 +6204,6 @@
         {
           "tmdb_id": 56917,
           "name": "James Herbert",
-          "count": 7
-        },
-        {
-          "tmdb_id": 999565,
-          "name": "Joe Walker",
           "count": 7
         },
         {
@@ -6633,8 +6641,8 @@
       ]
     },
     "life_in_days": {
-      "days": 65.9,
-      "would_end_on": "2027-02-24"
+      "days": 66.0,
+      "would_end_on": "2027-03-03"
     },
     "extremes": {
       "shortest": {
@@ -6683,7 +6691,7 @@
         },
         {
           "range": "150-179",
-          "films": 60,
+          "films": 61,
           "average_rating": 3.98
         },
         {
@@ -6723,6 +6731,10 @@
         "count": 12
       },
       {
+        "word": "part",
+        "count": 12
+      },
+      {
         "word": "robots",
         "count": 12
       },
@@ -6736,10 +6748,6 @@
       },
       {
         "word": "movie",
-        "count": 11
-      },
-      {
-        "word": "part",
         "count": 11
       },
       {

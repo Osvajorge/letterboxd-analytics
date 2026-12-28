@@ -3,6 +3,10 @@
     "tmdb_id": 333371,
     "tmdb_type": "movie"
   },
+  "11-22-63": {
+    "tmdb_id": 347938,
+    "tmdb_type": "movie"
+  },
   "12-years-a-slave": {
     "tmdb_id": 76203,
     "tmdb_type": "movie"
@@ -793,6 +797,10 @@
   },
   "dune-2021": {
     "tmdb_id": 438631,
+    "tmdb_type": "movie"
+  },
+  "dune-part-three": {
+    "tmdb_id": 1170608,
     "tmdb_type": "movie"
   },
   "dune-part-two": {
