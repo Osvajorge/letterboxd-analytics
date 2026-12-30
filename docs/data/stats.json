@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-30",
   "username": "osvajorge",
   "totals": {
     "films": 867,
@@ -2857,7 +2857,7 @@
     {
       "id": "letterboxd-top-500",
       "title": "Letterboxd Top 500",
-      "seen": 97,
+      "seen": 96,
       "total": 500
     },
     {
@@ -2978,7 +2978,7 @@
     "rewatch_rate": 0.015,
     "watchlist": {
       "size": 1031,
-      "median_age_days": 1252,
+      "median_age_days": 1254,
       "conversion_rate": 0.018,
       "estimated_date_share": 0.019
     },
@@ -6642,7 +6642,7 @@
     },
     "life_in_days": {
       "days": 66.0,
-      "would_end_on": "2027-03-03"
+      "would_end_on": "2027-03-05"
     },
     "extremes": {
       "shortest": {

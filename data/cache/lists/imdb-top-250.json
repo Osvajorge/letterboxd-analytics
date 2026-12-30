@@ -135,12 +135,12 @@
       "name": "The Pianist (2002)"
     },
     {
-      "slug": "parasite-2019",
-      "name": "Parasite (2019)"
-    },
-    {
       "slug": "kill-bill-the-whole-bloody-affair",
       "name": "Kill Bill: The Whole Bloody Affair (2004)"
+    },
+    {
+      "slug": "parasite-2019",
+      "name": "Parasite (2019)"
     },
     {
       "slug": "grave-of-the-fireflies",
@@ -279,12 +279,12 @@
       "name": "The Shining (1980)"
     },
     {
-      "slug": "high-and-low",
-      "name": "High and Low (1963)"
-    },
-    {
       "slug": "aliens",
       "name": "Aliens (1986)"
+    },
+    {
+      "slug": "high-and-low",
+      "name": "High and Low (1963)"
     },
     {
       "slug": "avengers-endgame",
@@ -359,10 +359,6 @@
       "name": "Singin&#039; in the Rain (1952)"
     },
     {
-      "slug": "the-odyssey-2026",
-      "name": "The Odyssey (2026)"
-    },
-    {
       "slug": "once-upon-a-time-in-america",
       "name": "Once Upon a Time in America (1984)"
     },
@@ -373,6 +369,10 @@
     {
       "slug": "toy-story-3",
       "name": "Toy Story 3 (2010)"
+    },
+    {
+      "slug": "the-odyssey-2026",
+      "name": "The Odyssey (2026)"
     },
     {
       "slug": "return-of-the-jedi",
@@ -403,12 +403,12 @@
       "name": "Eternal Sunshine of the Spotless Mind (2004)"
     },
     {
-      "slug": "the-apartment",
-      "name": "The Apartment (1960)"
-    },
-    {
       "slug": "lawrence-of-arabia",
       "name": "Lawrence of Arabia (1962)"
+    },
+    {
+      "slug": "the-apartment",
+      "name": "The Apartment (1960)"
     },
     {
       "slug": "heat-1995",
@@ -483,10 +483,6 @@
       "name": "Citizen Kane (1941)"
     },
     {
-      "slug": "wildwood-2026",
-      "name": "Wildwood (2026)"
-    },
-    {
       "slug": "the-sting",
       "name": "The Sting (1973)"
     },
@@ -503,20 +499,20 @@
       "name": "Shutter Island (2010)"
     },
     {
-      "slug": "a-clockwork-orange",
-      "name": "A Clockwork Orange (1971)"
-    },
-    {
       "slug": "1917",
       "name": "1917 (2019)"
     },
     {
-      "slug": "metropolis",
-      "name": "Metropolis (1927)"
+      "slug": "a-clockwork-orange",
+      "name": "A Clockwork Orange (1971)"
     },
     {
       "slug": "snatch",
       "name": "Snatch (2000)"
+    },
+    {
+      "slug": "metropolis",
+      "name": "Metropolis (1927)"
     },
     {
       "slug": "downfall",
@@ -549,6 +545,10 @@
     {
       "slug": "batman-begins",
       "name": "Batman Begins (2005)"
+    },
+    {
+      "slug": "wildwood-2026",
+      "name": "Wildwood (2026)"
     },
     {
       "slug": "oppenheimer-2023",
@@ -623,12 +623,12 @@
       "name": "Kill Bill: Vol. 1 (2003)"
     },
     {
-      "slug": "pans-labyrinth",
-      "name": "Pan&#039;s Labyrinth (2006)"
-    },
-    {
       "slug": "unforgiven",
       "name": "Unforgiven (1992)"
+    },
+    {
+      "slug": "pans-labyrinth",
+      "name": "Pan&#039;s Labyrinth (2006)"
     },
     {
       "slug": "a-beautiful-mind",
@@ -643,12 +643,12 @@
       "name": "Klaus (2019)"
     },
     {
-      "slug": "the-treasure-of-the-sierra-madre",
-      "name": "The Treasure of the Sierra Madre (1948)"
-    },
-    {
       "slug": "finding-nemo",
       "name": "Finding Nemo (2003)"
+    },
+    {
+      "slug": "the-treasure-of-the-sierra-madre",
+      "name": "The Treasure of the Sierra Madre (1948)"
     },
     {
       "slug": "project-hail-mary",
@@ -699,12 +699,12 @@
       "name": "Chinatown (1974)"
     },
     {
-      "slug": "v-for-vendetta",
-      "name": "V for Vendetta (2005)"
-    },
-    {
       "slug": "dead-poets-society",
       "name": "Dead Poets Society (1989)"
+    },
+    {
+      "slug": "v-for-vendetta",
+      "name": "V for Vendetta (2005)"
     },
     {
       "slug": "harry-potter-and-the-deathly-hallows-part-2",
@@ -731,6 +731,10 @@
       "name": "Barry Lyndon (1975)"
     },
     {
+      "slug": "ben-hur-1959",
+      "name": "Ben-Hur (1959)"
+    },
+    {
       "slug": "the-bridge-on-the-river-kwai",
       "name": "The Bridge on the River Kwai (1957)"
     },
@@ -739,16 +743,12 @@
       "name": "Rashomon (1950)"
     },
     {
-      "slug": "ben-hur-1959",
-      "name": "Ben-Hur (1959)"
+      "slug": "hacksaw-ridge",
+      "name": "Hacksaw Ridge (2016)"
     },
     {
       "slug": "the-wild-robot",
       "name": "The Wild Robot (2024)"
-    },
-    {
-      "slug": "hacksaw-ridge",
-      "name": "Hacksaw Ridge (2016)"
     },
     {
       "slug": "ratatouille",
@@ -795,12 +795,12 @@
       "name": "Memories of Murder (2003)"
     },
     {
-      "slug": "raging-bull",
-      "name": "Raging Bull (1980)"
-    },
-    {
       "slug": "the-grand-budapest-hotel",
       "name": "The Grand Budapest Hotel (2014)"
+    },
+    {
+      "slug": "raging-bull",
+      "name": "Raging Bull (1980)"
     },
     {
       "slug": "monsters-inc",
@@ -847,20 +847,20 @@
       "name": "Wild Tales (2014)"
     },
     {
-      "slug": "the-gold-rush",
-      "name": "The Gold Rush (1925)"
-    },
-    {
       "slug": "mary-and-max",
       "name": "Mary and Max (2009)"
     },
     {
-      "slug": "sherlock-jr",
-      "name": "Sherlock Jr. (1924)"
+      "slug": "the-gold-rush",
+      "name": "The Gold Rush (1925)"
     },
     {
       "slug": "rocky",
       "name": "Rocky (1976)"
+    },
+    {
+      "slug": "sherlock-jr",
+      "name": "Sherlock Jr. (1924)"
     },
     {
       "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
@@ -903,12 +903,12 @@
       "name": "Jai Bhim (2021)"
     },
     {
-      "slug": "la-haine",
-      "name": "La Haine (1995)"
-    },
-    {
       "slug": "spotlight",
       "name": "Spotlight (2015)"
+    },
+    {
+      "slug": "la-haine",
+      "name": "La Haine (1995)"
     },
     {
       "slug": "the-terminator",
@@ -955,16 +955,16 @@
       "name": "The Exorcist (1973)"
     },
     {
-      "slug": "room-2015",
-      "name": "Room (2015)"
-    },
-    {
       "slug": "hotel-rwanda",
       "name": "Hotel Rwanda (2004)"
     },
     {
       "slug": "platoon",
       "name": "Platoon (1986)"
+    },
+    {
+      "slug": "room-2015",
+      "name": "Room (2015)"
     },
     {
       "slug": "the-battle-of-algiers",
@@ -995,12 +995,12 @@
       "name": "My Father and My Son (2005)"
     },
     {
-      "slug": "hera-pheri",
-      "name": "Hera Pheri (2000)"
+      "slug": "96-2018",
+      "name": "96 (2018)"
     },
     {
-      "slug": "the-passion-of-joan-of-arc",
-      "name": "The Passion of Joan of Arc (1928)"
+      "slug": "lost-ladies",
+      "name": "Lost Ladies (2023)"
     }
   ]
 }
